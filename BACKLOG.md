@@ -5,6 +5,16 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Nov 29 heartbeat — ready queue replenished after Glass Beach.**
+      The morning release left only sea-glass and Sunset Bay ready, below
+      the three-item floor. Added three bounded, evidence-backed briefs
+      in P1: Fitzgerald's passed November framing, Seattle/Alki's missing
+      current high/low chart, and Fort Worden's chart ending October 31.
+      Five ready assignments; no second editorial publication. Verified
+      the morning deployment and all 12 live station datasets/feeds.
+      Nov 30 weekly indexing review still precedes routine editorial work;
+      January month pages retain the Dec 1 staged indexing gate.
+
 - [x] **Nov 28 heartbeat — align guide bodies with the December hub features.**
       Oregon still called the passed November series "days away" and
       Washington called November's peaks "next". Source `8839ef6` refreshes
@@ -830,6 +840,87 @@ with the date; add discoveries at the appropriate tier.
       verified; recorded in docs-internal/resend-newsletter.md).
 
 ## P1 — content queue (one per day max; ≤5/week)
+
+<!-- heartbeat-2026-11-29-refill:start -->
+**Nov 29 heartbeat refill — five ready assignments.** Glass Beach is now
+published through December; sea-glass and Sunset Bay remain independent.
+Required `flywheel 28` and `queries 28` reads and companion reports cover
+**Oct 31–Nov 27 inclusive Pacific dates, Web/final**: 1,511 disclosed query
+rows and 114 page rows. Selected query subtotals below are property-wide,
+not query-by-page attribution or complete demand. These briefs address
+missing current chart coverage or passed-date framing on existing pages;
+they do not justify new competing URLs or title/conversion experiments.
+
+- [ ] **Fitzgerald — retire the passed November lead and remaining counts.**
+      Target `fitzgerald-marine-reserve-tide-pooling-2026`. Exact queries:
+      `fitzgerald marine reserve tide chart` **25 clicks / 398 impressions /
+      position 4.58**; `tide chart fitzgerald marine reserve` **6 / 55 / 4.64**;
+      `jv fitzgerald marine reserve tide chart` **5 / 50 / 4.66**;
+      `fitzgerald marine reserve tide schedule` **3 / 12 / 4.75**.
+      Subtotal **39 / 515 / weighted position 4.60**; separate guide
+      baseline **91 / 1,595 / 5.01**. The chart already covers Nov–Dec;
+      do not rebuild or duplicate it unnecessarily. The Nov 8 lead still
+      calls Nov 22–27 "nearer term", FAQ 5/body still count 25 windows
+      remaining from Nov 8, and the Good-band selection includes passed
+      November dates. Refresh the lead, FAQs and dated remaining selection
+      from the complete current range, retaining November rows as history.
+      Readiness Nov 29: Pillar Point 9414131 has 33 current-range dates /
+      128 raw extrema through Dec 31. Recheck all new counts and the
+      deepest in-hours claim over the full relevant range; keep daylight
+      at the low distinct from daylight overlap. Re-fetch county hours
+      and conditions; preserve the station-versus-reef/access distinction.
+
+- [ ] **Seattle / Alki — add the current full high-and-low chart.**
+      Target `seattle-alki-constellation-park-tide-pools-2026`. Exact queries:
+      `seattle tide chart 2026` **0 / 46 / 8.46**;
+      `seattle tide chart` **0 / 9 / 3.67**;
+      `tide chart seattle` **0 / 7 / 2.86**;
+      `seattle low tides 2026` **1 / 20 / 19.50**.
+      Subtotal **1 / 82 / weighted position 10.15**; separate guide
+      baseline **15 / 485 / 6.24**. Its Nov 7 seasonal update explains the
+      passed September run and 2027 daylight return, but the local guide
+      has no complete current H/L chart. Add a bounded current-date–Dec 31
+      chart from Seattle 9447130 facts (Nov 29 readiness: 33 dates /
+      127 extrema), including nighttime and positive lows, plus current
+      calendar links and the WA high-water comparison. Preserve the
+      November/December no-daylight result only after checking all current
+      windows, and verify the February/March first-return distinctions
+      over the full range. This complements the Nov 16 regional Puget
+      Sound chart, not another regional rewrite. Re-fetch Seattle Parks
+      and Seattle Aquarium sources; station data does not establish shore
+      access, naturalist availability or a safe arrival/return time.
+
+- [ ] **Fort Worden / Port Townsend — replace the October-only chart lead.**
+      Target `port-townsend-fort-worden-tide-pools-2026`. Exact queries:
+      `port townsend low tide` **0 / 5 / 10.20**;
+      `port townsend tide chart` **0 / 2 / 25.00**;
+      `port townsend tide schedule` **0 / 3 / 46.67**;
+      `port townsend tide tables` **0 / 4 / 37.25**.
+      Subtotal **0 / 14 / weighted position 27.86**. No guide page row
+      returned in this 28-day page report; this is not proof of zero
+      traffic or of non-indexing. Small disclosed demand plus an entirely
+      passed current-chart promise supports maintenance, not a forecast.
+      The description/lead still promise a complete chart only through
+      Oct 31. Add current-date–Dec 31 H/L rows from Port Townsend 9444900
+      (Nov 29 readiness: 33 dates / 127 extrema), preserve September–October
+      rows as history, and recompute the remaining daylight/2027 first-Good
+      distinctions over the complete data. Re-fetch Fort Worden and county
+      hours/pass/access sources. Update the Glass Beach companion link's
+      "through October 31" description when the target is extended. In
+      that companion paragraph, also scope the "December is the latest
+      complete month" claim to the current-and-next-month fact table:
+      the committed station file already has 116 January 2027 extrema
+      across all 31 days (58 highs/58 lows). Data availability does not
+      authorize January month-page publication before its indexing gate.
+
+At implementation, use same-day facts and official sources, preserve
+titles/slugs/original dates and held files, update `updated:` honestly,
+and pass the normal content build plus full numeric/link/rendered checks.
+Nov 30's weekly inspection and tool-indexing checkpoint comes first;
+Fitzgerald is the strongest editorial candidate afterward. Evidence:
+`/Users/vanessa/Documents/Codex/2026-08-21/re/artifacts/tidewindow-health-2026-11-29/queue-evidence.json`
+and `horizon-scope-evidence.json` in the same directory.
+<!-- heartbeat-2026-11-29-refill:end -->
 
 <!-- heartbeat-2026-11-22-refill:start -->
 **Nov 22 heartbeat refill — five assignments writable this week.** Pacific

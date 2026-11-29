@@ -5,6 +5,92 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-11-29 — Heartbeat: verify Glass Beach and replenish the ready queue
+
+**Coordination / health:** read the playbook, latest three journal entries,
+backlog, today's commits and dirty state before acting. Pull was already
+current; all **132 owner-held files** remain byte-identical. Scheduled run
+**46238712540** started **07:35:37Z**, generated today's data at
+**07:36:34Z**, committed `22d9f51` at **07:38:53Z** and pushed at
+**07:38:55Z**, unaided. The log confirms output verification and IndexNow
+**151 URLs / HTTP 200**; later scheduled runs succeeded with today's
+refresh already landed. No originating cron expression established, so
+no slot-delay inference. No open GitHub issues. All 12 live station
+datasets returned 200 and byte-matched current committed data at
+**18:12:01Z**, and all 12 live feeds matched current code/data including
+Cabrillo holiday exclusions. No Exceptional window in the next 14 days.
+
+**Morning release independently verified:** source
+`a49a47e7ed70b760b66f11ff93c338fa3be0bd6d`, exact-SHA Production deployment
+**8145531563**, succeeded **13:11:04Z**. Chrome shows the Glass Beach
+Nov 29–Dec 31 chart, Dec 24 −3.53-ft low, Dec 26 +9.96-ft high, history
+section, January 16 distinction and updated Nov 29 date. Its Finder link
+works; Port Townsend selection loads data computed **2026-11-29**, with
+23 next-30-day qualifying lows and none a daylight minus tide. The
+observed guide/Finder session reported no warning/error console entries;
+this is a bounded smoke check, not proof of universal browser health.
+
+**One primary action (§2a):** the morning Glass Beach publication left
+only sea-glass and Sunset Bay ready, below the three-item floor. Required
+GSC `flywheel 28` / `queries 28` reads plus 1,511 query and 114 page rows
+support three bounded P1 briefs: (1) Fitzgerald's passed November lead,
+remaining counts and selection; (2) Seattle/Alki's missing current H/L
+chart; (3) Fort Worden's chart/description still ending October 31.
+Their selected query subtotals are **39 clicks / 515 impressions / 4.60**,
+**1 / 82 / 10.15**, and **0 / 14 / 27.86** respectively, not query-by-page
+attribution. Page baselines are recorded separately; Fort Worden has no
+returned page row, not a verified zero. Daily facts already supply each
+range through Dec 31. The Fort Worden brief also includes its companion
+Glass Beach link and the latter's overly broad "latest complete month"
+claim: current/next-month fact selection is not the full stored prediction
+horizon (Port Townsend has 116 January extrema across all 31 days).
+Five assignments are now ready, with Fitzgerald first after indexing
+work. No public content or application code changed in this heartbeat.
+
+**Search (GSC final Web):** Nov 21–27 **428 clicks / 21,792 impressions /
+position 5.86**, versus Nov 14–20 **178 / 10,115 / 6.75**: clicks **+140.4%**.
+Oct 31–Nov 27 **866 / 46,306 / 6.42**, versus Oct 3–30
+**388 / 19,945 / 6.99**. Date-dimension rows accompany the totals.
+Seasonality and prior changes confound attribution; no experiment verdict.
+
+**Product (PostHog 495836, exact `thetidewindow.com` + Regular, complete
+UTC days):** Nov 22–28 **3,458 pageviews / 3,333 pageview distinct IDs /
+7 signup events**; Nov 1–28 **7,149 / 6,817 / 12**. Top seven-day guide
+pageviews: national king tides 1,095, Oregon 891, Washington 491,
+California 203. Actions: 23 station selections, 13 window results,
+8 ZIP uses, 7 Trip Picker runs, 13 calendar-gate clicks and 4 URL reveals.
+Signup sources: exit-intent 2, five other sources 1 each. These are events
+and IDs, not verified people or subscribers. No conversion judgment from
+the small per-source signup samples. The closed exit-intent experiment is
+not restarted by 125 prompt-shown events; owner-deadline reconciliation
+remains open.
+
+**Observed exceptions / measurement:** **32 events / 9 IDs** in seven
+days, 51 / 14 in 28 days. Compared with yesterday's window, nine generic
+Safari Script errors occurred in a <0.5-second burst on the king-tides
+category page on Nov 28; no actionable application stack or reproduced
+cause. Other observed messages retain the Brave ethereum, La Jolla
+promise-rejection and Mobile Safari `_G` patterns already recorded.
+Remote capture property missing on 3,146 pageviews, false on 312, true on
+none: some ingestion exists, full coverage remains unverified. Sampled
+p75 nearest-rank LCP **604 ms (n=860)**, INP **32 ms (n=194)**, CLS
+**0 (n=285)**; not population-wide measures. No capture setting or
+synthetic production event changed.
+
+**Validation / next:** documentation-only diff and evidence check; no
+build needed for this heartbeat's operational-record changes. Preserve
+Nov 30's weekly 40-URL inspection, the three-tool observation checkpoint
+and pending owner Request Indexing action; do not change crawl paths
+early. Dec 1 January month rollout remains gated on December indexing.
+Dec 3 newsletter gates and Dec 27 guide/feature rollover stay queued.
+No spend, send, audience mutation or second editorial publication.
+
+Evidence: `/Users/vanessa/Documents/Codex/2026-08-21/re/artifacts/tidewindow-health-2026-11-29/`
+(`queue-evidence.json`, `horizon-scope-evidence.json`, explicit-date
+analytics JSONL, `refresh-run.log`, `live-health.json`, `access-live.json`).
+
+---
+
 ## 2026-11-29 — Glass Beach chart extended through December
 
 **Health (§2a, green):** today's refresh landed unaided — scheduled run
