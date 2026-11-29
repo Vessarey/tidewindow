@@ -50,6 +50,12 @@ Rendered page checked in `out/`: new range heading, −3.53 ft row,
 renders 2026-11-29. Diff review: only the one article changed; velocity
 0 new articles this week (refresh pass, within caps).
 
+**Publication:** `a49a47e` (article) and `1440859` (docs) pushed;
+exact-SHA Production deployment **8145531563** succeeded. Live page
+verified at thetidewindow.com: new Nov 29–Dec 31 range heading, the
+−3.53 ft Dec 24 row, the dated history section, the WA king-tides link
+and the January 16, 2027 claims all render.
+
 **Metrics snapshot (PostHog 495836, $host exactly thetidewindow.com,
 Nov 22–28 complete UTC days):** 3,453 pageviews / 3,329 distinct IDs,
 **7 newsletter_signup events**, 23 station selections, 13 window results,
