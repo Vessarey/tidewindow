@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-11-28",
+ "generated_on": "2026-11-29",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2113,11 +2113,6 @@
   {
    "commonName": "Black Tegula",
    "scientificName": "Tegula funebralis",
-   "count": 25
-  },
-  {
-   "commonName": "Mossy Chiton",
-   "scientificName": "Mopalia muscosa",
    "count": 24
   },
   {
@@ -2131,9 +2126,14 @@
    "count": 23
   },
   {
-   "commonName": "California Mussel",
-   "scientificName": "Mytilus californianus",
-   "count": 18
+   "commonName": "Mossy Chiton",
+   "scientificName": "Mopalia muscosa",
+   "count": 23
+  },
+  {
+   "commonName": "White-speckled Dorid",
+   "scientificName": "Doriopsilla fulva",
+   "count": 19
   }
  ]
 }

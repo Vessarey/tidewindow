@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-11-28",
+ "generated_on": "2026-11-29",
  "source": "NOAA CO-OPS station 9435380 (South Beach) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "newport-or",
@@ -2084,22 +2084,22 @@
   {
    "commonName": "Horned Nudibranch",
    "scientificName": "Hermissenda crassicornis",
-   "count": 68
+   "count": 74
   },
   {
    "commonName": "Northern Leopard Dorid",
    "scientificName": "Diaulula odonoghuei",
-   "count": 66
+   "count": 69
   },
   {
    "commonName": "Branched Dendronotid",
    "scientificName": "Dendronotus venustus",
-   "count": 42
+   "count": 44
   },
   {
    "commonName": "White-and-orange-tipped Nudibranch",
    "scientificName": "Antiopella fusca",
-   "count": 35
+   "count": 39
   },
   {
    "commonName": null,
@@ -2114,12 +2114,12 @@
   {
    "commonName": "Opalescent Nudibranch",
    "scientificName": "Hermissenda opalescens",
-   "count": 24
+   "count": 27
   },
   {
    "commonName": "Fisher's Aeolid",
    "scientificName": "Orienthella piunca",
-   "count": 23
+   "count": 24
   },
   {
    "commonName": "White-crusted Aeolid",
@@ -2129,7 +2129,7 @@
   {
    "commonName": "White-lined Dirona",
    "scientificName": "Dirona albolineata",
-   "count": 18
+   "count": 21
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-11-28",
+ "generated_on": "2026-11-29",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -454,16 +454,16 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-11-28",
-   "weekday": "Sat",
-   "low_ft": -0.735,
-   "low_time_local": "6:40 PM",
-   "window_local": "4:05 PM–9:30 PM",
-   "arrive_by_local": "5:40 PM",
-   "daylight_min": 38,
-   "score": 48,
-   "band": "Fair",
-   "weekend_or_holiday": true
+   "date": "2026-12-08",
+   "weekday": "Tue",
+   "low_ft": -0.72,
+   "low_time_local": "3:11 PM",
+   "window_local": "12:40 PM–5:55 PM",
+   "arrive_by_local": "2:11 PM",
+   "daylight_min": 243,
+   "score": 60,
+   "band": "Good",
+   "weekend_or_holiday": false
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [
@@ -2080,7 +2080,7 @@
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 45
+   "count": 49
   },
   {
    "commonName": "Hunchback Doris",
@@ -2090,7 +2090,7 @@
   {
    "commonName": "Yellow Umbrella Slug",
    "scientificName": "Tylodina fungina",
-   "count": 24
+   "count": 26
   },
   {
    "commonName": "California Aglaja",
@@ -2100,7 +2100,7 @@
   {
    "commonName": "Owl Limpet",
    "scientificName": "Lottia gigantea",
-   "count": 21
+   "count": 22
   },
   {
    "commonName": "Lesser Two-spot Octopus",
@@ -2120,11 +2120,11 @@
   {
    "commonName": "Salt-and-pepper Doris",
    "scientificName": "Aegires albopunctatus",
-   "count": 16
+   "count": 17
   },
   {
-   "commonName": "Banded Tegula",
-   "scientificName": "Agathistoma eiseni",
+   "commonName": "Verrill's Two-spot Octopus",
+   "scientificName": "Octopus bimaculatus",
    "count": 11
   }
  ]

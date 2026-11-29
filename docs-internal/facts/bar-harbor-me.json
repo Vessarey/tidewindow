@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-11-28",
+ "generated_on": "2026-11-29",
  "source": "NOAA CO-OPS station 8413320 (Bar Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "bar-harbor-me",
@@ -2000,20 +2000,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-11-28",
-   "weekday": "Sat",
-   "low_ft": 0.303,
-   "low_time_local": "6:55 AM",
-   "window_local": "5:55 AM–7:50 AM",
-   "arrive_by_local": "5:55 AM",
-   "daylight_min": 65,
-   "score": 28,
-   "band": "Skip",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 121,
-   "min_to_sun_edge": 10
-  },
-  {
    "date": "2026-11-29",
    "weekday": "Sun",
    "low_ft": 0.565,
@@ -2082,6 +2068,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 226,
    "min_to_sun_edge": 63
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Wed",
+   "low_ft": -1.38,
+   "low_time_local": "3:48 PM",
+   "window_local": "2:00 PM–5:30 PM",
+   "arrive_by_local": "2:48 PM",
+   "daylight_min": 117,
+   "score": 58,
+   "band": "Fair",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 236,
+   "min_to_sun_edge": 9
   }
  ],
  "species_last60d_5km": [
@@ -2101,6 +2101,11 @@
    "count": 5
   },
   {
+   "commonName": "Northern Lacuna",
+   "scientificName": "Lacuna vincta",
+   "count": 4
+  },
+  {
    "commonName": "Pearly Topshell",
    "scientificName": "Margarites helicinus",
    "count": 4
@@ -2108,11 +2113,6 @@
   {
    "commonName": "Common Atlantic Slippersnail",
    "scientificName": "Crepidula fornicata",
-   "count": 3
-  },
-  {
-   "commonName": "Northern Lacuna",
-   "scientificName": "Lacuna vincta",
    "count": 3
   },
   {
