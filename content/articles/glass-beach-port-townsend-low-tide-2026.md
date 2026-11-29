@@ -1,8 +1,8 @@
 ---
 title: "Glass Beach Tides: Timing the Walk from North Beach in Port Townsend"
-description: "Glass Beach tide chart from Port Townsend station predictions: every high and low Oct 21–Nov 30, 2026, zero remaining daylight windows, 2027 lows."
+description: "Glass Beach tide chart from Port Townsend station predictions: every high and low Nov 29–Dec 31, 2026, zero remaining daylight windows, 2027 lows."
 date: "2026-09-12"
-updated: "2026-10-21"
+updated: "2026-11-29"
 category: "beachcombing"
 station: "port-townsend-wa"
 tags: ["glass beach", "port townsend", "sea glass", "north beach", "mccurdy point", "low tide walk", "beachcombing"]
@@ -12,7 +12,7 @@ faq:
   - q: "How far is the walk from North Beach to Glass Beach?"
     a: "Published route descriptions give about three miles one way from North Beach toward Glass Beach, with McCurdy Point along the route; Beachcombing Magazine describes a six-mile round trip. These older descriptions provide geographical context, not a current condition report or a walking-time guarantee."
   - q: "Which Port Townsend low-water windows remain in 2026?"
-    a: "None. As of October 21, every remaining below-+1.0-ft interval at NOAA station 9444900 through December 31, 2026 has no daylight overlap at all. The year's last four qualifying windows — September 22 and October 5–7, all scoring Skip — have passed. In the available predictions, the next window with at least 30 minutes of daylight overlap is January 16, 2027."
+    a: "None. As of November 29, all 24 remaining below-+1.0-ft intervals at NOAA station 9444900 through December 31, 2026 have no daylight overlap at all. The year's last four qualifying windows — September 22 and October 5–7, all scoring Skip — have passed. In the available predictions, the next window with at least 30 minutes of daylight overlap is January 16, 2027."
   - q: "Why is there sea glass at Glass Beach?"
     a: "A 2017 Spokesman-Review report describes Glass Beach as a former city dump used until the 1960s, with waves continuing to uncover and tumble discarded glass. That history explains the material; it does not predict what a particular visit will find."
   - q: "What does the March 15, 2027 row show?"
@@ -24,7 +24,7 @@ sources:
   - "https://www.beachcombingmagazine.com/blogs/news/port-townsend-s-glass-beach"
 ---
 
-**NOAA station 9444900 (Port Townsend) has no remaining 2026 windows below +1.0 ft MLLW with at least 30 minutes of daylight overlap. The last four — September 22 and October 5–7 — have passed, and every remaining below-+1-ft interval through December 31 falls entirely in darkness. The next qualifying window in the available predictions is January 16, 2027. The chart below now covers October 21 – November 30, 2026; the 2027 rows are comparisons, not a reopening schedule.**
+**NOAA station 9444900 (Port Townsend) has no remaining 2026 windows below +1.0 ft MLLW with at least 30 minutes of daylight overlap — re-verified November 29 against the full committed predictions. All 24 remaining below-+1-ft intervals through December 31 fall entirely in darkness. The next qualifying window in the available predictions is January 16, 2027. The chart below now covers November 29 – December 31, 2026; the 2027 rows are comparisons, not a reopening schedule.**
 
 A tide chart is useful here, but it cannot supply the whole walking plan. **The +1.0-ft threshold is not a verified route-access cutoff for Glass Beach.** It is the shared threshold in Tidewindow's [methodology](/methodology/), used to compare low-water periods across stations. No route-specific passability threshold, turnaround rule or walking-duration allowance is established by these tables.
 
@@ -47,17 +47,61 @@ The selection below covered September 12–December 31, 2026 at Port Townsend wh
 | Tue, Oct 6, 2026 | +0.28 | 6:56 AM | 5:35 AM–8:25 AM | 67 min | 22 · Skip |
 | Wed, Oct 7, 2026 | +0.88 | 7:54 AM | 7:35 AM–8:20 AM | 45 min | 14 · Skip |
 
-*Computed September 12, 2026 from NOAA station 9444900 predictions and Tidewindow's daylight calculation; re-verified against the committed predictions on October 21, by which date all four had passed. Heights are feet relative to the station's MLLW datum; all times are local. The score combines depth, daylight and calendar factors, not route access.*
+*Computed September 12, 2026 from NOAA station 9444900 predictions and Tidewindow's daylight calculation; re-verified against the committed predictions on October 21 and again November 29. Heights are feet relative to the station's MLLW datum; all times are local. The score combines depth, daylight and calendar factors, not route access.*
 
 October 5 made the distinction clear. Its low was at 5:48 AM, before sunrise. The below-+1-ft period lasted from 3:55 AM to 7:55 AM—four hours, or 240 minutes—but only 39 minutes overlapped daylight. That did not describe four daylight hours on the beach.
 
 October 6 had the most daylight overlap of these four rows, at 67 minutes, while October 5 had the highest score, 27. Both rankings were station comparisons, and the table never established a walkable route on any of the four dates.
 
-**October, November and December each have 22 lows below +1 ft at this station, but after October 7 none meets the daylight-overlap criterion** (re-verified October 21). That is a result of this station filter, not an announcement that Glass Beach is closed. The full station tide chart below and the [October](/beaches/wa/port-townsend-wa/2026-10/) and [November](/beaches/wa/port-townsend-wa/2026-11/) Port Townsend calendars include the complete daily high/low predictions, including dates that do not appear in this short selection.
+**October, November and December each have 22 lows below +1 ft at this station, but after October 7 none meets the daylight-overlap criterion** (re-verified November 29). That is a result of this station filter, not an announcement that Glass Beach is closed. The full station tide chart below and the [November](/beaches/wa/port-townsend-wa/2026-11/) and [December](/beaches/wa/port-townsend-wa/2026-12/) Port Townsend calendars include the complete daily high/low predictions, including dates that do not appear in this short selection.
 
-## Glass Beach tide chart: Port Townsend predictions, October 21 – November 30, 2026
+## Glass Beach tide chart: Port Townsend predictions, November 29 – December 31, 2026
 
-There is no separate tide gauge at Glass Beach; the chart for this shoreline is the Port Townsend station's, NOAA 9444900. The table below lists every predicted high and low there from October 21 through November 30, 2026 — November is the latest complete month in the committed prediction files. Heights are feet relative to MLLW, times are local, including the November 1 return to Pacific Standard Time. It answers one question — when the station predicts low water — and cannot answer the other two a walker needs: whether the route is passable at that height, and whether there is enough daylight around it.
+There is no separate tide gauge at Glass Beach; the chart for this shoreline is the Port Townsend station's, NOAA 9444900. The table below lists every predicted high and low there from November 29 through December 31, 2026 — December is the latest complete month in the committed prediction files. Heights are feet relative to MLLW; all times are local Pacific Standard Time. It answers one question — when the station predicts low water — and cannot answer the other two a walker needs: whether the route is passable at that height, and whether there is enough daylight around it.
+
+| Date | Lows (MLLW) | Highs (MLLW) |
+|---|---|---|
+| Sun, Nov 29 | −1.83 ft @ 12:45 AM · +6.62 ft @ 2:55 PM | +9.59 ft @ 9:12 AM · +6.94 ft @ 6:27 PM |
+| Mon, Nov 30 | −0.63 ft @ 1:39 AM · +5.49 ft @ 4:39 PM | +9.50 ft @ 9:56 AM · +6.00 ft @ 7:59 PM |
+| Tue, Dec 1 | +0.78 ft @ 2:34 AM · +4.14 ft @ 5:40 PM | +9.40 ft @ 10:36 AM · +5.33 ft @ 9:55 PM |
+| Wed, Dec 2 | +2.29 ft @ 3:31 AM · +2.76 ft @ 6:23 PM | +9.28 ft @ 11:11 AM |
+| Thu, Dec 3 | +3.80 ft @ 4:32 AM · +1.47 ft @ 6:58 PM | +5.46 ft @ 12:16 AM · +9.13 ft @ 11:40 AM |
+| Fri, Dec 4 | +5.14 ft @ 5:39 AM · +0.37 ft @ 7:28 PM | +6.33 ft @ 2:00 AM · +8.94 ft @ 12:06 PM |
+| Sat, Dec 5 | +6.21 ft @ 6:47 AM · −0.49 ft @ 7:56 PM | +7.39 ft @ 3:13 AM · +8.74 ft @ 12:28 PM |
+| Sun, Dec 6 | +6.96 ft @ 7:51 AM · −1.09 ft @ 8:25 PM | +8.31 ft @ 4:08 AM · +8.54 ft @ 12:50 PM |
+| Mon, Dec 7 | +7.42 ft @ 8:51 AM · −1.45 ft @ 8:54 PM | +8.99 ft @ 4:53 AM · +8.36 ft @ 1:14 PM |
+| Tue, Dec 8 | +7.64 ft @ 9:46 AM · −1.59 ft @ 9:26 PM | +9.40 ft @ 5:33 AM · +8.19 ft @ 1:41 PM |
+| Wed, Dec 9 | +7.70 ft @ 10:39 AM · −1.54 ft @ 10:00 PM | +9.57 ft @ 6:10 AM · +8.03 ft @ 2:13 PM |
+| Thu, Dec 10 | +7.63 ft @ 11:32 AM · −1.36 ft @ 10:37 PM | +9.59 ft @ 6:46 AM · +7.84 ft @ 2:49 PM |
+| Fri, Dec 11 | +7.47 ft @ 12:29 PM · −1.05 ft @ 11:15 PM | +9.51 ft @ 7:21 AM · +7.60 ft @ 3:30 PM |
+| Sat, Dec 12 | +7.20 ft @ 1:37 PM · −0.62 ft @ 11:54 PM | +9.42 ft @ 7:54 AM · +7.28 ft @ 4:13 PM |
+| Sun, Dec 13 | +6.78 ft @ 2:53 PM | +9.34 ft @ 8:25 AM · +6.83 ft @ 5:02 PM |
+| Mon, Dec 14 | −0.05 ft @ 12:33 AM · +6.17 ft @ 3:50 PM | +9.28 ft @ 8:53 AM · +6.25 ft @ 6:06 PM |
+| Tue, Dec 15 | +0.70 ft @ 1:12 AM · +5.37 ft @ 4:23 PM | +9.23 ft @ 9:19 AM · +5.62 ft @ 7:26 PM |
+| Wed, Dec 16 | +1.66 ft @ 1:50 AM · +4.35 ft @ 4:50 PM | +9.18 ft @ 9:44 AM · +5.13 ft @ 8:59 PM |
+| Thu, Dec 17 | +2.81 ft @ 2:31 AM · +3.12 ft @ 5:19 PM | +9.13 ft @ 10:09 AM · +5.08 ft @ 10:52 PM |
+| Fri, Dec 18 | +4.08 ft @ 3:17 AM · +1.74 ft @ 5:51 PM | +9.09 ft @ 10:35 AM |
+| Sat, Dec 19 | +5.38 ft @ 4:17 AM · +0.30 ft @ 6:26 PM | +5.78 ft @ 1:19 AM · +9.10 ft @ 11:01 AM |
+| Sun, Dec 20 | +6.51 ft @ 5:31 AM · −1.07 ft @ 7:04 PM | +6.93 ft @ 2:49 AM · +9.17 ft @ 11:28 AM |
+| Mon, Dec 21 | +7.33 ft @ 6:44 AM · −2.23 ft @ 7:45 PM | +8.02 ft @ 3:43 AM · +9.28 ft @ 11:58 AM |
+| Tue, Dec 22 | +7.82 ft @ 7:47 AM · −3.08 ft @ 8:28 PM | +8.89 ft @ 4:27 AM · +9.38 ft @ 12:35 PM |
+| Wed, Dec 23 | +8.02 ft @ 8:44 AM · −3.52 ft @ 9:14 PM | +9.48 ft @ 5:08 AM · +9.41 ft @ 1:21 PM |
+| Thu, Dec 24 | +7.97 ft @ 9:39 AM · −3.53 ft @ 10:01 PM | +9.81 ft @ 5:49 AM · +9.29 ft @ 2:16 PM |
+| Fri, Dec 25 | +7.69 ft @ 10:38 AM · −3.10 ft @ 10:49 PM | +9.95 ft @ 6:28 AM · +8.97 ft @ 3:19 PM |
+| Sat, Dec 26 | +7.18 ft @ 11:42 AM · −2.27 ft @ 11:37 PM | +9.96 ft @ 7:08 AM · +8.40 ft @ 4:23 PM |
+| Sun, Dec 27 | +6.42 ft @ 12:55 PM | +9.91 ft @ 7:46 AM · +7.60 ft @ 5:31 PM |
+| Mon, Dec 28 | −1.09 ft @ 12:25 AM · +5.40 ft @ 2:13 PM | +9.83 ft @ 8:22 AM · +6.64 ft @ 6:45 PM |
+| Tue, Dec 29 | +0.38 ft @ 1:12 AM · +4.19 ft @ 3:27 PM | +9.72 ft @ 8:56 AM · +5.75 ft @ 8:14 PM |
+| Wed, Dec 30 | +2.04 ft @ 1:58 AM · +2.92 ft @ 4:32 PM | +9.55 ft @ 9:28 AM · +5.34 ft @ 10:21 PM |
+| Thu, Dec 31 | +3.75 ft @ 2:47 AM · +1.56 ft @ 5:21 PM | +9.33 ft @ 9:57 AM |
+
+*Computed November 29, 2026 from NOAA station 9444900 predictions, MLLW. Sunday, December 13 and Sunday, December 27 each have a single predicted low within the calendar day; their overnight lows fall just after midnight on December 14 and December 28.*
+
+For planning a long shoreline walk, this chart remains almost entirely a caution. All 19 minus tides in the range land between 7:04 PM and 1:39 AM local time — after sunset or hours before sunrise — including the deepest, −3.53 ft at 10:01 PM on Thursday, December 24. None of the 33 dates has a below-+1.0-ft period with any daylight overlap at all. The other side of those late-December nights is high water: the range's highest predicted high, +9.96 ft at 7:08 AM on Saturday, December 26, falls during the December dates covered in the [Washington king tides guide](/guides/king-tides-washington-2027/). The per-date daylight-window math is on the [November](/beaches/wa/port-townsend-wa/2026-11/) and [December](/beaches/wa/port-townsend-wa/2026-12/) calendar pages, and the [Port Townsend and Fort Worden guide](/guides/port-townsend-fort-worden-tide-pools-2026/) reads this same station chart in tide-pool terms rather than walk-timing terms.
+
+## The October 21 – November 28 chart, kept as history
+
+Every date in the table below is now past; the rows stay here as a dated record. As computed October 21, all 24 minus tides in the original October 21 – November 30 span land between 8:11 PM and 3:07 AM local time, the deepest −3.51 ft at 10:14 PM on Wednesday, November 25, and none of those dates has a below-+1.0-ft period with at least 30 minutes of daylight overlap. The November 29 and 30 rows, verified identical in the current data, now appear in the current chart above.
 
 | Date | Lows (MLLW) | Highs (MLLW) |
 |---|---|---|
@@ -100,12 +144,8 @@ There is no separate tide gauge at Glass Beach; the chart for this shoreline is 
 | Thu, Nov 26 | +7.73 ft @ 10:47 AM · −3.34 ft @ 11:02 PM | +9.71 ft @ 6:43 AM · +8.90 ft @ 3:17 PM |
 | Fri, Nov 27 | +7.68 ft @ 11:51 AM · −2.76 ft @ 11:52 PM | +9.75 ft @ 7:33 AM · +8.49 ft @ 4:08 PM |
 | Sat, Nov 28 | +7.34 ft @ 1:12 PM | +9.69 ft @ 8:23 AM · +7.82 ft @ 5:11 PM |
-| Sun, Nov 29 | −1.83 ft @ 12:45 AM · +6.62 ft @ 2:55 PM | +9.59 ft @ 9:12 AM · +6.94 ft @ 6:27 PM |
-| Mon, Nov 30 | −0.63 ft @ 1:39 AM · +5.49 ft @ 4:39 PM | +9.50 ft @ 9:56 AM · +6.00 ft @ 7:59 PM |
 
-*Computed October 21, 2026 from NOAA station 9444900 predictions, MLLW. Friday, November 13 has no predicted low within the calendar day; its overnight lows fall on the neighboring dates.*
-
-For planning a long shoreline walk, this chart is almost entirely a caution. All 24 minus tides in the range land between 8:11 PM and 3:07 AM local time — after sunset or hours before sunrise — including the deepest, −3.51 ft at 10:14 PM on Wednesday, November 25. None of the 41 dates in the table has a below-+1.0-ft period with at least 30 minutes of daylight overlap. The per-date daylight-window math is on the [October](/beaches/wa/port-townsend-wa/2026-10/) and [November](/beaches/wa/port-townsend-wa/2026-11/) calendar pages, and the [Port Townsend and Fort Worden guide](/guides/port-townsend-fort-worden-tide-pools-2026/) reads this same station chart in tide-pool terms rather than walk-timing terms.
+*Computed October 21, 2026 from NOAA station 9444900 predictions, MLLW; every date above has passed. Friday, November 13 had no predicted low within the calendar day; its overnight lows fell on the neighboring dates.*
 
 ## Selected low-water windows in early 2027
 
@@ -119,7 +159,7 @@ These are the **five lowest qualifying lows in the October 1, 2026–March 31, 2
 | Wed, Feb 17, 2027 | −1.64 | 7:06 PM | 4:40 PM–10:00 PM | 57 min | 55 · Fair |
 | Mon, Mar 15, 2027 | −0.77 | 4:24 PM | 2:20 PM–6:50 PM | 270 min | 60 · Good |
 
-*Computed September 12, 2026 from the same station predictions and re-verified against the October 21, 2026 committed data. The selection is ranked by low height before being displayed chronologically; it is not a full-season ranking by daylight or score.*
+*Computed September 12, 2026 from the same station predictions and re-verified against the November 29, 2026 committed data. The selection is ranked by low height before being displayed chronologically; it is not a full-season ranking by daylight or score.*
 
 The first qualifying window of 2027 in these predictions is earlier than any row above: January 16, a +0.62 ft low at 4:49 PM with 56 daylight minutes, scoring 22 (Skip). It qualifies on the 30-minute overlap rule without being among the five lowest, which is why it does not appear in the selection.
 
