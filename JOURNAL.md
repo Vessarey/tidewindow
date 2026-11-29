@@ -5,6 +5,69 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-11-29 — Glass Beach chart extended through December
+
+**Health (§2a, green):** today's refresh landed unaided — scheduled run
+**46238712540** (3m22s, started 07:35:37Z) pushed `22d9f51` "data: daily
+NOAA refresh 2026-11-29"; the later 11:03Z run skipped as already fresh
+(9s), consistent with the guard. Second consecutive unaided scheduled
+refresh after the Nov 26/27 test fixes. No open GitHub issues (first
+`gh issue list` hit a GitHub 504; retry returned clean). Pull used
+`--autostash`; all owner-held files (three articles, wording.test.mjs,
+newsletter drafts, seo-refresh dirs) remain untouched and uncommitted
+per the standing hold.
+
+**Primary action (§2e / BACKLOG P1, queued Nov 22, flagged next in the
+Nov 28 heartbeat):** `a49a47e` extends the Glass Beach guide
+(`glass-beach-port-townsend-low-tide-2026`) past its Oct 21–Nov 30 chart,
+which ran out tomorrow. New chart Nov 29–Dec 31 from today's Port
+Townsend fact sheet (generated_on 2026-11-29): 33 dates / 127 extrema,
+19 minus tides all between 7:04 PM and 1:39 AM, deepest −3.53 ft
+Dec 24 at 10:01 PM, Dec 13/27 single-low footnote. Recomputed over the
+complete committed window range, not a selection: all 24 remaining
+below-+1-ft intervals through Dec 31 have 0 daylight minutes (lead, FAQ 3
+and the 22-lows paragraph re-dated accordingly), and Jan 16, 2027 remains
+the first qualifying window (+0.62 ft, 4:49 PM, 56 min, 22 Skip) with
+Jan 17 (−0.48 ft, score 43) second. The five 2027 selection rows match
+today's king_season_oct26_mar27_lowest5_daylight block to the hundredth.
+Passed Oct 21–Nov 28 rows kept as a dated history table; the Nov 29–30
+overlap rows were verified identical before trimming (history intro
+avoids past tense for Nov 30, which is tomorrow). Calendar links rolled
+October/November → November/December; one added cross-link: the range's
++9.96 ft Dec 26 high now points to the WA king tides guide. Fort Worden
+guide's "through October 31" description re-checked against that file —
+still accurate. Sources: all four re-fetched 200 at write time; the
+Jefferson County "one of the few public access beaches" quote and
+Beachcombing Magazine's six-mile round trip confirmed on-page. No access,
+walking-time or passability claim derived from station data; route-access
+disclaimers retained verbatim.
+
+**Quality gates:** plain `npm run build` green twice (before and after a
+tense fix) — 164 pages, verify-output OK (12 stations × 6 months, 151
+sitemap URLs), all postbuild suites 0 failures incl. 17/17 access.
+Rendered page checked in `out/`: new range heading, −3.53 ft row,
++9.96 ft row, history section and king-tides link all present; `updated`
+renders 2026-11-29. Diff review: only the one article changed; velocity
+0 new articles this week (refresh pass, within caps).
+
+**Metrics snapshot (PostHog 495836, $host exactly thetidewindow.com,
+Nov 22–28 complete UTC days):** 3,453 pageviews / 3,329 distinct IDs,
+**7 newsletter_signup events**, 23 station selections, 13 window results,
+7 Trip Picker runs. Top paths: national king tides 1,093, Oregon 898,
+Washington 477, California 199, Seattle 2026-11 calendar 95. IDs are not
+verified people; still below the 30-event signup verdict floor.
+
+**Next:** Nov 30 — weekly §2a′ `gsc-query.mjs inspect 40` indexing read
+(tool-indexing checkpoint; owner Request Indexing still pending). Dec 1 —
+monthly rollover (§2c) gated on December indexing for January month
+pages. Thursday Dec 3 — newsletter per the standing ritual; recheck
+Resend events before the send. Dec 27 — P0 roll of OR/WA king-tide
+leads and hub features to January. Ready P1 queue now two items:
+sea-glass and Sunset Bay (refill threshold is three — next run should
+refill per §2a after the Nov 30 indexing read).
+
+---
+
 ## 2026-11-28 — Heartbeat: retire passed November leads in the two December-featured guides
 
 **Coordination / health:** read today's operator entry and commits first;

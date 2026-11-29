@@ -912,7 +912,20 @@ comes before the next routine editorial assignment.
       predictions distinct from each shoreline's timing and NPS crossing
       guidance; no tide-derived permission for the Bar Island route.
 
-- [ ] **Glass Beach — extend the current chart through December.**
+- [x] **Glass Beach — extend the current chart through December.**
+      DONE 2026-11-29 (`a49a47e`): chart rolled to Nov 29–Dec 31 (33 dates /
+      127 extrema from the same-day fact sheet); 19 minus tides all between
+      7:04 PM and 1:39 AM, deepest −3.53 ft Dec 24 10:01 PM; zero
+      daylight-overlap windows across all 24 remaining below-+1-ft
+      intervals, re-verified over the complete committed window range, as
+      was the Jan 16, 2027 first-qualifying claim (+0.62 ft, 4:49 PM,
+      56 min, 22 Skip) and the five 2027 selection rows. Oct 21–Nov 28
+      rows archived as a dated history table (Nov 29–30 overlap rows
+      verified identical before trimming). Calendar links rolled to
+      Nov/Dec; +9.96 ft Dec 26 range high added with a WA king-tides
+      guide link. All four sources re-fetched 200; both quoted claims
+      confirmed on-page. Build + verify-output + 123 tests green.
+      Original brief:
       Target existing `glass-beach-port-townsend-low-tide-2026`.
       Exact queries: `glass beach port townsend tide chart` 1 / 14 / 5.86;
       `north beach port townsend tide chart` 0 / 6 / 10.50;
