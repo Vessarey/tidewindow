@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-11-29",
+ "generated_on": "2026-11-30",
  "source": "NOAA CO-OPS station 9444900 (Port Townsend) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "port-townsend-wa",
@@ -1865,11 +1865,6 @@
    "commonName": "Striped Dogwinkle",
    "scientificName": "Nucella ostrina",
    "count": 3
-  },
-  {
-   "commonName": "Hedgpeth's Sapsucker",
-   "scientificName": "Elysia hedgpethi",
-   "count": 2
   },
   {
    "commonName": "Mossy Chiton",

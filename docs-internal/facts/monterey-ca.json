@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-11-29",
+ "generated_on": "2026-11-30",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2098,22 +2098,17 @@
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 30
+   "count": 31
   },
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 27
+   "count": 28
   },
   {
    "commonName": "Noble Dorid",
    "scientificName": "Peltodoris nobilis",
    "count": 26
-  },
-  {
-   "commonName": "Black Tegula",
-   "scientificName": "Tegula funebralis",
-   "count": 24
   },
   {
    "commonName": null,
@@ -2131,9 +2126,14 @@
    "count": 23
   },
   {
+   "commonName": "Black Tegula",
+   "scientificName": "Tegula funebralis",
+   "count": 23
+  },
+  {
    "commonName": "White-speckled Dorid",
    "scientificName": "Doriopsilla fulva",
-   "count": 19
+   "count": 20
   }
  ]
 }
