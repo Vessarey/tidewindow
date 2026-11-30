@@ -5,6 +5,100 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-11-30 — Heartbeat: correct renewed Mora Road closure; verify tool indexing
+
+**Coordination / health:** read the playbook, newest journal/backlog entries,
+today's commits and dirty state first; pull was already current. Morning
+Fitzgerald source `b991ab3` has exact-SHA Production deployment **8166843772**,
+succeeded **13:17:16Z**; the new December lead, selection and date render live.
+Scheduled NOAA run **46382792767** started **08:33:59Z**, generated data at
+**08:34:39Z**, committed `022cdf4` at **08:36:53Z**, and pushed at
+**08:36:55Z**, unaided. Output verification passed; IndexNow **151 URLs /
+HTTP 200**. Later slots skipped with today's refresh present. Originating
+cron expression not established; no inferred slot delay. No open GitHub issues.
+All **12 live station datasets** byte-matched committed data at **18:18Z**;
+all **12 live ICS feeds** matched current code/data, including Cabrillo's
+holiday exclusions. No Exceptional window in the next 14 days. Chrome
+Fitzgerald → Finder navigation worked; Pillar Point loaded the Nov 30 data
+with 26 qualifying lows / 14 daylight minus tides. No warning/error console
+entries in that bounded session; not a claim of universal browser health.
+
+**One primary action — current access accuracy:** today's NPS re-fetch found
+Mora Road **Closed**, row dated **Nov 24**, replacing the five guides' Nov 20
+Open reports. The general conditions page still cites an incoming storm;
+the direct 18:20Z fetch has a **Nov 30** page-update date (newer than the
+web reader's Nov 29 snapshot). Neither Mora Road notice gives a reopening
+date. The Rialto destination page remains updated Jul 31 with its expired
+Oct 15 construction notice. Source `880d486` updates five notices, three FAQs,
+and the La Push lead; preserves the August construction history and the
+separation between station predictions and beach/trail access. No new cause,
+closure scope, destination recommendation or reopening date inferred.
+This correction outranked routine editorial work; no second article published.
+
+**Validation / release:** isolated plain build passed on locked Next 16.4.6:
+**123 tests, zero failures**, 12 stations × 6 months and **151 sitemap URLs**
+verified. Final source-date correction included in the final build. All
+**163 table rows** are byte-identical; **23 rendered FAQ answers** match
+source, all five notices/dates render, and **73 unique internal links**
+resolve. All three changed-claim source URLs fetched 200. Diff contains only
+the five article files; all **132 owner-held files** remain byte-identical.
+Pushed normally to main; exact-SHA Production deployment **8174561201**
+succeeded **18:23:39Z**. All five public pages and their affected FAQ schema
+now show Closed, the Nov 24 road row and the Nov 30 conditions citation.
+
+**Indexing checkpoint:** independently re-read four tool inspections. Year
+Heatmap and Golden Hour are now **Submitted and indexed**, with first crawls
+**Nov 25** and **Nov 28**. Finder remains indexed (last crawl Nov 9).
+Trip Picker alone remains Discovered – currently not indexed, without a
+last crawl. Keep the morning decision: no further on-page crawl changes;
+next review **Dec 7**, optional owner Request Indexing applies only to Trip
+Picker. The morning 40-URL sample was not duplicated.
+
+**Search (GSC final Web, inclusive Pacific dates):** Nov 22–28 **462 clicks /
+22,028 impressions / position 5.91**, versus Nov 15–21 **198 / 10,850 / 6.51**
+(clicks +133.3%). Nov 1–28 **933 / 48,187 / 6.40**, versus Oct 4–31
+**390 / 20,012 / 6.97**. Date-dimension rows accompany property totals.
+Seasonality and earlier changes confound attribution; no causal verdict.
+The California guide's first 14 complete post-release days (Nov 15–28)
+returned **38 clicks / 3,462 impressions / position 6.39**. Its three
+original target queries contributed 6 clicks / 140 impressions within that
+page's query report; other/anonymized queries are separate. This establishes
+search exposure above the sample floor, not incremental lift or conversion.
+Keep the useful guide; no retitle or new variant.
+
+**Product (PostHog 495836, exact thetidewindow.com + Regular, complete UTC
+days):** Nov 23–29 **3,371 pageviews / 3,249 pageview distinct IDs / 7 signup
+events**; Nov 2–29 **7,323 / 6,986 / 11**. Seven-day leading guides:
+national king tides 1,048 views, Oregon 910, Washington 444, California 186.
+Actions: 23 station selections, 13 window results, 7 ZIP uses, 7 Trip Picker
+runs, 12 calendar-gate clicks and 4 URL reveals. Signup sources: exit-intent
+2, five other sources 1 each. Events and IDs are not verified people or
+subscribers. Per-source conversion samples remain small; the closed
+exit-intent experiment is not reopened by 119 prompt impressions, and its
+separate owner-deadline reconciliation remains pending.
+
+**Exceptions / limits:** 31 exception events / 8 IDs in seven days, 51 / 14
+in 28 days; no new Nov 29 exception row. Known Brave ethereum, generic
+Safari, La Jolla rejection and Mobile Safari patterns remain unlocalized.
+Capture flag absent on 3,073 pageviews, false on 298, true on none; full
+coverage is unverified. Sampled p75 nearest-rank LCP **612 ms (n=811)**,
+INP **32 ms (n=185)**, CLS **0 (n=271)**, not population-wide measures.
+PostHog connector required reauthentication and GSC Wizard required a paid
+subscription; configured read-only API fallbacks succeeded. No new access,
+spending, send, audience mutation or synthetic exception injection.
+
+**Next:** recheck NPS's three access pages, preserving the closure unless
+current evidence changes. Dec 1 January month-page rollout remains gated on
+December indexing; MLLW's first review is due then. Four content briefs stay
+ready (Seattle/Alki, Fort Worden, sea-glass, Sunset Bay). Dec 3 newsletter
+preview/facts/consent/suppression gates and Dec 27 OR/WA rollover stay queued.
+
+Evidence: `/Users/vanessa/Documents/Codex/2026-08-21/re/artifacts/tidewindow-health-2026-11-30/`
+(source snapshots, explicit-date analytics, inspection and California readout,
+refresh log, live-data/feed checks, final build and render checks).
+
+---
+
 ## 2026-11-30 — Weekly indexing checkpoint; Fitzgerald rolled past November
 
 **Health (§2a, green):** today's refresh landed unaided — scheduled run

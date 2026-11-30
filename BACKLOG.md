@@ -5,6 +5,19 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Nov 30 heartbeat — correct renewed Mora Road closure.**
+      Source `880d486` updates five notices, three FAQs and the La Push
+      lead to NPS's Closed row dated Nov 24. Direct Nov 30 conditions
+      fetch also reports the road closed, citing an incoming storm;
+      neither road notice gives a reopening date. The old Rialto
+      construction notice and August history remain separate. Final
+      isolated build passes 123 tests; 163 unchanged table rows,
+      23 rendered FAQ answers and 73 internal links verified. Production
+      deployment 8174561201 succeeded and all five pages verified live.
+      All 132 held files preserved. Read-only follow-up confirms Year
+      Heatmap and Golden Hour indexed; Trip Picker alone awaits crawling
+      and retains the Dec 7 review. See today's heartbeat journal.
+
 - [x] **Nov 29 heartbeat — ready queue replenished after Glass Beach.**
       The morning release left only sea-glass and Sunset Bay ready, below
       the three-item floor. Added three bounded, evidence-backed briefs
@@ -1360,9 +1373,14 @@ Preserve owner-held files and the distinct newsletter/experiment gates.
       build, 93 tests, 150-URL verification, desktop/mobile layout and
       calendar/Finder navigation pass. Fresh selected-query baseline
       remains 0 clicks / 30 impressions / position 8.87 (Oct 16–Nov 12).
-      Review after 14 complete post-release days plus GSC final-data lag;
-      no early traffic verdict. MLLW, sea-glass and Sunset Bay leave three
-      ready assignments. See Nov 14 heartbeat journal. Original brief:
+      **Nov 30 first review:** Nov 15–28 (14 complete post-release
+      days, GSC final Web) yields 38 clicks / 3,462 impressions / position
+      6.39 for this page; its three original target queries contribute
+      6 clicks / 140 impressions. Search exposure meets the floor, but
+      seasonality and the absence of a control prevent a causal lift
+      claim; no conversion verdict. Keep the guide without a new variant.
+      At publication, MLLW, sea-glass and Sunset Bay left three ready
+      assignments. See Nov 14 heartbeat journal. Original brief:
       Intended new slug `king-tides-california-2027`.
       Exact queries: `king tides san diego 2027` 0 / 12 / 9.17;
       `king tides san diego 2026 times` 0 / 8 / 8.13;
@@ -3970,6 +3988,12 @@ implementation; preserve historical evidence and the owner's Haystack hold.
       additional edit. Restore Rialto/Hole-in-the-Wall to shared recommendations
       only with sufficient current access evidence, never from an elapsed date,
       tide score or road-open label alone. No physical-route clearance claimed.
+      **Nov 30:** road table Closed (row Nov 24); direct conditions
+      fetch updated Nov 30 also reports closure, citing an incoming storm.
+      No reopening date in either Mora Road notice. Five guides and
+      three FAQs corrected and verified live in `880d486`; the Rialto
+      destination page still retains its expired Oct 15 notice. Recheck
+      all three sources; no shared destination restoration.
       **Nov 19:** road table Open (row Nov 16), general conditions still
       closed due to storm damage (page Nov 17), Rialto notice still expired.
       All five notices and three FAQs updated to describe this disagreement;
