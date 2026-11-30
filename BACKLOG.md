@@ -149,8 +149,17 @@ with the date; add discoveries at the appropriate tier.
       La Jolla remains the next ready P1 item. See Nov 17 heartbeat journal
       for remaining development audit findings and operational gates.
 
-- [ ] **Pending owner (2-minute task): Request Indexing for the three
-      never-crawled tool URLs.** **Nov 23 inspection and heartbeat readback:**
+- [ ] **Pending owner (now a 1-minute task): Request Indexing for
+      `/tools/trip-picker/` only.** **Nov 30 weekly inspection:**
+      `/tools/year-heatmap/` (first crawl Nov 25) and `/tools/golden-hour/`
+      (first crawl Nov 28) are now **Submitted and indexed** with no
+      on-page change since the Nov 16 lastmod fix — two of the three
+      resolved inside the observation window, so no circuit breaker and
+      no §2f off-site escalation yet. Trip Picker alone remains
+      "Discovered – currently not indexed", never crawled; it keeps the
+      same observation stance through the Dec 7 inspection, and the owner
+      request below now applies to that single URL.
+      **Nov 23 inspection and heartbeat readback:**
       `/tools/trip-picker/`, `/tools/year-heatmap/` and `/tools/golden-hour/`
       all report "Discovered – currently not indexed", with no last crawl.
       Trip Picker and Year Heatmap progressed from Nov 16's "URL is unknown
@@ -851,7 +860,16 @@ not query-by-page attribution or complete demand. These briefs address
 missing current chart coverage or passed-date framing on existing pages;
 they do not justify new competing URLs or title/conversion experiments.
 
-- [ ] **Fitzgerald — retire the passed November lead and remaining counts.**
+- [x] **Fitzgerald — retire the passed November lead and remaining counts.**
+      DONE 2026-11-30 (`b991ab3`): lead, FAQs and the score-60 selection
+      now count from Nov 30 — 14 daylight minus tides remain, all in
+      December (5th–11th and 20th–26th); November's six score-60 rows
+      kept as a dated history table; all 61 Nov–Dec chart rows verified
+      byte-identical against the same-day fact sheet; county hours and
+      reserve pages re-fetched (unchanged); species tally refreshed.
+      Dec 5–7 in-hours lows now stated alongside Dec 20–23. Build and
+      verify-output green. See the 2026-11-30 journal.
+      Original brief:
       Target `fitzgerald-marine-reserve-tide-pooling-2026`. Exact queries:
       `fitzgerald marine reserve tide chart` **25 clicks / 398 impressions /
       position 4.58**; `tide chart fitzgerald marine reserve` **6 / 55 / 4.64**;

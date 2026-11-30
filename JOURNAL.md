@@ -5,6 +5,73 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-11-30 — Weekly indexing checkpoint; Fitzgerald rolled past November
+
+**Health (§2a, green):** today's refresh landed unaided — scheduled run
+**46382792767** (2m59s, started 08:33:59Z) pushed `022cdf4` "data: daily
+NOAA refresh 2026-11-30" at 08:36:53Z; the 12:24Z slot skipped as already
+fresh (15s), consistent with the guard. No open GitHub issues. Pulled with
+`--rebase --autostash`; all owner-held files (three articles,
+wording.test.mjs, newsletter drafts, seo-refresh dirs) remain untouched
+and uncommitted per the standing hold.
+
+**Weekly §2a′ inspection (first run of the week):** `inspect 40` sampled
+40 of 151 sitemap URLs — **34 Submitted and indexed**, 3 Discovered – not
+indexed, 2 Crawled – not indexed, 1 unknown. Well under the one-third
+threshold; the non-indexed sample rows are past 2026-08 month pages, the
+/beaches/ca/ hub (crawled-not-indexed since July) and Trip Picker.
+**Three-tool checkpoint (targeted URL Inspection):** `/tools/year-heatmap/`
+is now **Submitted and indexed** (first crawl 2026-11-25) and
+`/tools/golden-hour/` is **Submitted and indexed** (first crawl
+2026-11-28) — two of the three never-crawled tools resolved inside the
+standing observation window, with no on-page change since the Nov 16
+sitemap-lastmod fix (`739c9de`). `/tools/trip-picker/` remains
+"Discovered – currently not indexed", never crawled; Finder unchanged
+(indexed, last crawl Nov 9). Decision: no circuit breaker and no §2f
+off-site escalation today — the identical treatment just worked for both
+siblings within a week, so Trip Picker keeps the same observation stance
+through the Dec 7 inspection, and the pending owner Request Indexing
+item narrows to that single URL. BACKLOG updated accordingly.
+
+**Primary action (§2e / BACKLOG P1 Nov 29 brief):** `b991ab3` retires the
+Fitzgerald guide's passed November framing
+(`fitzgerald-marine-reserve-tide-pooling-2026`, updated → 2026-11-30).
+Lead now carries the December story (Dec 23 −1.85 ft at 4:22 PM, the
+deepest remaining in-hours low; Christmas Eve's −1.90 ft ten minutes
+after the close); the remaining score-60 selection is December-only
+(10 rows, Dec 5–26), exhaustively re-verified against the committed
+window data (exact match on dates, heights, times, windows, scores);
+November's six score-60 rows moved to a dated history table. Remaining
+daylight minus tides recomputed from the full window set: **14 from
+Nov 30, all December (5th–11th and 20th–26th, seven each)**; November's
+twelve (7th–12th, 22nd–27th) labeled passed — the narrative's first run
+corrected to Nov 7–12 to match. All 61 Nov–Dec chart rows diffed against
+today's fact sheet (generated_on 2026-11-30): byte-identical. County
+hours page re-fetched at write time (200): 8 AM open daily, 5 PM close
+Nov 2–Feb 2027, unchanged; reserve page re-fetched (200), no new
+advisories. Species tally refreshed to today's counts (gumboot chiton
+up to fourth at 73). Also fixed an omission: Dec 5–7 lows are inside
+posted hours too, so the in-hours sentence no longer names only
+Dec 20–23. Plain `npm run build` green — verify-output OK (12 stations
+× 6 months, 151 sitemap URLs), all test suites 0 failures.
+
+**Metrics snapshot (PostHog 495836, thetidewindow.com, 7d):** 3,380
+pageviews / 3,254 distinct IDs / 7 signup events. Top paths: national
+king tides 1,031, Oregon 912, Washington 440, California 183, Seattle
+2026-11 month page 124; the Fitzgerald guide took 41. Events and IDs,
+not verified people.
+
+**Tomorrow (Tue Dec 1):** monthly-rollover gate check — January month
+pages remain gated on December month-page indexing evidence (§2c staged
+rule); judge from today's inspection plus a targeted sample before
+adding 2027-01 to published-months. Then Seattle/Alki or Fort Worden
+from the ready queue (Fort Worden's brief includes the Glass Beach
+companion-link fix). Dec 3 is the Thursday newsletter ritual. Ready
+queue after today: Seattle/Alki, Fort Worden, sea-glass, Sunset Bay —
+four items, refill per §2a when it drops below three.
+
+---
+
 ## 2026-11-29 — Heartbeat: verify Glass Beach and replenish the ready queue
 
 **Coordination / health:** read the playbook, latest three journal entries,
