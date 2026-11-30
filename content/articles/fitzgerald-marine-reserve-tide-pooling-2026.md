@@ -2,23 +2,23 @@
 title: "Fitzgerald Marine Reserve Tide Chart 2026: Low Tide Schedule, Best Days, and the 8 AM Catch"
 description: "A 2026 tide chart and low-tide schedule for Fitzgerald Marine Reserve, computed from NOAA station 9414131 — and which lows actually fit the posted hours."
 date: "2026-07-03"
-updated: "2026-11-08"
+updated: "2026-11-30"
 category: "station-guides"
 station: "pillar-point-ca"
 tags: ["fitzgerald marine reserve", "moss beach", "pillar point harbor", "tide chart", "tide table", "low tide schedule", "tide pooling"]
 faq:
   - q: "Which remaining 2026 low falls within Fitzgerald Marine Reserve's posted hours?"
-    a: "Among the remaining predictions in our July 1–December 31 record, December 23 has the deepest low within posted hours: −1.85 ft MLLW at 4:22 PM (NOAA station 9414131). Its 1:30–7:35 PM modeled window overlaps the 8 AM–5 PM schedule for 3 hours 30 minutes; sunset is 4:56 PM. November's deepest in-hours low is November 24's −1.64 ft at 4:31 PM, 29 minutes before the close. Neither a modeled interval nor posted hours verifies reef access."
+    a: "Among the remaining predictions in our July 1–December 31 record, December 23 has the deepest low within posted hours: −1.85 ft MLLW at 4:22 PM (NOAA station 9414131). Its 1:30–7:35 PM modeled window overlaps the 8 AM–5 PM schedule for 3 hours 30 minutes; sunset is 4:56 PM. November's deepest in-hours low was November 24's −1.64 ft at 4:31 PM, 29 minutes before the close. Neither a modeled interval nor posted hours verifies reef access."
   - q: "Where can I find a Fitzgerald Marine Reserve tide table for today?"
     a: "Tidewindow's Pillar Point Harbor station page shows the next seven days of highs and lows for NOAA station 9414131, the prediction station for the Moss Beach reef, and each monthly calendar page carries a complete day-by-day high-and-low table that refreshes daily. NOAA's own predictions page for station 9414131 is the primary source."
   - q: "Does a modeled tide window tell me when to arrive or leave Fitzgerald Marine Reserve?"
-    a: "No. It estimates when the reference-station tide is below +1.0 ft MLLW, not a walking-time allowance or site-access window. On November 24, 2026, the modeled interval is 1:45–7:40 PM and posted hours end at 5 PM: 3 hours 15 minutes overlap, with sunset at 4:53 PM. That calculation does not establish how much time a visit needs. Current county conditions and access guidance are separate from the tide calculation."
+    a: "No. It estimates when the reference-station tide is below +1.0 ft MLLW, not a walking-time allowance or site-access window. On December 23, 2026, the modeled interval is 1:30–7:35 PM and posted hours end at 5 PM: 3 hours 30 minutes overlap, with sunset at 4:56 PM. That calculation does not establish how much time a visit needs. Current county conditions and access guidance are separate from the tide calculation."
   - q: "Is parking free at Fitzgerald Marine Reserve?"
     a: "Yes. Per San Mateo County Parks and the Friends of Fitzgerald Marine Reserve, there is no cost for individual admission or parking. The lot is on Lake Street between California and Nevada Streets in Moss Beach (reserve address: 200 Nevada Ave). Groups of fewer than 15 can visit without a reservation; groups of 15 or more need one, at no fee."
   - q: "Can you collect shells or touch marine life at Fitzgerald Marine Reserve?"
     a: "No. San Mateo County Parks regulations say to observe by looking only — do not touch or handle marine life, place animals in containers, or remove shells, vegetation, rocks, or marine life. The reserve overlaps the Montara State Marine Reserve, where the take of all living marine resources is prohibited, and no fishing is allowed."
   - q: "How many daylight minus tides are left at Fitzgerald Marine Reserve in 2026?"
-    a: "25 from November 8 through the end of the year at NOAA station 9414131: 11 in November (the November 8–12 run and the November 22–27 run) and 14 in December. December is the richest month left. Daylight here means the modeled low-tide window overlaps daylight by at least 30 minutes — the low itself can still fall after sunset."
+    a: "14 from November 30 through the end of the year at NOAA station 9414131, all in December: the December 5–11 run and the December 20–26 run, seven days each. November's twelve — the 7th–12th and the 22nd–27th, six days each — have passed. Daylight here means the modeled low-tide window overlaps daylight by at least 30 minutes — the low itself can still fall after sunset."
 sources:
   - "https://tidesandcurrents.noaa.gov/stationhome.html?id=9414131"
   - "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414131/harcon.json"
@@ -29,7 +29,7 @@ sources:
   - "https://fitzgeraldreserve.org/faq"
 ---
 
-**The deepest remaining 2026 low inside Fitzgerald Marine Reserve's posted hours is December 23: −1.85 ft MLLW at 4:22 PM at NOAA station 9414131, 38 minutes before the 5 PM winter close. Nearer term, November 22–27 strings six consecutive minus-tide days together, bottoming at −1.77 ft on Wednesday, November 25 at 5:20 PM — 20 minutes after closing. This is reference-station timing, not verified reef access. The November–December chart and remaining-season comparisons follow.**
+**The deepest remaining 2026 low inside Fitzgerald Marine Reserve's posted hours is December 23: −1.85 ft MLLW at 4:22 PM at NOAA station 9414131, 38 minutes before the 5 PM winter close. The season's deepest low overall, Christmas Eve's −1.90 ft, lands at 5:10 PM — ten minutes after it. Fourteen daylight minus tides remain this year, all in December: a mid-depth run the 5th–11th, then the king run the 20th–26th. This is reference-station timing, not verified reef access. The November–December chart and remaining-season comparisons follow.**
 
 ## When is the lowest tide at Fitzgerald Marine Reserve in 2026?
 
@@ -46,13 +46,13 @@ Tidewindow uses [Pillar Point Harbor (9414131)](/beaches/ca/pillar-point-ca/) in
 | 7 | Thu, Nov 26 | −1.68 | 6:12 PM | No — 1 h 12 min after close |
 | 8 | Tue, Nov 24 | −1.64 | 4:31 PM | **Yes** — 29 min before close |
 
-Re-verified 2026-11-08 against the current NOAA station 9414131 predictions — every height, time, and in-hours verdict is unchanged; the July rows are history, kept for the record. Hours per San Mateo County Parks. (One number moved a hundredth between our August and September checks: December 23 predicts −1.85 ft, not −1.86.)
+Re-verified 2026-11-30 against the current NOAA station 9414131 predictions — every height, time, and in-hours verdict is unchanged; the July and November rows are history, kept for the record. Hours per San Mateo County Parks. (One number moved a hundredth between our August and September checks: December 23 predicts −1.85 ft, not −1.86.)
 
 Two of eight. That is the whole story of this reserve in one column. San Mateo County Parks opens Fitzgerald at 8:00 AM every day of the year, holidays included, and closes it on a seasonal schedule: 8:00 PM through Labor Day, then down in steps — 7:00 PM after Labor Day, 6:00 PM from October 12, and 5:00 PM from November 2 through February.
 
 ## Fitzgerald Marine Reserve tide chart: November – December 2026
 
-The chart below is the complete high-and-low schedule for station 9414131 from November 1 through December 31 — every predicted extreme, not just the pool-friendly lows. Dates before November 8 have already passed; they stay so the month reads whole. Times are local; heights are feet above MLLW, so a negative low means water below the average lowest tide line. Whether a given low is low *enough* is its own question — [How Low Does the Tide Need to Be for Tide Pools?](/guides/how-low-does-the-tide-need-to-be-for-tide-pools/) tests the common −0.5 ft rule against the 2026 predictions.
+The chart below is the complete high-and-low schedule for station 9414131 from November 1 through December 31 — every predicted extreme, not just the pool-friendly lows. The November dates have now passed; they stay so the month reads whole. Times are local; heights are feet above MLLW, so a negative low means water below the average lowest tide line. Whether a given low is low *enough* is its own question — [How Low Does the Tide Need to Be for Tide Pools?](/guides/how-low-does-the-tide-need-to-be-for-tide-pools/) tests the common −0.5 ft rule against the 2026 predictions.
 
 | Date | Lows (MLLW) | Highs (MLLW) |
 |---|---|---|
@@ -118,7 +118,7 @@ The chart below is the complete high-and-low schedule for station 9414131 from N
 | Wed, Dec 30 | +1.72 ft @ 10:30 AM · +1.39 ft @ 9:51 PM | +5.37 ft @ 3:55 AM · +3.81 ft @ 3:57 PM |
 | Thu, Dec 31 | +1.18 ft @ 11:42 AM · +2.00 ft @ 10:37 PM | +5.57 ft @ 4:40 AM · +3.43 ft @ 5:33 PM |
 
-Computed 2026-11-08 from NOAA station 9414131 predictions. Read it with the reserve's clock in mind. November runs deep twice: a mid-depth stretch November 8–12, bottoming at −0.67 ft on Monday the 9th at 4:51 PM — nine minutes before the 5 PM close that started November 2 — and the king run November 22–27, which bottoms at −1.77 ft on Wednesday the 25th, 20 minutes after that close and 27 minutes after the 4:53 PM sunset. December repeats the pattern deeper: a mid-depth run December 5–11, then December 20–26, where the 23rd's −1.85 ft lands at 4:22 PM inside posted hours and Christmas Eve's −1.90 ft — the season's deepest — lands at 5:10 PM, ten minutes after the close.
+Computed 2026-11-08 and re-verified row by row against the 2026-11-30 fact sheet — unchanged. Read it with the reserve's clock in mind. November ran deep twice: a mid-depth stretch November 7–12, bottoming at −0.67 ft on Monday the 9th at 4:51 PM — nine minutes before the 5 PM close that started November 2 — and the king run November 22–27, which bottomed at −1.77 ft on Wednesday the 25th, 20 minutes after that close and 27 minutes after the 4:53 PM sunset. December repeats the pattern deeper: a mid-depth run December 5–11, then December 20–26, where the 23rd's −1.85 ft lands at 4:22 PM inside posted hours and Christmas Eve's −1.90 ft — the season's deepest — lands at 5:10 PM, ten minutes after the close.
 
 ### How October 2026 ended (history)
 
@@ -145,26 +145,20 @@ Live day-by-day charts, with the daylight-window math attached, are on this stat
 | November | 12 | −1.77 ft — Wed, Nov 25, 5:20 PM | +6.96 ft — Wed, Nov 25, 9:50 AM |
 | December | 14 | −1.90 ft — Thu, Dec 24, 5:10 PM | +7.22 ft — Thu, Dec 24, 9:39 AM |
 
-Re-verified 2026-11-08 against the current fact sheet — November and December are unchanged, and October's completed month confirms its row (9 daylight minus tides; deepest −1.17 ft and highest +6.52 ft both on October 28); the September row is history, kept as computed 2026-09-17 (December's count was 15 in our September 5 check; one shallow interval no longer qualifies after a pipeline correction — see the [methodology](/methodology/)). Notice the pattern: in every remaining month, the deepest low and the highest high land on the same day. Those are the new- and full-moon alignments that drive the season's king tides — the [2026–2027 king tide calendar](/guides/king-tides-2026-2027-dates/) covers the high end of the same curve.
+Re-verified 2026-11-30 against the current fact sheet — December is unchanged, and November's completed month now confirms its row too (12 daylight minus tides; deepest −1.77 ft and highest +6.96 ft both on November 25), as October's did before it; the September row is history, kept as computed 2026-09-17 (December's count was 15 in our September 5 check; one shallow interval no longer qualifies after a pipeline correction — see the [methodology](/methodology/)). Notice the pattern: in every remaining month, the deepest low and the highest high land on the same day. Those are the new- and full-moon alignments that drive the season's king tides — the [2026–2027 king tide calendar](/guides/king-tides-2026-2027-dates/) covers the high end of the same curve.
 
 ## Why do the gate hours beat the tide table here?
 
 Look at where the deep lows land. July's cluster bottomed out between 4:45 and 5:33 AM — dawn events, hours before the gate. The November and December cluster bottoms out between 4:22 and 6:12 PM, right as the winter close arrives. The moon does not consult the county.
 
-December 23's 1:30–7:35 PM modeled interval overlaps the posted schedule until 5 PM: 3 h 30 min, with the −1.85 ft low at 4:22 PM and sunset at 4:56 PM. November 24's 1:45–7:40 PM interval overlaps it for 3 h 15 min, with the −1.64 ft low at 4:31 PM and sunset at 4:53 PM. These are clock comparisons, not usable-time allowances: they neither confirm local conditions nor include walking time, and the last few minutes before closing are after sunset.
+December 23's 1:30–7:35 PM modeled interval overlaps the posted schedule until 5 PM: 3 h 30 min, with the −1.85 ft low at 4:22 PM and sunset at 4:56 PM. November 24's 1:45–7:40 PM interval overlapped it for 3 h 15 min, with the −1.64 ft low at 4:31 PM and sunset at 4:53 PM. These are clock comparisons, not usable-time allowances: they neither confirm local conditions nor include walking time, and the last few minutes before closing are after sunset.
 
 ## What's left in 2026, and how much of it fits inside the gates?
 
-These are all remaining 2026 windows scoring at least 60, in chronological order from November 8. “Inside posted hours” is the overlap of the modeled below-+1-ft interval with the county's schedule, not an access or return-time guarantee. Daylight and current conditions remain separate constraints.
+These are all remaining 2026 windows scoring at least 60, in chronological order from November 30 — every one of them is in December. “Inside posted hours” is the overlap of the modeled below-+1-ft interval with the county's schedule, not an access or return-time guarantee. Daylight and current conditions remain separate constraints.
 
 | Date | Low (ft) | Time of low | Tide window | Inside posted hours | Score |
 |---|---|---|---|---|---|
-| Sun, Nov 8 | −0.60 | 4:13 PM | 1:55–6:45 PM | 3 h 05 min (5 PM close) | 68 |
-| Sun, Nov 22 | −0.70 | 3:01 PM | 12:40–5:35 PM | 4 h 20 min (5 PM close) | 70 |
-| Mon, Nov 23 | −1.28 | 3:45 PM | 1:10–6:40 PM | 3 h 50 min (5 PM close) | 72 |
-| Tue, Nov 24 | −1.64 | 4:31 PM | 1:45–7:40 PM | 3 h 15 min (low 29 min before the 5 PM close) | 79 |
-| Wed, Nov 25 | −1.77 | 5:20 PM | 2:30–8:35 PM | 2 h 30 min — low lands 20 min after the 5 PM close, 27 min after the 4:53 PM sunset | 75 |
-| Thu, Nov 26 | −1.68 | 6:12 PM | 3:20–9:25 PM | 1 h 40 min — low lands 1 h 12 min after the 5 PM close, 1 h 19 min after sunset | 75 |
 | Sat, Dec 5 | −0.27 | 2:44 PM | 12:35–5:10 PM | 4 h 25 min (5 PM close) | 60 |
 | Sun, Dec 6 | −0.59 | 3:24 PM | 1:00–6:05 PM | 4 h (5 PM close) | 67 |
 | Mon, Dec 7 | −0.76 | 4:01 PM | 1:30–6:50 PM | 3 h 30 min (5 PM close) | 60 |
@@ -176,15 +170,28 @@ These are all remaining 2026 windows scoring at least 60, in chronological order
 | Fri, Dec 25 | −1.72 | 5:58 PM | 3:10–9:05 PM | 1 h 50 min — low lands 58 min after the 5 PM close, 1 h 01 min after sunset | 77 |
 | Sat, Dec 26 | −1.31 | 6:45 PM | 4:05–9:40 PM | 55 min — low lands 1 h 45 min after the 5 PM close, 1 h 47 min after sunset | 60 |
 
-Computed 2026-11-08 from NOAA station 9414131 predictions and Tidewindow's window data: every remaining 2026 window the pipeline scores 60 or higher, in order. Hours per the [San Mateo County Parks seasonal schedule](https://www.smcgov.org/parks/fitzgerald-marine-reserve-hours), re-checked on November 8. Scores (0–100) combine depth, daylight overlap, weekend/holiday timing and a regional seasonal component; they do not include gates or route access. November 26 scores 75 even though its low is more than an hour after closing and sunset. A window can pass the daylight-overlap filter while its lowest point is in the dark.
+Computed 2026-11-30 from NOAA station 9414131 predictions and Tidewindow's window data: every remaining 2026 window the pipeline scores 60 or higher, in order. Hours per the [San Mateo County Parks seasonal schedule](https://www.smcgov.org/parks/fitzgerald-marine-reserve-hours), re-checked on November 30. Scores (0–100) combine depth, daylight overlap, weekend/holiday timing and a regional seasonal component; they do not include gates or route access. December 26 scores 60 even though its low is more than an hour after closing and sunset. A window can pass the daylight-overlap filter while its lowest point is in the dark.
 
-The November 22–24 and December 20–23 lows occur within posted hours; their interval overlaps are shown above, not promised visit durations. December 23 is the deepest remaining in-hours low in this record. October's score-60 windows — the 25th through the 27th — have passed, along with the month's deepest low, −1.17 ft on the 28th after the then-6 PM close; all are kept in the history section above. The [Pillar Point reef guide](/guides/pillar-point-tide-pools-2026/) covers the same reference station, and the [California tide pools comparison](/guides/best-tide-pools-california-2026/) compares Fitzgerald with other locations without making their access rules interchangeable.
+The December 5–7 and December 20–23 lows occur within posted hours; their interval overlaps are shown above, not promised visit durations. Only the last three — Christmas Eve through the 26th — land after the close. December 23 is the deepest remaining in-hours low in this record. The [Pillar Point reef guide](/guides/pillar-point-tide-pools-2026/) covers the same reference station, and the [California tide pools comparison](/guides/best-tide-pools-california-2026/) compares Fitzgerald with other locations without making their access rules interchangeable.
 
-By the monthly count, 25 daylight minus tides remain in 2026 from November 8: 11 in November (the 8th–12th and the 22nd–27th) and 14 in December (the 5th–11th and the 20th–26th) — where daylight means at least 30 minutes of window overlap, not light at the low itself.
+November's six score-60 windows have now passed and stay here for the record, as computed 2026-11-08 and unchanged at the November 30 re-check. The 22nd–24th lows fell within posted hours; the run's deepest, the 25th's −1.77 ft, came 20 minutes after the close:
+
+| Date | Low (ft) | Time of low | Tide window | Inside posted hours | Score |
+|---|---|---|---|---|---|
+| Sun, Nov 8 | −0.60 | 4:13 PM | 1:55–6:45 PM | 3 h 05 min (5 PM close) | 68 |
+| Sun, Nov 22 | −0.70 | 3:01 PM | 12:40–5:35 PM | 4 h 20 min (5 PM close) | 70 |
+| Mon, Nov 23 | −1.28 | 3:45 PM | 1:10–6:40 PM | 3 h 50 min (5 PM close) | 72 |
+| Tue, Nov 24 | −1.64 | 4:31 PM | 1:45–7:40 PM | 3 h 15 min (low 29 min before the 5 PM close) | 79 |
+| Wed, Nov 25 | −1.77 | 5:20 PM | 2:30–8:35 PM | 2 h 30 min — low lands 20 min after the 5 PM close, 27 min after the 4:53 PM sunset | 75 |
+| Thu, Nov 26 | −1.68 | 6:12 PM | 3:20–9:25 PM | 1 h 40 min — low lands 1 h 12 min after the 5 PM close, 1 h 19 min after sunset | 75 |
+
+October's score-60 windows — the 25th through the 27th — passed before that, along with the month's deepest low, −1.17 ft on the 28th after the then-6 PM close; all are kept in the history section above.
+
+By the monthly count, 14 daylight minus tides remain in 2026 from November 30, all in December: the 5th–11th and the 20th–26th, seven days each — where daylight means at least 30 minutes of window overlap, not light at the low itself.
 
 ## What will you actually see out there?
 
-The recent observation record near this station is still mostly a nudibranch parade. In the last 60 days, six of the seven most-logged species within 5 km of station 9414131 were sea slugs: Hopkins' rose nudibranch (59 observations), spotted dorid (58), opalescent nudibranch (54), Monterey dorid (39), Hilton's aeolid (32), and San Diego dorid (23) — with the gumboot chiton (17, in seventh) breaking the sweep. Tallied 2026-11-08 by the Tidewindow pipeline.
+The recent observation record near this station is still mostly a nudibranch parade. In the last 60 days, six of the seven most-logged species within 5 km of station 9414131 were sea slugs: Hopkins' rose nudibranch (101 observations), spotted dorid (85), Monterey dorid (78), opalescent nudibranch (65), Hilton's aeolid (46), and San Diego dorid (45) — with the gumboot chiton (73, now up to fourth) breaking the sweep. Tallied 2026-11-30 by the Tidewindow pipeline.
 
 Look, don't touch. County regulations are explicit: observe marine life "by looking only," don't handle animals or place them in containers even briefly, don't remove shells, vegetation, rocks, or marine life, and watch your step around barnacles, anemones, and mussels. The reserve sits within the Montara State Marine Reserve, where the take of all living marine resources is prohibited — no fishing anywhere in the reserve. Bringing kids? [Tidepooling With Kids](/guides/tidepooling-with-kids/) turns rules like these into a packing checklist and a way to pick windows children can actually work.
 
