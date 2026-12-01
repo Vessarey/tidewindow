@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-11-30",
+ "generated_on": "2026-12-01",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -2093,14 +2093,19 @@
    "count": 26
   },
   {
+   "commonName": "Owl Limpet",
+   "scientificName": "Lottia gigantea",
+   "count": 23
+  },
+  {
    "commonName": "California Aglaja",
    "scientificName": "Navanax inermis",
    "count": 22
   },
   {
-   "commonName": "Owl Limpet",
-   "scientificName": "Lottia gigantea",
-   "count": 22
+   "commonName": "Colorful Aeolid",
+   "scientificName": "Anteaeolidiella chromosoma",
+   "count": 19
   },
   {
    "commonName": "Lesser Two-spot Octopus",
@@ -2110,11 +2115,6 @@
   {
    "commonName": "Spanish Shawl",
    "scientificName": "Flabellinopsis iodinea",
-   "count": 18
-  },
-  {
-   "commonName": "Colorful Aeolid",
-   "scientificName": "Anteaeolidiella chromosoma",
    "count": 18
   },
   {

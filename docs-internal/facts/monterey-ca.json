@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-11-30",
+ "generated_on": "2026-12-01",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2101,14 +2101,19 @@
    "count": 31
   },
   {
+   "commonName": "Noble Dorid",
+   "scientificName": "Peltodoris nobilis",
+   "count": 28
+  },
+  {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
    "count": 28
   },
   {
-   "commonName": "Noble Dorid",
-   "scientificName": "Peltodoris nobilis",
-   "count": 26
+   "commonName": "Mossy Chiton",
+   "scientificName": "Mopalia muscosa",
+   "count": 25
   },
   {
    "commonName": null,
@@ -2118,11 +2123,6 @@
   {
    "commonName": "East Pacific Red Octopus",
    "scientificName": "Octopus rubescens",
-   "count": 23
-  },
-  {
-   "commonName": "Mossy Chiton",
-   "scientificName": "Mopalia muscosa",
    "count": 23
   },
   {
