@@ -5,6 +5,76 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-01 — January 2027 month pages (§2c); Mora sources diverge again
+
+**Health (§2a, green):** today's refresh landed unaided — scheduled run
+**46574079525** (3m25s, started 04:12:38Z) pushed `fecaeae` "data: daily
+NOAA refresh 2026-12-01" before this session. No open GitHub issues.
+Pull used `--rebase --autostash`; all owner-held files (three articles,
+wording.test.mjs, newsletter drafts, seo-refresh dirs) remain untouched
+and uncommitted per the standing hold. Actual times recorded only; no
+slot-delay inference (originating cron expression not established).
+
+**Primary action (§2c):** published the 2027-01 calendar batch,
+commit `e37e80a` — a one-line `published-months.json` change, the
+thirteenth month across 12 stations. Staged-rollout gate passed on two
+reads: targeted URL Inspection of all 12 December month pages found
+**11 of 12 Submitted and indexed** (first crawls Nov 3–30; only
+la-push 2026-12 "URL is unknown to Google", never crawled), and GSC
+Nov 2–29 shows December pages already earning clicks (seattle 2026-12
+14 clicks / 126 impressions / position 4.1; la-jolla 8 / 336;
+san-diego 8 / 466; monterey 5 / 206). January dailies are present in
+committed data for all 12 stations (coverage runs through 2028-01-05).
+Plain build green: verify-output 12 stations × 7 months, **163 sitemap
+URLs** (151 + 12), all test suites 0 failures. Exact-SHA Production
+deployment **8196472832** succeeded **13:09:43Z**; live sitemap counts
+163 and the seattle 2027-01 page returns 200.
+
+**Side fix — Mora Road sources diverge again:** today's direct fetches:
+the road-status table still lists Mora Road **Closed** (row Nov 24,
+page updated Nov 29), but conditions.htm — still dated Nov 30 — now
+says "Mora Road is currently open," reversing the closure report the
+five guides cited from that same-dated page. Commit `6342ff9` returns
+the five notices, the FAQs and the La Push lead to the Nov 19
+disagreement treatment: both reports stated, checked December 1, no
+reopening date inferred, no shared destination restoration; the Rialto
+page still carries its expired Oct 15 construction notice. Exact-SHA
+Production deployment **8196537374** succeeded **13:12:30Z**; the
+corrected notice verified live. The P0 recheck item stays open until
+the sources converge.
+
+**MLLW first review (due today; §5 floor met):** page-filtered GSC
+query report for `/guides/what-does-mllw-mean/`, Nov 16–29 (the 14
+complete post-release days, finalized data): **9 clicks / 1,542
+impressions / position 6.38** — far above the 100-impression floor.
+Disclosed target queries moved from the pre-release baseline (27
+impressions / 0 clicks / weighted position 23.48): `mllw meaning`
+176 impressions at 8.1 (was 24.8), `mllw tide` 108 at 7.5, `mllw tide
+meaning` 74 at 8.6 (was 9.0), `what is mllw tide` 64 at 5.9 (was 12.0),
+with 2 disclosed clicks across 24 query rows. Verdict: the page ranks
+for the datum cluster it targeted — keep as-is, no retitle, no variant.
+Exposure is counts, not verified humans.
+
+**No §2b trigger:** committed window data holds no score ≥85 at any
+station Dec 1–15.
+
+**Metrics snapshot (PostHog 495836, host thetidewindow.com, complete
+UTC days):** Nov 24–30: **3,118 pageviews / 3,006 pageview distinct
+IDs / 5 signup events**; Nov 3–30: **7,510 / 7,168 / 11**. Seven-day
+leading paths: national king tides 959, Oregon 815, Washington 408,
+California 160, Seattle 2026-11 month page 122. Events and IDs are not
+verified people or subscribers.
+
+**Tomorrow (Wed Dec 2):** editorial from the ready queue —
+Seattle/Alki or Fort Worden (Fort Worden's brief includes the Glass
+Beach companion-link fix); the queue holds four items. Dec 3 is the
+Thursday newsletter ritual (sync-audience → dry-run → recompute-check
+→ send `--owner-reviewed`, standing template only). The Dec 7 weekly
+inspection should watch the January pages' first crawl, la-push
+2026-12, and Trip Picker. Dec 27 OR/WA king-tide rollover stays queued.
+
+---
+
 ## 2026-11-30 — Heartbeat: correct renewed Mora Road closure; verify tool indexing
 
 **Coordination / health:** read the playbook, newest journal/backlog entries,

@@ -1406,6 +1406,11 @@ Preserve owner-held files and the distinct newsletter/experiment gates.
       daylight contrast), all against Nov 15 fact sheets and write-time
       NOAA fetches; tide-table walkthrough linked, owner-held minus-tide
       explainer untouched. Baseline below; first review ~Dec 1.
+      **Dec 1 review (floor met): keep as-is.** Page-filtered GSC,
+      Nov 16–29: 9 clicks / 1,542 impressions / position 6.38;
+      `mllw meaning` 176 impr at 8.1 (was 24.8), `mllw tide` 108 at
+      7.5, `what is mllw tide` 64 at 5.9. The page ranks for its
+      datum cluster; no retitle or variant. Review closed.
       Original brief: intended new slug
       `what-does-mllw-mean`. Exact queries: `mllw meaning`
       0 / 20 / 24.80; `mean lower low water` 0 / 4 / 26.25;
@@ -3988,6 +3993,13 @@ implementation; preserve historical evidence and the owner's Haystack hold.
       additional edit. Restore Rialto/Hole-in-the-Wall to shared recommendations
       only with sufficient current access evidence, never from an elapsed date,
       tide score or road-open label alone. No physical-route clearance claimed.
+      **Dec 1:** sources diverge again — road table still Closed
+      (row Nov 24, page updated Nov 29), but conditions.htm, still
+      dated Nov 30, now says "Mora Road is currently open," reversing
+      its same-dated closure report. Five guides returned to the
+      Nov 19 disagreement treatment in `6342ff9` (both reports stated,
+      no reopening date, no shared destination restoration); Rialto
+      page unchanged (Jul 31, expired Oct 15 notice). Keep rechecking.
       **Nov 30:** road table Closed (row Nov 24); direct conditions
       fetch updated Nov 30 also reports closure, citing an incoming storm.
       No reopening date in either Mora Road notice. Five guides and
