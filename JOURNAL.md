@@ -5,6 +5,93 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-01 — Heartbeat: verify January release and preserve remaining gates
+
+**Coordination / health:** read playbook, latest journal/backlog entries,
+today's commits and dirty state; pull was already current. Scheduled run
+**46574079525** started **04:12:38Z**, generated data at **04:13:37Z**, committed
+`fecaeae` at **04:15:58Z** and pushed at **04:16:01Z**, unaided. Its build
+verified 12 stations × six then-published months; IndexNow submitted **151
+URLs / HTTP 200** before the January release. The 16:11Z run skipped because
+today's refresh was present. No originating cron expression established;
+no slot-delay inference. No open GitHub issues. All **12 live station
+files** byte-matched committed data at **18:18Z**; all **12 feeds** match
+current code/data, including Cabrillo holiday exclusions. No Exceptional
+window through Dec 15. All **132 held files** remain byte-identical.
+
+**Morning releases independently verified:** January source `e37e80a`,
+exact-SHA Production deployment **8196472832**, succeeded **13:09:43Z**.
+All **12 January pages** return 200, appear in the **163-URL sitemap**,
+and match the committed qualifying-low and high/low-event counts. Every
+station's raw January data covers all **31 dates**. January is the
+**seventh published month**, July 2026–January 2027; this corrects the
+morning entry's "thirteenth month" wording. Chrome's Seattle January page
+shows the Dec 1 computation date, 22 qualifying lows and zero daylight
+minus tides, expands its 120-event H/L table, and opens the calendar form.
+No email submitted; no warning/error console entry in this bounded check.
+This is live verification, not a second rollout or a full-device audit.
+
+Mora source `6342ff9`, Production deployment **8196537374**, succeeded
+**13:12:30Z**. At **18:18Z**, direct NPS fetches still disagree: the road
+table is Closed (Nov 24 row, page updated Nov 29), while general conditions
+says open (page updated Nov 30). Rialto retains the expired Oct 15 notice.
+All five public notices and their affected FAQ schema correctly describe
+that disagreement and the Dec 1 check. No further access edit, reopening
+claim or shared destination restoration is justified.
+
+**Safe maintenance / decision boundaries:** only this journal and backlog
+changed. Clarified the duplicate P2 exit-prompt item to match the existing
+P0 authority-conflict record. Oct 1's recorded deadline read was 93 shown /
+2 signup events; its keep-live instruction conflicts with the earlier
+conditional retirement direction. A bounded historical audit through
+Oct 1's complete UTC day returns 96 shown / 2 signup events; that later
+cutoff does not replace the recorded deadline snapshot or resolve
+permission. No new owner override identified. Keep the experiment closed;
+no prompt removal, restart, extension or recurring readout was introduced.
+The MLLW review is already completed by the morning operator; its keep-as-is
+verdict stands, with exposure separated from causal lift and conversion.
+Four ready briefs remain, so no queue refill or second editorial release.
+Documentation diff reviewed; no application build needed for these records.
+
+**Search (GSC final Web, inclusive Pacific dates):** Nov 23–29 **475 clicks /
+21,322 impressions / position 6.01**, versus Nov 16–22 **218 / 12,003 / 6.30**
+(clicks +117.9%). Nov 2–29 **977 / 49,441 / 6.42**, versus Oct 5–Nov 1
+**389 / 20,047 / 7.00**. Date-dimension rows accompany property totals;
+seasonality and earlier changes prevent attribution to any one change.
+
+**Product (PostHog 495836, exact thetidewindow.com + Regular, complete UTC
+days):** Nov 24–30 **3,189 pageviews / 3,075 pageview distinct IDs / 7 signup
+events**; Nov 3–30 **7,471 / 7,130 / 11**. These are this afternoon's explicit
+query results; do not combine them with the morning snapshot. Seven-day top
+guides: national king tides 993, Oregon 828, Washington 417, California 170.
+Actions: 21 station selections, 15 window results, 7 ZIP uses, 7 Trip Picker
+runs, 11 calendar-gate clicks and 4 URL reveals. Signup sources: exit-intent
+2, five other sources 1 each. Events/IDs are not verified people/subscribers;
+per-source samples do not support a new conversion verdict.
+
+**Exceptions / limits:** 29 exception events / 7 IDs in seven days;
+53 / 15 in 28. Two Nov 30 events at the Oregon guide repeat the known Brave
+ethereum/Script-error pattern; no reproduced application cause. Capture
+flag missing on 2,917 pageviews, false on 272, true on none: full coverage
+remains unverified. Sample p75 nearest-rank LCP **614 ms (n=747)**,
+INP **32 ms (n=178)**, CLS **0 (n=242)**, not population-wide measures.
+PostHog connector needs reauthentication; GSC Wizard requires a subscription.
+Configured read-only fallbacks succeeded; no purchase or new access needed.
+
+**Next:** keep the four ready briefs for the daily operator. Recheck the
+three NPS pages; retain the qualified notices until evidence changes.
+Dec 3: established-template newsletter with actual-issue preview/fact,
+consent, suppression and adverse-event gates. Dec 7: January first crawls,
+La Push December and Trip Picker inspections; no premature crawl-path
+change. Dec 27: OR/WA guide leads and hub features roll to January together.
+No send, audience mutation, spend or production experiment in this run.
+
+Evidence: `/Users/vanessa/Documents/Codex/2026-08-21/re/artifacts/tidewindow-health-2026-12-01/`
+(explicit-date analytics, live January/data/feed checks, official-access
+snapshots, live notices, deployment statuses and refresh log).
+
+---
+
 ## 2026-12-01 — January 2027 month pages (§2c); Mora sources diverge again
 
 **Health (§2a, green):** today's refresh landed unaided — scheduled run

@@ -5,6 +5,16 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 1 heartbeat — January release verified across all 12 stations.**
+      All 12 new pages return 200, appear in the 163-URL sitemap, and match
+      current qualifying-low and H/L-event counts; each station has all
+      31 January dates. Seattle chart expansion and calendar-form opening
+      work in Chrome. Both morning deployments verified; all five Mora
+      notices match the continuing source disagreement. All 132 held files
+      preserved. Clarified the existing exit-prompt owner-decision hold;
+      no additional public content or application change. Dec 7 inspection
+      retains January, La Push December and Trip Picker. See journal.
+
 - [x] **Nov 30 heartbeat — correct renewed Mora Road closure.**
       Source `880d486` updates five notices, three FAQs and the La Push
       lead to NPS's Closed row dated Nov 24. Direct Nov 30 conditions
@@ -3569,12 +3579,16 @@ implementation; preserve historical evidence and the owner's Haystack hold.
       never reach the floor in useful time; the ZIP pathways shipped
       2026-08-31 serve the same intent on every device.
 - [ ] "Tidepooling 101 in 5 days" email course content (ships with Resend).
-- [ ] **2026-10-01 exit-intent owner deadline:** the experiment remains
-      closed-unmeasurable, but the 08-31 owner instruction above still calls
-      for retiring the prompt if it has fewer than 100 impressions on Oct 1.
-      Reconcile that surface-removal instruction at the deadline; do not
-      silently treat the 09-02 experiment closure as cancellation or restart
-      the experiment. No prompt change made in the 09-08 heartbeat.
+- [ ] **Owner decision pending — exit-intent retirement.** This is the
+      same unresolved authority conflict as the P0 "Owner reconciliation
+      still required" item, not a new scheduled experiment readout. Oct 1's
+      recorded deadline result was 93 impressions / 2 signup events, below
+      the Aug 31 owner's <100 retirement threshold; the morning keep-live
+      instruction conflicts with that direction. No owner override was
+      identified in the Dec 1 review. Keep the experiment closed and resolve
+      that conflict before altering the surface. The original retirement
+      direction has not been cancelled; no prompt change or new extension
+      is recorded. See the Oct 1 and Dec 1 heartbeat journals.
 - [ ] Print stylesheet polish for month pages (page-break rules).
 - [ ] 2-4 new stations: Crescent City CA (9419750), Westport WA (9441102),
       Woods Hole MA (8447930), Crystal River FL? — verify ids + tidepool
