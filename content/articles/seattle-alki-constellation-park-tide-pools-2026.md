@@ -1,8 +1,8 @@
 ---
 title: "Constellation Park Tide Pools 2026: Seattle & Alki Point Low-Tide Guide"
-description: "Seattle's last 2026 daylight minus tides ran Sep 8–10 (NOAA 9447130). The first 2027 minus-tide window is Feb 15; daylight lows return Mar 12."
+description: "Full December 2026 Seattle tide chart (NOAA 9447130), every high and low — and why daylight minus tides don't return until March 12, 2027."
 date: "2026-07-12"
-updated: "2026-11-07"
+updated: "2026-12-02"
 category: "station-guides"
 station: "seattle-wa"
 tags: ["constellation park tide pools", "seattle tide pools", "alki beach", "puget sound low tide", "west seattle tide pooling", "beach naturalists"]
@@ -27,7 +27,7 @@ sources:
 
 **Seattle's 2026 tidepool season is over. The year's last daylight minus tides at NOAA station 9447130 ran September 8–10, bottoming at −1.02 ft MLLW on Tuesday the 8th; every minus tide left in 2026 happens after dark. The next minus-tide window, February 15, 2027, bottoms out after sunset — a −0.47 ft low at 5:52 PM, about 19 minutes past the 5:32 PM sunset — and the first minus tide to bottom out in daylight is March 12, 2027. The place to keep on the list for next season is Constellation Park on the south side of Alki Point, where the Seattle Aquarium says pooling is best when the tide is below 2 feet; the first Exceptional windows of 2027 land the weekend of April 10–11.**
 
-Puget Sound is generous with daylight low water in summer and stingy the rest of the year. By mid-September the deep lows slide into the night, and from October through December every minus tide at the Seattle station happens in darkness. The 2026 season is now closed.
+Puget Sound is generous with daylight low water in summer and stingy the rest of the year. By mid-September the deep lows slide into the night, and from October through December every minus tide at the Seattle station happens in darkness. The 2026 season is now closed. For everything else December's water is doing — the night lows, the king-tide mornings, the shallow daytime lows in between — the [complete December tide chart](#seattle-tide-chart-december-2026-every-high-and-low) is further down this page.
 
 ## Constellation Park at a glance
 
@@ -76,6 +76,49 @@ The daylight lows return in 2027 on the spring schedule, which in Puget Sound me
 - **The real deep water:** May 7–9, 2027, bottoming at −3.18 ft on Saturday, May 8.
 
 *Computed 2026-11-07 from NOAA station 9447130 predictions, MLLW.*
+
+## Seattle tide chart: December 2026, every high and low
+
+The window tables above only show the days worth a trip. This one shows everything: all 58 predicted lows and 57 predicted highs at NOAA Seattle station 9447130 from December 2 through December 31, 2026 — night lows, positive daytime lows, king-tide mornings, the lot. Heights are feet relative to MLLW, times local Pacific Standard Time. The same data runs day by day on the [December calendar page](/beaches/wa/seattle-wa/2026-12/), and the [January 2027 calendar](/beaches/wa/seattle-wa/2027-01/) is now published for trips past New Year's.
+
+Two things the chart makes plain. All 17 of its minus tides land between 7:53 PM and 1:29 AM — and with sunset running from 4:17 to 4:24 PM across those dates, every one bottoms out more than three hours after dark. The depth, meanwhile, is extraordinary: the Christmas-week run of December 21–25 bottoms below −2.3 ft five nights straight, reaching −3.93 ft at 10:58 PM on Thursday, December 24 — deeper than the −3.80 ft low that led the entire 2026 daylight season in July. The deepest water of the Seattle winter arrives when nobody can see it.
+
+The top of the column tells the king-tide story instead: Saturday, December 26's 13.01 ft high at 7:22 AM is December's highest water at the station, and January 25's 13.09 ft edges past it for the seasonal crown. The [Washington king tides guide](/guides/king-tides-washington-2027/) lines those peaks up across La Push, Port Townsend, and Seattle, with the viewing spots to match.
+
+| Date | Lows (MLLW) | Highs (MLLW) |
+|---|---|---|
+| Wed, Dec 2 | +2.81 ft @ 4:35 AM · +2.99 ft @ 6:46 PM | +12.07 ft @ 11:42 AM |
+| Thu, Dec 3 | +4.46 ft @ 5:44 AM · +1.53 ft @ 7:32 PM | +7.93 ft @ 12:41 AM · +11.90 ft @ 12:21 PM |
+| Fri, Dec 4 | +5.85 ft @ 6:57 AM · +0.30 ft @ 8:12 PM | +8.82 ft @ 2:16 AM · +11.67 ft @ 12:56 PM |
+| Sat, Dec 5 | +6.88 ft @ 8:09 AM · −0.64 ft @ 8:47 PM | +9.92 ft @ 3:29 AM · +11.37 ft @ 1:30 PM |
+| Sun, Dec 6 | +7.57 ft @ 9:15 AM · −1.26 ft @ 9:19 PM | +10.90 ft @ 4:26 AM · +11.04 ft @ 2:02 PM |
+| Mon, Dec 7 | +7.98 ft @ 10:12 AM · −1.62 ft @ 9:51 PM | +11.62 ft @ 5:12 AM · +10.71 ft @ 2:34 PM |
+| Tue, Dec 8 | +8.20 ft @ 11:01 AM · −1.75 ft @ 10:23 PM | +12.03 ft @ 5:52 AM · +10.40 ft @ 3:08 PM |
+| Wed, Dec 9 | +8.26 ft @ 11:45 AM · −1.71 ft @ 10:57 PM | +12.20 ft @ 6:26 AM · +10.12 ft @ 3:44 PM |
+| Thu, Dec 10 | +8.20 ft @ 12:24 PM · −1.53 ft @ 11:33 PM | +12.20 ft @ 6:56 AM · +9.84 ft @ 4:22 PM |
+| Fri, Dec 11 | +8.04 ft @ 1:03 PM | +12.14 ft @ 7:25 AM · +9.55 ft @ 5:03 PM |
+| Sat, Dec 12 | −1.22 ft @ 12:10 AM · +7.76 ft @ 1:43 PM | +12.07 ft @ 7:55 AM · +9.19 ft @ 5:47 PM |
+| Sun, Dec 13 | −0.75 ft @ 12:49 AM · +7.36 ft @ 2:28 PM | +12.02 ft @ 8:27 AM · +8.74 ft @ 6:35 PM |
+| Mon, Dec 14 | −0.09 ft @ 1:29 AM · +6.77 ft @ 3:16 PM | +11.98 ft @ 9:00 AM · +8.21 ft @ 7:30 PM |
+| Tue, Dec 15 | +0.82 ft @ 2:09 AM · +5.94 ft @ 4:07 PM | +11.95 ft @ 9:33 AM · +7.69 ft @ 8:36 PM |
+| Wed, Dec 16 | +2.00 ft @ 2:52 AM · +4.86 ft @ 4:56 PM | +11.90 ft @ 10:07 AM · +7.37 ft @ 9:56 PM |
+| Thu, Dec 17 | +3.39 ft @ 3:38 AM · +3.53 ft @ 5:42 PM | +11.82 ft @ 10:41 AM · +7.50 ft @ 11:28 PM |
+| Fri, Dec 18 | +4.91 ft @ 4:31 AM · +2.03 ft @ 6:26 PM | +11.76 ft @ 11:15 AM |
+| Sat, Dec 19 | +6.36 ft @ 5:36 AM · +0.46 ft @ 7:09 PM | +8.22 ft @ 1:03 AM · +11.72 ft @ 11:50 AM |
+| Sun, Dec 20 | +7.55 ft @ 6:50 AM · −1.04 ft @ 7:53 PM | +9.35 ft @ 2:27 AM · +11.73 ft @ 12:28 PM |
+| Mon, Dec 21 | +8.33 ft @ 8:03 AM · −2.33 ft @ 8:37 PM | +10.54 ft @ 3:33 AM · +11.80 ft @ 1:08 PM |
+| Tue, Dec 22 | +8.70 ft @ 9:08 AM · −3.30 ft @ 9:23 PM | +11.54 ft @ 4:26 AM · +11.88 ft @ 1:53 PM |
+| Wed, Dec 23 | +8.75 ft @ 10:06 AM · −3.85 ft @ 10:10 PM | +12.26 ft @ 5:13 AM · +11.89 ft @ 2:42 PM |
+| Thu, Dec 24 | +8.53 ft @ 11:00 AM · −3.93 ft @ 10:58 PM | +12.70 ft @ 5:58 AM · +11.77 ft @ 3:34 PM |
+| Fri, Dec 25 | +8.09 ft @ 11:54 AM · −3.52 ft @ 11:46 PM | +12.93 ft @ 6:40 AM · +11.44 ft @ 4:30 PM |
+| Sat, Dec 26 | +7.43 ft @ 12:49 PM | +13.01 ft @ 7:22 AM · +10.85 ft @ 5:29 PM |
+| Sun, Dec 27 | −2.64 ft @ 12:34 AM · +6.59 ft @ 1:48 PM | +13.00 ft @ 8:02 AM · +10.04 ft @ 6:33 PM |
+| Mon, Dec 28 | −1.30 ft @ 1:22 AM · +5.56 ft @ 2:50 PM | +12.92 ft @ 8:42 AM · +9.11 ft @ 7:44 PM |
+| Tue, Dec 29 | +0.43 ft @ 2:10 AM · +4.39 ft @ 3:54 PM | +12.75 ft @ 9:20 AM · +8.26 ft @ 9:05 PM |
+| Wed, Dec 30 | +2.40 ft @ 3:00 AM · +3.15 ft @ 4:57 PM | +12.49 ft @ 9:58 AM · +7.83 ft @ 10:46 PM |
+| Thu, Dec 31 | +4.46 ft @ 3:56 AM · +1.76 ft @ 5:50 PM | +12.11 ft @ 10:37 AM |
+
+*Computed 2026-12-02 from NOAA station 9447130 predictions, MLLW, times local (PST). Predictions are not observations — wind, pressure, and river flow move the real water line, so treat these as planning numbers, not measurements.*
 
 ## How 2026 played out
 
