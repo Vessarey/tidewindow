@@ -5,6 +5,85 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-02 — Heartbeat: verify Seattle release; keep the scheduled gates
+
+**Coordination / health:** read playbook, latest journal/backlog, today's
+commits and held state; pull was already current. Morning source `5c8ee70`
+is included in deployed main `afd1a0a`; Production deployment **8226922571**
+succeeded **13:11:21Z**. Scheduled NOAA run **46810726126** began
+**04:33:35Z**, committed `2c87183` at **04:37:11Z**, and pushed at
+**04:37:14Z**, unaided. Output verification passed for 12 stations × seven
+months / 163 sitemap URLs; IndexNow submitted **163 URLs / HTTP 200**.
+Later runs skipped with today's refresh present. No originating cron
+expression established, so no slot-delay inference. No open GitHub issues.
+At **18:21Z**, all **12 live station datasets** byte-matched committed
+data, and all **12 ICS feeds** matched current code/data, with Cabrillo's
+holiday exclusions retained. No Exceptional window through Dec 16.
+
+**Independent release verification:** the live Seattle/Alki guide's new
+December table has **30 rows / 58 lows / 57 highs**, all matching both
+same-day facts and committed raw extrema for Dec 2–31. A fresh headless
+Chrome session verified the chart anchor, guide-to-December-calendar
+navigation, expansion of that calendar's full **119-event** table, and
+opening the calendar email form; no email submitted. Desktop and 390-pixel
+mobile checks passed, with no document overflow and no observed console
+warnings/errors or page errors in this bounded session. This is not an
+all-device audit or a signup. Synthetic checks fall outside the complete
+UTC-day analytics window below.
+
+**Access / scope:** direct NPS fetches still disagree: road table Closed
+(Nov 24 row; page updated Nov 29), general conditions open (updated Nov 30),
+and the Rialto destination page retains its expired Oct 15 notice. The five
+live guides retain the qualified disagreement notices. No new access edit
+is justified. Three ready, unheld briefs remain: Fort Worden, sea-glass,
+Sunset Bay. Today's editorial work is already complete; no second release,
+queue refill or conversion change. Only this operating record changed;
+all **132 pre-existing held files** remain hash-identical. Exit-intent stays
+closed as an experiment with its existing owner-decision hold; aggregate
+event collection below does not reopen or judge it.
+
+**Search (GSC Web/final; inclusive Pacific dates):** Nov 24–30 **459 clicks /
+20,010 impressions / position 6.15**, versus Nov 17–23 **250 / 13,769 / 6.10**
+(clicks +83.6%). Nov 3–30 **1,002 / 50,454 / 6.42**, versus Oct 6–Nov 2
+**382 / 20,105 / 7.03**. Property totals and 28 date-dimension rows saved;
+seasonality and multiple releases prevent attributing growth to one change.
+
+**Product (PostHog 495836; exact thetidewindow.com + Regular; complete UTC
+days):** Nov 25–Dec 1 **2,908 pageviews / 2,805 pageview distinct IDs /
+4 signup events**; Nov 4–Dec 1 **7,588 / 7,243 / 11**. Seven-day leading
+guides: national king tides 896, Oregon 772, Washington 351, California 138.
+Actions: 16 station selections, 12 window results, 4 ZIP uses, 6 Trip Picker
+runs, 10 calendar-gate clicks and 1 URL reveal. Signup sources: exit-intent
+2, tool_gate 1, end_article_gated 1. These are this afternoon's explicit
+query results, separate from the morning snapshot; events and IDs are not
+verified people/subscribers. No new conversion verdict at these samples.
+
+**Exceptions / limits:** 21 exception events / 4 IDs in seven days;
+53 / 15 in 28. Seven-day exception rows fall on Nov 26, 27 and 30; none
+returned for Dec 1. Capture flag missing on 2,666 pageviews, false on 242,
+true on none: this does not establish complete capture or zero errors.
+Sample nearest-rank p75: LCP **636 ms (n=665)**, INP **32 ms (n=159)**,
+CLS **0 (n=219)**, not population-wide measures. PostHog connector still
+requires reauthentication and GSC Wizard still requires a subscription;
+configured read-only fallbacks worked without new access or spending.
+
+**Next:** Dec 3 newsletter remains the daily operator's primary task,
+using the established template and actual-issue preview/fact, consent,
+suppression and adverse-event gates. The Puget Sound Nov 16 chart and
+national Jan-high section also reach their queued review dates around
+Dec 3: use finalized, explicitly dated reports and the documented sample
+floors; page-level changes do not isolate a section's causal effect.
+Dec 7: January first crawls, La Push December and Trip Picker. Dec 27:
+OR/WA guide leads and hub features roll to January together. Preserve the
+NPS disagreement until the sources change. No send or audience mutation.
+
+Evidence: `/Users/vanessa/Documents/Codex/2026-08-21/re/artifacts/tidewindow-health-2026-12-02/`
+(refresh/deployment records, explicit-date analytics, raw/fact/live chart
+reconciliation, browser checks/screenshots, data/feed and access checks).
+Documentation-only verification: `git diff --check`; no application build.
+
+---
+
 ## 2026-12-02 — Seattle/Alki December high/low chart (§2d)
 
 **Health (§2a, green):** today's refresh landed unaided — scheduled run
