@@ -5,6 +5,69 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-02 — Seattle/Alki December high/low chart (§2d)
+
+**Health (§2a, green):** today's refresh landed unaided — scheduled run
+**46810726126** (3m43s, started 04:33:35Z)
+pushed `2c87183` "data: daily NOAA refresh 2026-12-02" at 04:37:11Z,
+before this session. Later slots (08:01Z, 11:58Z) completed in 10–12s as
+skip-if-refreshed, as designed. No open GitHub issues. Pull used
+`--rebase --autostash`; all owner-held files (three articles,
+wording.test.mjs, newsletter drafts, seo-refresh dirs) remain untouched
+and uncommitted per the standing hold. Actual times recorded only; no
+slot-delay inference.
+
+**Primary action (§2d):** completed the Nov 29 brief "Seattle / Alki —
+add the current full high-and-low chart" — commit `5c8ee70`. New section
+"Seattle tide chart: December 2026, every high and low" on
+`seattle-alki-constellation-park-tide-pools-2026`: all **58 lows /
+57 highs for Dec 2–31** from same-day regenerated facts (facts.mjs rerun
+after pull), night and positive lows included, plus links to the
+2026-12 and 2027-01 calendar pages and the WA king-tide guide.
+Claims verified: all 17 minus tides fall 7:53 PM–1:29 AM vs pipeline
+sunsets 4:17–4:24 PM on those dates; deepest Dec low −3.93 ft Dec 24
+10:58 PM vs season-best daylight −3.80 ft Jul 14; Dec highest
++13.01 ft Dec 26 7:22 AM, Jan +13.09 ft Jan 25. First-return
+distinctions re-verified over the full committed range: Feb 15 −0.47 ft
+5:52 PM (first minus window), Mar 12 −0.11 ft 1:31 PM (first daylight
+bottom), Mar 13–14 Good (−0.47/−0.55, 2:18/4:12 PM), Apr 10–11
+Exceptional (94/92) — all match the existing article text, kept as-is.
+Nov/Dec zero-daylight result preserved after checking every current
+window (months facts: 0 daylight windows both months). Description and
+`updated:` refreshed honestly; existing five sources re-fetched (all
+200); no new external links. Recompute-check: all 30 table rows
+byte-match the fact sheet AND the rendered HTML; heading anchor id
+verified in output. `npm run build` green — verify-output OK
+(12 stations × 7 months, 163 sitemap URLs), all test suites 0 failures.
+Weekly velocity: first editorial change this week (Mon Dec 1 was a
+month release), cap respected.
+
+**Side check — Mora sources still diverge (P0 recheck stays open):**
+Dec 2 direct fetches: road table still **Mora Road Closed** (row
+11/24/26, page updated Nov 29); conditions.htm still "Mora Road is
+currently open" (page updated Nov 30); Rialto page still carries the
+expired Oct 15 construction notice (updated Jul 31). Identical state to
+Dec 1 — the five disagreement notices remain correct; no edit justified.
+
+**Metrics snapshot (PostHog 495836, host thetidewindow.com, complete UTC
+days Nov 25–Dec 1):** 2,795 pageviews / 2,702 pageview distinct IDs /
+4 signup events. Top paths: national king tides 850, Oregon 749,
+Washington 331, California 136, seattle 2026-11 month page 112,
+home 57, seattle station 36, fitzgerald 28. King-tide season is
+carrying traffic; Seattle surfaces drew ~167 views this week, which
+supported picking the Seattle brief today.
+
+**Next:** Dec 3 is Thursday — newsletter run per the standing ritual
+(sync-audience → dry-run → recompute-check → send --owner-reviewed,
+established template only), with the consent/suppression/adverse-event
+gates from the Dec 1 note. Fort Worden/Port Townsend remains the next
+ready editorial brief; sea-glass and Sunset Bay behind it. Dec 7:
+January first crawls, La Push December and Trip Picker inspections.
+Keep rechecking the three NPS pages; retain the qualified notices until
+the sources converge. Dec 27: OR/WA king-tide rollover.
+
+---
+
 ## 2026-12-01 — Heartbeat: verify January release and preserve remaining gates
 
 **Coordination / health:** read playbook, latest journal/backlog entries,

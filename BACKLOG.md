@@ -911,7 +911,18 @@ they do not justify new competing URLs or title/conversion experiments.
       at the low distinct from daylight overlap. Re-fetch county hours
       and conditions; preserve the station-versus-reef/access distinction.
 
-- [ ] **Seattle / Alki — add the current full high-and-low chart.**
+- [x] **Seattle / Alki — add the current full high-and-low chart.**
+      DONE 2026-12-02 (`5c8ee70`): new "Seattle tide chart: December 2026"
+      section with all 58 lows / 57 highs for Dec 2–31 from same-day
+      facts, night and positive lows included; links to the 2026-12 and
+      2027-01 calendar pages and the WA king-tide comparison. All 30
+      rows byte-verified against the fact sheet and the rendered HTML.
+      Feb 15 / Mar 12–14 / Apr 10–11 first-return claims re-verified
+      against current committed windows (all match); Nov/Dec
+      zero-daylight result preserved after checking every current
+      window. Existing five sources re-fetched, all 200. Build and
+      verify-output green. See the 2026-12-02 journal.
+      Original brief:
       Target `seattle-alki-constellation-park-tide-pools-2026`. Exact queries:
       `seattle tide chart 2026` **0 / 46 / 8.46**;
       `seattle tide chart` **0 / 9 / 3.67**;
