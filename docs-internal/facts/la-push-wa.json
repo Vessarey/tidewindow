@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-01",
+ "generated_on": "2026-12-02",
  "source": "NOAA CO-OPS station 9442396 (La Push, Quillayute River) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-push-wa",
@@ -536,712 +536,6 @@
   }
  ],
  "daily_extremes_current_and_next_month": {
-  "2026-11": [
-   {
-    "date": "2026-11-01",
-    "weekday": "Sun",
-    "lows": [
-     {
-      "ft": 4.348,
-      "time_local": "11:03 AM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.164,
-      "time_local": "5:51 AM"
-     },
-     {
-      "ft": 8.009,
-      "time_local": "4:48 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-02",
-    "weekday": "Mon",
-    "lows": [
-     {
-      "ft": 0.37,
-      "time_local": "12:01 AM"
-     },
-     {
-      "ft": 4.004,
-      "time_local": "12:37 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.431,
-      "time_local": "7:00 AM"
-     },
-     {
-      "ft": 7.486,
-      "time_local": "6:16 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-03",
-    "weekday": "Tue",
-    "lows": [
-     {
-      "ft": 0.827,
-      "time_local": "1:08 AM"
-     },
-     {
-      "ft": 3.216,
-      "time_local": "1:59 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.889,
-      "time_local": "7:58 AM"
-     },
-     {
-      "ft": 7.287,
-      "time_local": "7:43 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-04",
-    "weekday": "Wed",
-    "lows": [
-     {
-      "ft": 1.225,
-      "time_local": "2:08 AM"
-     },
-     {
-      "ft": 2.225,
-      "time_local": "3:04 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 8.41,
-      "time_local": "8:45 AM"
-     },
-     {
-      "ft": 7.341,
-      "time_local": "8:57 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-05",
-    "weekday": "Thu",
-    "lows": [
-     {
-      "ft": 1.622,
-      "time_local": "3:00 AM"
-     },
-     {
-      "ft": 1.248,
-      "time_local": "3:56 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 8.889,
-      "time_local": "9:26 AM"
-     },
-     {
-      "ft": 7.494,
-      "time_local": "10:00 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-06",
-    "weekday": "Fri",
-    "lows": [
-     {
-      "ft": 2.04,
-      "time_local": "3:47 AM"
-     },
-     {
-      "ft": 0.42,
-      "time_local": "4:40 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 9.259,
-      "time_local": "10:02 AM"
-     },
-     {
-      "ft": 7.645,
-      "time_local": "10:54 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-07",
-    "weekday": "Sat",
-    "lows": [
-     {
-      "ft": 2.468,
-      "time_local": "4:28 AM"
-     },
-     {
-      "ft": -0.188,
-      "time_local": "5:20 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 9.486,
-      "time_local": "10:35 AM"
-     },
-     {
-      "ft": 7.744,
-      "time_local": "11:41 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-08",
-    "weekday": "Sun",
-    "lows": [
-     {
-      "ft": 2.882,
-      "time_local": "5:07 AM"
-     },
-     {
-      "ft": -0.553,
-      "time_local": "5:57 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 9.563,
-      "time_local": "11:07 AM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-09",
-    "weekday": "Mon",
-    "lows": [
-     {
-      "ft": 3.261,
-      "time_local": "5:44 AM"
-     },
-     {
-      "ft": -0.684,
-      "time_local": "6:33 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.769,
-      "time_local": "12:25 AM"
-     },
-     {
-      "ft": 9.507,
-      "time_local": "11:38 AM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-10",
-    "weekday": "Tue",
-    "lows": [
-     {
-      "ft": 3.598,
-      "time_local": "6:19 AM"
-     },
-     {
-      "ft": -0.61,
-      "time_local": "7:08 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.71,
-      "time_local": "1:06 AM"
-     },
-     {
-      "ft": 9.344,
-      "time_local": "12:10 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-11",
-    "weekday": "Wed",
-    "lows": [
-     {
-      "ft": 3.899,
-      "time_local": "6:54 AM"
-     },
-     {
-      "ft": -0.372,
-      "time_local": "7:44 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.568,
-      "time_local": "1:46 AM"
-     },
-     {
-      "ft": 9.098,
-      "time_local": "12:42 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-12",
-    "weekday": "Thu",
-    "lows": [
-     {
-      "ft": 4.177,
-      "time_local": "7:30 AM"
-     },
-     {
-      "ft": -0.018,
-      "time_local": "8:22 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.359,
-      "time_local": "2:27 AM"
-     },
-     {
-      "ft": 8.787,
-      "time_local": "1:16 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-13",
-    "weekday": "Fri",
-    "lows": [
-     {
-      "ft": 4.44,
-      "time_local": "8:07 AM"
-     },
-     {
-      "ft": 0.402,
-      "time_local": "9:03 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.119,
-      "time_local": "3:11 AM"
-     },
-     {
-      "ft": 8.418,
-      "time_local": "1:52 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-14",
-    "weekday": "Sat",
-    "lows": [
-     {
-      "ft": 4.681,
-      "time_local": "8:51 AM"
-     },
-     {
-      "ft": 0.843,
-      "time_local": "9:48 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 6.908,
-      "time_local": "3:58 AM"
-     },
-     {
-      "ft": 7.99,
-      "time_local": "2:32 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-15",
-    "weekday": "Sun",
-    "lows": [
-     {
-      "ft": 4.855,
-      "time_local": "9:45 AM"
-     },
-     {
-      "ft": 1.264,
-      "time_local": "10:37 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 6.798,
-      "time_local": "4:51 AM"
-     },
-     {
-      "ft": 7.512,
-      "time_local": "3:19 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-16",
-    "weekday": "Mon",
-    "lows": [
-     {
-      "ft": 4.855,
-      "time_local": "10:57 AM"
-     },
-     {
-      "ft": 1.64,
-      "time_local": "11:30 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 6.852,
-      "time_local": "5:46 AM"
-     },
-     {
-      "ft": 7.022,
-      "time_local": "4:19 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-17",
-    "weekday": "Tue",
-    "lows": [
-     {
-      "ft": 4.528,
-      "time_local": "12:18 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.09,
-      "time_local": "6:38 AM"
-     },
-     {
-      "ft": 6.625,
-      "time_local": "5:35 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-18",
-    "weekday": "Wed",
-    "lows": [
-     {
-      "ft": 1.965,
-      "time_local": "12:24 AM"
-     },
-     {
-      "ft": 3.833,
-      "time_local": "1:31 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.486,
-      "time_local": "7:23 AM"
-     },
-     {
-      "ft": 6.466,
-      "time_local": "6:59 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-19",
-    "weekday": "Thu",
-    "lows": [
-     {
-      "ft": 2.254,
-      "time_local": "1:17 AM"
-     },
-     {
-      "ft": 2.87,
-      "time_local": "2:28 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 7.997,
-      "time_local": "8:02 AM"
-     },
-     {
-      "ft": 6.591,
-      "time_local": "8:15 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-20",
-    "weekday": "Fri",
-    "lows": [
-     {
-      "ft": 2.523,
-      "time_local": "2:07 AM"
-     },
-     {
-      "ft": 1.761,
-      "time_local": "3:17 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 8.582,
-      "time_local": "8:38 AM"
-     },
-     {
-      "ft": 6.915,
-      "time_local": "9:21 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-21",
-    "weekday": "Sat",
-    "lows": [
-     {
-      "ft": 2.778,
-      "time_local": "2:54 AM"
-     },
-     {
-      "ft": 0.626,
-      "time_local": "4:02 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 9.194,
-      "time_local": "9:13 AM"
-     },
-     {
-      "ft": 7.324,
-      "time_local": "10:18 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-22",
-    "weekday": "Sun",
-    "lows": [
-     {
-      "ft": 3.015,
-      "time_local": "3:40 AM"
-     },
-     {
-      "ft": -0.421,
-      "time_local": "4:45 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 9.78,
-      "time_local": "9:50 AM"
-     },
-     {
-      "ft": 7.716,
-      "time_local": "11:11 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-23",
-    "weekday": "Mon",
-    "lows": [
-     {
-      "ft": 3.224,
-      "time_local": "4:26 AM"
-     },
-     {
-      "ft": -1.27,
-      "time_local": "5:29 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 10.281,
-      "time_local": "10:30 AM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-24",
-    "weekday": "Tue",
-    "lows": [
-     {
-      "ft": 3.401,
-      "time_local": "5:12 AM"
-     },
-     {
-      "ft": -1.837,
-      "time_local": "6:14 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 8.018,
-      "time_local": "12:01 AM"
-     },
-     {
-      "ft": 10.637,
-      "time_local": "11:11 AM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-25",
-    "weekday": "Wed",
-    "lows": [
-     {
-      "ft": 3.553,
-      "time_local": "5:58 AM"
-     },
-     {
-      "ft": -2.074,
-      "time_local": "7:01 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 8.191,
-      "time_local": "12:50 AM"
-     },
-     {
-      "ft": 10.792,
-      "time_local": "11:55 AM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-26",
-    "weekday": "Thu",
-    "lows": [
-     {
-      "ft": 3.694,
-      "time_local": "6:47 AM"
-     },
-     {
-      "ft": -1.975,
-      "time_local": "7:49 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 8.236,
-      "time_local": "1:41 AM"
-     },
-     {
-      "ft": 10.7,
-      "time_local": "12:42 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "weekday": "Fri",
-    "lows": [
-     {
-      "ft": 3.836,
-      "time_local": "7:39 AM"
-     },
-     {
-      "ft": -1.575,
-      "time_local": "8:40 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 8.193,
-      "time_local": "2:32 AM"
-     },
-     {
-      "ft": 10.334,
-      "time_local": "1:32 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "weekday": "Sat",
-    "lows": [
-     {
-      "ft": 3.963,
-      "time_local": "8:36 AM"
-     },
-     {
-      "ft": -0.937,
-      "time_local": "9:32 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 8.131,
-      "time_local": "3:26 AM"
-     },
-     {
-      "ft": 9.705,
-      "time_local": "2:27 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "weekday": "Sun",
-    "lows": [
-     {
-      "ft": 4.015,
-      "time_local": "9:43 AM"
-     },
-     {
-      "ft": -0.144,
-      "time_local": "10:27 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 8.12,
-      "time_local": "4:22 AM"
-     },
-     {
-      "ft": 8.875,
-      "time_local": "3:28 PM"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-30",
-    "weekday": "Mon",
-    "lows": [
-     {
-      "ft": 3.871,
-      "time_local": "10:59 AM"
-     },
-     {
-      "ft": 0.721,
-      "time_local": "11:24 PM"
-     }
-    ],
-    "highs": [
-     {
-      "ft": 8.211,
-      "time_local": "5:19 AM"
-     },
-     {
-      "ft": 7.978,
-      "time_local": "4:38 PM"
-     }
-    ]
-   }
-  ],
   "2026-12": [
    {
     "date": "2026-12-01",
@@ -1967,6 +1261,736 @@
      }
     ]
    }
+  ],
+  "2027-01": [
+   {
+    "date": "2027-01-01",
+    "weekday": "Fri",
+    "lows": [
+     {
+      "ft": 3.319,
+      "time_local": "12:21 AM"
+     },
+     {
+      "ft": 1.577,
+      "time_local": "2:12 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 9.035,
+      "time_local": "6:59 AM"
+     },
+     {
+      "ft": 6.157,
+      "time_local": "8:32 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "weekday": "Sat",
+    "lows": [
+     {
+      "ft": 4.077,
+      "time_local": "1:23 AM"
+     },
+     {
+      "ft": 1.061,
+      "time_local": "3:12 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.97,
+      "time_local": "7:51 AM"
+     },
+     {
+      "ft": 6.391,
+      "time_local": "9:50 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-03",
+    "weekday": "Sun",
+    "lows": [
+     {
+      "ft": 4.538,
+      "time_local": "2:29 AM"
+     },
+     {
+      "ft": 0.61,
+      "time_local": "4:04 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.953,
+      "time_local": "8:42 AM"
+     },
+     {
+      "ft": 6.737,
+      "time_local": "10:50 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-04",
+    "weekday": "Mon",
+    "lows": [
+     {
+      "ft": 4.712,
+      "time_local": "3:30 AM"
+     },
+     {
+      "ft": 0.252,
+      "time_local": "4:49 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.998,
+      "time_local": "9:31 AM"
+     },
+     {
+      "ft": 7.058,
+      "time_local": "11:35 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-05",
+    "weekday": "Tue",
+    "lows": [
+     {
+      "ft": 4.681,
+      "time_local": "4:23 AM"
+     },
+     {
+      "ft": -0.015,
+      "time_local": "5:28 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 9.093,
+      "time_local": "10:15 AM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-06",
+    "weekday": "Wed",
+    "lows": [
+     {
+      "ft": 4.535,
+      "time_local": "5:08 AM"
+     },
+     {
+      "ft": -0.198,
+      "time_local": "6:05 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 7.317,
+      "time_local": "12:13 AM"
+     },
+     {
+      "ft": 9.205,
+      "time_local": "10:56 AM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-07",
+    "weekday": "Thu",
+    "lows": [
+     {
+      "ft": 4.343,
+      "time_local": "5:47 AM"
+     },
+     {
+      "ft": -0.295,
+      "time_local": "6:38 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 7.525,
+      "time_local": "12:47 AM"
+     },
+     {
+      "ft": 9.288,
+      "time_local": "11:35 AM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-08",
+    "weekday": "Fri",
+    "lows": [
+     {
+      "ft": 4.146,
+      "time_local": "6:25 AM"
+     },
+     {
+      "ft": -0.291,
+      "time_local": "7:10 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 7.7,
+      "time_local": "1:18 AM"
+     },
+     {
+      "ft": 9.293,
+      "time_local": "12:11 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-09",
+    "weekday": "Sat",
+    "lows": [
+     {
+      "ft": 3.964,
+      "time_local": "7:02 AM"
+     },
+     {
+      "ft": -0.162,
+      "time_local": "7:41 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 7.856,
+      "time_local": "1:48 AM"
+     },
+     {
+      "ft": 9.178,
+      "time_local": "12:47 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-10",
+    "weekday": "Sun",
+    "lows": [
+     {
+      "ft": 3.793,
+      "time_local": "7:39 AM"
+     },
+     {
+      "ft": 0.109,
+      "time_local": "8:10 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.001,
+      "time_local": "2:18 AM"
+     },
+     {
+      "ft": 8.919,
+      "time_local": "1:22 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-11",
+    "weekday": "Mon",
+    "lows": [
+     {
+      "ft": 3.62,
+      "time_local": "8:18 AM"
+     },
+     {
+      "ft": 0.53,
+      "time_local": "8:40 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.141,
+      "time_local": "2:47 AM"
+     },
+     {
+      "ft": 8.511,
+      "time_local": "2:00 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-12",
+    "weekday": "Tue",
+    "lows": [
+     {
+      "ft": 3.421,
+      "time_local": "9:01 AM"
+     },
+     {
+      "ft": 1.093,
+      "time_local": "9:09 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.279,
+      "time_local": "3:16 AM"
+     },
+     {
+      "ft": 7.968,
+      "time_local": "2:40 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-13",
+    "weekday": "Wed",
+    "lows": [
+     {
+      "ft": 3.175,
+      "time_local": "9:48 AM"
+     },
+     {
+      "ft": 1.771,
+      "time_local": "9:41 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.417,
+      "time_local": "3:46 AM"
+     },
+     {
+      "ft": 7.326,
+      "time_local": "3:27 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-14",
+    "weekday": "Thu",
+    "lows": [
+     {
+      "ft": 2.854,
+      "time_local": "10:43 AM"
+     },
+     {
+      "ft": 2.525,
+      "time_local": "10:16 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.558,
+      "time_local": "4:19 AM"
+     },
+     {
+      "ft": 6.654,
+      "time_local": "4:24 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-15",
+    "weekday": "Fri",
+    "lows": [
+     {
+      "ft": 2.419,
+      "time_local": "11:47 AM"
+     },
+     {
+      "ft": 3.297,
+      "time_local": "11:00 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.7,
+      "time_local": "4:57 AM"
+     },
+     {
+      "ft": 6.087,
+      "time_local": "5:39 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-16",
+    "weekday": "Sat",
+    "lows": [
+     {
+      "ft": 1.824,
+      "time_local": "12:58 PM"
+     },
+     {
+      "ft": 3.994,
+      "time_local": "11:58 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.852,
+      "time_local": "5:43 AM"
+     },
+     {
+      "ft": 5.844,
+      "time_local": "7:13 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-17",
+    "weekday": "Sun",
+    "lows": [
+     {
+      "ft": 1.057,
+      "time_local": "2:09 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 9.048,
+      "time_local": "6:39 AM"
+     },
+     {
+      "ft": 6.072,
+      "time_local": "8:47 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-18",
+    "weekday": "Mon",
+    "lows": [
+     {
+      "ft": 4.47,
+      "time_local": "1:13 AM"
+     },
+     {
+      "ft": 0.189,
+      "time_local": "3:14 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 9.341,
+      "time_local": "7:42 AM"
+     },
+     {
+      "ft": 6.613,
+      "time_local": "10:01 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-19",
+    "weekday": "Tue",
+    "lows": [
+     {
+      "ft": 4.585,
+      "time_local": "2:33 AM"
+     },
+     {
+      "ft": -0.659,
+      "time_local": "4:11 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 9.752,
+      "time_local": "8:47 AM"
+     },
+     {
+      "ft": 7.249,
+      "time_local": "10:57 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-20",
+    "weekday": "Wed",
+    "lows": [
+     {
+      "ft": 4.346,
+      "time_local": "3:45 AM"
+     },
+     {
+      "ft": -1.363,
+      "time_local": "5:03 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 10.215,
+      "time_local": "9:48 AM"
+     },
+     {
+      "ft": 7.875,
+      "time_local": "11:44 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-21",
+    "weekday": "Thu",
+    "lows": [
+     {
+      "ft": 3.876,
+      "time_local": "4:47 AM"
+     },
+     {
+      "ft": -1.821,
+      "time_local": "5:50 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 10.601,
+      "time_local": "10:45 AM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-22",
+    "weekday": "Fri",
+    "lows": [
+     {
+      "ft": 3.306,
+      "time_local": "5:43 AM"
+     },
+     {
+      "ft": -1.957,
+      "time_local": "6:35 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.449,
+      "time_local": "12:27 AM"
+     },
+     {
+      "ft": 10.779,
+      "time_local": "11:39 AM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-23",
+    "weekday": "Sat",
+    "lows": [
+     {
+      "ft": 2.742,
+      "time_local": "6:36 AM"
+     },
+     {
+      "ft": -1.739,
+      "time_local": "7:17 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.943,
+      "time_local": "1:07 AM"
+     },
+     {
+      "ft": 10.657,
+      "time_local": "12:30 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-24",
+    "weekday": "Sun",
+    "lows": [
+     {
+      "ft": 2.265,
+      "time_local": "7:27 AM"
+     },
+     {
+      "ft": -1.177,
+      "time_local": "7:58 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 9.329,
+      "time_local": "1:47 AM"
+     },
+     {
+      "ft": 10.205,
+      "time_local": "1:21 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-25",
+    "weekday": "Mon",
+    "lows": [
+     {
+      "ft": 1.924,
+      "time_local": "8:19 AM"
+     },
+     {
+      "ft": -0.328,
+      "time_local": "8:37 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 9.576,
+      "time_local": "2:27 AM"
+     },
+     {
+      "ft": 9.461,
+      "time_local": "2:12 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-26",
+    "weekday": "Tue",
+    "lows": [
+     {
+      "ft": 1.735,
+      "time_local": "9:12 AM"
+     },
+     {
+      "ft": 0.717,
+      "time_local": "9:16 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 9.655,
+      "time_local": "3:06 AM"
+     },
+     {
+      "ft": 8.518,
+      "time_local": "3:05 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-27",
+    "weekday": "Wed",
+    "lows": [
+     {
+      "ft": 1.681,
+      "time_local": "10:08 AM"
+     },
+     {
+      "ft": 1.847,
+      "time_local": "9:56 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 9.559,
+      "time_local": "3:45 AM"
+     },
+     {
+      "ft": 7.509,
+      "time_local": "4:02 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-28",
+    "weekday": "Thu",
+    "lows": [
+     {
+      "ft": 1.706,
+      "time_local": "11:09 AM"
+     },
+     {
+      "ft": 2.945,
+      "time_local": "10:38 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 9.306,
+      "time_local": "4:27 AM"
+     },
+     {
+      "ft": 6.594,
+      "time_local": "5:09 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-29",
+    "weekday": "Fri",
+    "lows": [
+     {
+      "ft": 1.72,
+      "time_local": "12:17 PM"
+     },
+     {
+      "ft": 3.904,
+      "time_local": "11:27 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.949,
+      "time_local": "5:11 AM"
+     },
+     {
+      "ft": 5.963,
+      "time_local": "6:32 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-30",
+    "weekday": "Sat",
+    "lows": [
+     {
+      "ft": 1.621,
+      "time_local": "1:31 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.573,
+      "time_local": "6:03 AM"
+     },
+     {
+      "ft": 5.805,
+      "time_local": "8:12 PM"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-31",
+    "weekday": "Sun",
+    "lows": [
+     {
+      "ft": 4.614,
+      "time_local": "12:34 AM"
+     },
+     {
+      "ft": 1.369,
+      "time_local": "2:42 PM"
+     }
+    ],
+    "highs": [
+     {
+      "ft": 8.292,
+      "time_local": "7:03 AM"
+     },
+     {
+      "ft": 6.069,
+      "time_local": "9:40 PM"
+     }
+    ]
+   }
   ]
  },
  "golden_hour_overlaps_next120d_top6": [
@@ -2059,7 +2083,7 @@
   {
    "commonName": "California Mussel",
    "scientificName": "Mytilus californianus",
-   "count": 6
+   "count": 5
   },
   {
    "commonName": "Fingered Limpet",
@@ -2074,11 +2098,6 @@
   {
    "commonName": "Rough Keyhole Limpet",
    "scientificName": "Diodora aspera",
-   "count": 1
-  },
-  {
-   "commonName": "Gould's baby chiton",
-   "scientificName": "Cyanoplax dentiens",
    "count": 1
   },
   {
