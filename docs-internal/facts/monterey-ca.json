@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-02",
+ "generated_on": "2026-12-03",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2110,14 +2110,14 @@
  ],
  "species_last60d_5km": [
   {
-   "commonName": "Opalescent Nudibranch",
-   "scientificName": "Hermissenda opalescens",
+   "commonName": "Gumboot Chiton",
+   "scientificName": "Cryptochiton stelleri",
    "count": 38
   },
   {
-   "commonName": "Gumboot Chiton",
-   "scientificName": "Cryptochiton stelleri",
-   "count": 35
+   "commonName": "Opalescent Nudibranch",
+   "scientificName": "Hermissenda opalescens",
+   "count": 33
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
@@ -2132,7 +2132,7 @@
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 27
+   "count": 26
   },
   {
    "commonName": "Mossy Chiton",
@@ -2152,12 +2152,12 @@
   {
    "commonName": "Black Tegula",
    "scientificName": "Tegula funebralis",
-   "count": 23
+   "count": 22
   },
   {
    "commonName": "White-speckled Dorid",
    "scientificName": "Doriopsilla fulva",
-   "count": 20
+   "count": 19
   }
  ]
 }

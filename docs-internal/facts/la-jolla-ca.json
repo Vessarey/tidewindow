@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-02",
+ "generated_on": "2026-12-03",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -2112,7 +2112,7 @@
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 49
+   "count": 50
   },
   {
    "commonName": "Hunchback Doris",
@@ -2130,19 +2130,9 @@
    "count": 23
   },
   {
-   "commonName": "California Aglaja",
-   "scientificName": "Navanax inermis",
-   "count": 22
-  },
-  {
-   "commonName": "Colorful Aeolid",
-   "scientificName": "Anteaeolidiella chromosoma",
-   "count": 19
-  },
-  {
    "commonName": "Spanish Shawl",
    "scientificName": "Flabellinopsis iodinea",
-   "count": 18
+   "count": 19
   },
   {
    "commonName": "Salt-and-pepper Doris",
@@ -2150,9 +2140,19 @@
    "count": 17
   },
   {
+   "commonName": "Colorful Aeolid",
+   "scientificName": "Anteaeolidiella chromosoma",
+   "count": 17
+  },
+  {
    "commonName": "Lesser Two-spot Octopus",
    "scientificName": "Octopus bimaculoides",
-   "count": 17
+   "count": 16
+  },
+  {
+   "commonName": "California Aglaja",
+   "scientificName": "Navanax inermis",
+   "count": 15
   },
   {
    "commonName": "Verrill's Two-spot Octopus",
