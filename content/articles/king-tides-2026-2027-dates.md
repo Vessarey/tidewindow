@@ -2,7 +2,7 @@
 title: "King Tides 2026 & 2027 Dates: High-Tide Schedule and Low-Tide Windows"
 description: "King tide dates for 12 NOAA stations: October 2026–January 2027 monthly high-tide peaks, plus low-tide windows through March 2027. Local times and heights."
 date: "2026-07-03"
-updated: "2026-11-17"
+updated: "2026-12-03"
 category: "king-tides"
 gateStations: ["la-jolla-ca", "newport-or", "bar-harbor-me", "seattle-wa"]
 endSignup:
@@ -11,7 +11,7 @@ endSignup:
 tags: ["king tides 2027", "king tides 2026", "king tide dates", "king tide schedule", "perigean spring tide", "minus tide", "winter tidepooling", "2026-2027 season"]
 faq:
   - q: "When are the king tides in late 2026 and January 2027?"
-    a: "There is no single national king-tide date. Across Tidewindow's 12 NOAA stations, the highest predicted tide in each month falls October 27–29, November 25–27, and December 24–26, 2026, then January 21–25, 2027: Monterey and Pillar Point Harbor peak January 21, seven stations January 22, Bar Harbor January 23, Port Townsend January 24 and Seattle January 25. These are computed monthly maxima, not an official king-tide event calendar or a flooding forecast. Check the station rows for the exact local time."
+    a: "There is no single national king-tide date. Across Tidewindow's 12 NOAA stations, December's highest predicted tides fall December 24–26, 2026, followed by January 21–25, 2027: Monterey and Pillar Point Harbor peak January 21, seven stations January 22, Bar Harbor January 23, Port Townsend January 24 and Seattle January 25. October and November's peaks are retained below as history. These are computed monthly maxima, not an official king-tide event calendar or a flooding forecast. Check the station rows for the exact local time."
   - q: "What is a king tide?"
     a: "King tide is an informal name for an exceptionally high tide. A perigean spring tide occurs when a new or full moon aligns near the moon's closest approach to Earth. NOAA explains that local tidal patterns and seasonal conditions also influence high water; an unusually high tide does not by itself identify a perigean event."
   - q: "Do the high-tide dates also give the lowest tides?"
@@ -19,7 +19,7 @@ faq:
   - q: "Does a daylight window mean low tide happens in daylight?"
     a: "No. Tidewindow's season table requires at least 30 minutes of daylight somewhere in the below-+1.0-ft window. The low itself can be after sunset. Newport (NOAA 9435380) on December 23, 2026 has a -1.91 ft low at 5:53 PM, after sunset, even though the window includes 60 daylight minutes."
   - q: "When are the lowest tides of the rest of 2026?"
-    a: "Comparing every predicted low from November 12 through December 31, 2026 at Tidewindow's 12 NOAA stations: the deepest remaining November low falls on November 25 at all 12, and the deepest low of the whole period falls on December 24 at 11 of them — Bar Harbor's is December 25. Seattle (9447130) reaches -3.93 ft MLLW on December 24 at 10:58 PM. Depth and daylight are different selections — several of these lows fall late in the evening — and the underlying data covers July–December 2026, so this is not a full-year ranking."
+    a: "Comparing every predicted low from December 3 through December 31, 2026 at Tidewindow's 12 NOAA stations, the deepest low falls on December 24 at 11 of them — Bar Harbor's is December 25. Seattle (9447130) reaches -3.93 ft MLLW on December 24 at 10:58 PM. Depth and daylight are different selections — several of these lows fall late in the evening. This is a dated remaining-2026 comparison, not a full-year ranking; the November 25 column is retained only as historical context."
   - q: "Are these tide predictions an access or flooding forecast?"
     a: "No. Heights are relative to each station's MLLW datum, not flood depth. Tidewindow scores use tide depth, daylight and calendar factors, not park opening hours or local access restrictions. The NOAA monthly high-tide flooding outlook and the relevant park's current notices answer different questions from this tide schedule."
 sources:
@@ -42,7 +42,7 @@ sources:
   - "https://tidesandcurrents.noaa.gov/stationhome.html?id=8413320"
 ---
 
-**King-tide dates are local, not one national weekend. The next cluster at our 12 NOAA stations peaks November 25–27, 2026: La Push (9442396) reaches +10.79 ft MLLW on November 25 at 11:55 AM, Seattle (9447130) +12.70 ft on November 27, Bar Harbor (8413320) +13.08 ft on November 26. December's peaks follow December 24–26; October's fell October 27–29. January 2027's peaks land January 21–25. These are computed monthly peaks, not flooding forecasts. The high-tide schedule comes first below, followed by low-tide windows through March 2027 and the deepest remaining 2026 lows.**
+**December's monthly high-tide peaks fall December 24–26, 2026 across our 12 NOAA stations. Seattle (9447130) peaks at +13.01 ft MLLW on December 26 at 7:22 AM; La Push (9442396) reaches +11.01 ft on December 24 at 11:43 AM. January's peaks fall January 21–25, 2027. These are station predictions, not official event dates or flooding forecasts. October and November are kept below as history, alongside the separate low-tide and daylight comparisons.**
 
 Looking for one state? The [Washington king tides 2026–27 guide](/guides/king-tides-washington-2027/) covers Seattle, Port Townsend and La Push; the [Oregon coast king tides 2026–27 guide](/guides/king-tides-oregon-2027/) covers Garibaldi through Port Orford. The [California king tides 2026–27 guide](/guides/king-tides-california-2027/) compares official project dates with local high-water times from San Diego to Pillar Point. All twelve stations, including Maine, appear in the tables on this page.
 
@@ -72,6 +72,8 @@ October's dates have passed; the table is kept as dated history of the predictio
 | [Bar Harbor (Acadia), ME](/beaches/me/bar-harbor-me/) (8413320) | Wed, Oct 28, 2026 | +12.78 | 12:34 PM |
 
 ### November 2026: monthly high-tide peaks
+
+November's dates have passed; the table is kept as dated history of the predictions.
 
 | Station (NOAA id) | Date | High (ft MLLW) | Local time |
 |---|---|---|---|
@@ -161,11 +163,11 @@ The distinction matters at [Newport](/beaches/or/newport-or/): December 23's -1.
 
 ## When are the lowest tides of the rest of 2026?
 
-The same new- and full-moon alignments that produce the high-tide peaks above also pull low water further down, so “king tide dates” and “lowest tides” largely share a calendar. The table below selects the **deepest predicted low at each station from November 12 through December 31, 2026**, comparing every remaining low in that period with **no daylight requirement**. Our prediction data covers July–December 2026, so this is a remaining-season selection — not a full-year ranking, and not the October–March daylight comparison above.
+The table's final two columns select the **deepest predicted low at each station from December 3 through December 31, 2026**, comparing every low in that period with **no daylight requirement**. The November 25 columns are retained as historical comparisons. This is a dated remaining-2026 selection, not a full-year ranking or the October–March daylight comparison above.
 
-Two dates dominate it. The deepest remaining November low falls on **Wednesday, November 25** at all 12 stations — the same date as most of November's high-tide peaks — and the deepest low of the whole period falls on **Thursday, December 24** at 11 of the 12 stations; [Bar Harbor's](/beaches/me/bar-harbor-me/) is December 25.
+Across the complete December 3–31 range, the deepest low falls on **Thursday, December 24** at 11 of the 12 stations; [Bar Harbor's](/beaches/me/bar-harbor-me/) is December 25. These December minima remain ahead; the November comparison dates have passed.
 
-| Station (NOAA id) | Nov 25 low (ft MLLW) | Time of Nov 25 low | Deepest low through Dec 31 | Time of that low |
+| Station (NOAA id) | Past Nov 25 low (ft MLLW) | Time of Nov 25 low | Deepest low, Dec 3–31 | Time of that low |
 |---|---|---|---|---|
 | [Seattle (Puget Sound), WA](/beaches/wa/seattle-wa/) (9447130) | -3.84 | 11:11 PM | -3.93 on Thu, Dec 24 | 10:58 PM |
 | [Port Townsend, WA](/beaches/wa/port-townsend-wa/) (9444900) | -3.51 | 10:14 PM | -3.53 on Thu, Dec 24 | 10:01 PM |
@@ -180,7 +182,7 @@ Two dates dominate it. The deepest remaining November low falls on **Wednesday, 
 | [San Diego (Cabrillo), CA](/beaches/ca/san-diego-ca/) (9410170) | -1.45 | 3:57 PM | -1.88 on Thu, Dec 24 | 3:50 PM |
 | [Bar Harbor (Acadia), ME](/beaches/me/bar-harbor-me/) (8413320) | -1.53 | 4:55 PM | -1.71 on Fri, Dec 25 | 5:35 PM |
 
-*Computed November 12, 2026 from NOAA CO-OPS predictions, comparing every predicted low November 12–December 31, 2026 per station. Times are local. Heights are relative to each station's MLLW datum; they are predictions, not observations, access information or a flooding forecast.*
+*The November comparison was computed November 12, 2026. The December 3–31 minima were rechecked December 3 against every predicted low in that range at each station; all 12 minima are unchanged. Times are local. Heights are relative to each station's MLLW datum; they are NOAA predictions, not observations, access information or a flooding forecast.*
 
 Read the clocks before reading the depths. Both Puget Sound entries bottom out late at night — Seattle's -3.93 ft arrives at 10:58 PM — which is why this table and the daylight-overlap table above disagree. Depth alone also selects different events: Newport's deepest remaining low (-2.12 ft, December 24, 6:40 PM) is not the same low as its lowest-with-daylight row above (-1.91 ft, December 23). At Charleston, Port Orford, Monterey and Pillar Point Harbor, by contrast, the December 24 low is the same event in both tables — and at La Jolla, San Diego and Bar Harbor the daylight table reaches past this table's December 31 cutoff to a deeper January low. To plan a daytime outing, start from the daylight table or the [Trip Picker](/tools/trip-picker/); this table answers only the depth question.
 
