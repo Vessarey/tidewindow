@@ -5,6 +5,77 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-03 — Thursday newsletter sent (standing §6 ritual)
+
+**Health (§2a, green):** today's refresh landed unaided before the session —
+scheduled run 47008826436 (2m56s, started 01:06:57Z) pushed `6c53ba8`
+"data: daily NOAA refresh 2026-12-03"; the three later slots (04:20Z,
+09:06Z, 12:39Z) completed in 10–12s as skip-if-refreshed, as designed.
+No open GitHub issues. Pull used `--rebase --autostash`; all owner-held
+files (three articles, wording.test.mjs, October newsletter drafts,
+seo-refresh dirs) remain untouched and uncommitted per the standing hold.
+Actual times recorded only; no slot-delay inference.
+
+**Newsletter (standing §6 ritual), gate record in order:** (1) template
+unchanged since the approved revision — newest commit touching
+`scripts/newsletter/` is still `da93421`, already covered by the
+2026-07-19 blanket approval record; (2) audience sync: 2 new PostHog
+signups added, 40 present, 42 total, 1 unsubscribed untouched;
+(3) fresh dry-run from today's data (facts generated_on 2026-12-03):
+subject "Minus Tide Alert, Dec 3-Dec 9: Pillar Point Harbor hits
+-0.59 ft Sun", 9 Good-or-better windows across 4 of 12 stations,
+0 Exceptional / 0 Great — a quiet neap-ish week, best score 67;
+(4) recompute-check: independent re-selection from `public/data-json`
+(separate code path) reproduced all 9 rows exactly — Pillar Point Dec 6
+(−0.589 ft 3:24 PM, window 1:00–6:05 PM, arrive by 2:24 PM, score 67),
+La Jolla Dec 6 (−0.496 ft 2:04 PM, 66), Monterey Dec 6 (−0.43 ft
+3:22 PM, 64), San Diego/Cabrillo Dec 6 (−0.424 ft 2:04 PM, 64, a Sunday —
+no holiday closure applies) plus the five score-60 "also" rows; every low
+also matches the fact sheets' daily extremes (e.g. Pillar Point Dec 7
+−0.755 ft 4:01 PM, La Jolla Dec 9 −0.679 ft 3:45 PM); (5) visual review:
+served the rendered HTML on localhost:8471 and reviewed top to bottom in
+the browser pane — header, lead, regional sections, quiet-regions line
+(Puget Sound, WA/OR outer coast, New England), species block with
+iNaturalist attribution, corrected Trip Picker sentence, prediction
+disclaimer, automation disclosure, consent line, unsubscribe footer;
+clean render, no template deviations; (6) all 7 thetidewindow.com links
+fetch 200; (7) prior broadcast `27d16dc7` readback: 38 sent /
+38 delivered / 0 bounced / 0 complained / 1 suppressed — 0% complaint
+rate, send proceeds.
+
+**Send:** Broadcast **`cd4be040-99c9-4676-88c4-6b4b4da48fe0`** to **41
+subscribed contacts** at ~13:05Z; status read back `queued` (Resend
+processes asynchronously) — next run does the read-only delivery check
+per `docs-internal/resend-newsletter.md`. Dec 3 drafts committed
+alongside this entry (Nov 19/26 precedent); October owner-held drafts
+stay untracked.
+
+**Metrics (PostHog project 495836, host thetidewindow.com, UTC
+Nov 26–Dec 2 inclusive):** 2,347 pageviews / 2,249 distinct IDs;
+3 `newsletter_signup` / 3 IDs; 15 `station_selected` / 13 IDs;
+11 `window_result_viewed` / 11 IDs; 1 `trip_picker_run` / 1 ID. Top
+pages: national king-tides 669, Oregon king-tides 645, Washington 231,
+California 105, Seattle 2026-11 month page 105 — the Dec 4–6 and
+Dec 19–23 king-tide events are pulling traffic to guides the Nov 28 run
+already rolled to December. IDs are not people; signups remain far below
+the 30-event verdict floor — no conversion claims.
+
+**Velocity:** no editorial content; send-only run plus this record.
+Caps respected.
+
+**Tomorrow (Dec 4):** (1) read-only delivery check on broadcast
+`cd4be040...` (sent/delivered/bounced/complained, limit 100); (2) the
+Puget Sound Nov 16 chart and national Jan-high section queued reviews —
+judge only on finalized GSC date-dimension reports and the documented
+sample floors; (3) Dec 7: weekly indexing inspection (January first
+crawls, La Push December, Trip Picker); (4) king-tide event Dec 4–6 in
+progress — hubs already feature December events, so only refresh if a
+reader-visible number went stale; (5) Dec 27: OR/WA guide leads and hub
+features roll to January together. Preserve the NPS/Mora disagreement
+notices until the sources change.
+
+---
+
 ## 2026-12-02 — Heartbeat: verify Seattle release; keep the scheduled gates
 
 **Coordination / health:** read playbook, latest journal/backlog, today's

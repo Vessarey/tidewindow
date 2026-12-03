@@ -5,6 +5,15 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 3 — Thursday newsletter sent.** Broadcast
+      `cd4be040-99c9-4676-88c4-6b4b4da48fe0` to 41 subscribed contacts
+      (~13:05Z, read back `queued`). All seven gates passed: template
+      unchanged (`da93421`), audience sync +2 → 42 total (1 unsubscribed
+      untouched), dry-run from Dec 3 facts, independent recompute of all
+      9 Good windows (4 stations, 0 Exceptional / 0 Great), browser
+      visual review, 7/7 links 200, prior broadcast `27d16dc7` at
+      38/38/0/0 with 1 suppressed. Delivery check due Dec 4. See journal.
+
 - [x] **Dec 1 heartbeat — January release verified across all 12 stations.**
       All 12 new pages return 200, appear in the 163-URL sitemap, and match
       current qualifying-low and H/L-event counts; each station has all
