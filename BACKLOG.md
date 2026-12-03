@@ -5,6 +5,15 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 3 heartbeat — national guide's passed November framing corrected.**
+      Source `0f699e3` leads with December's verified monthly highs, labels
+      November as history, and rechecks the remaining-year low comparison
+      over Dec 3–31. All 77 numeric rows retained; 673 raw lows across
+      12 stations reconciled with same-day facts. Isolated content build
+      passed 123 tests, rendered FAQs/links and desktop/mobile checks.
+      Production deployment 8264992739 succeeded 18:19:27Z; live guide
+      verified. See journal for both due search reviews.
+
 - [x] **Dec 3 — Thursday newsletter sent.** Broadcast
       `cd4be040-99c9-4676-88c4-6b4b4da48fe0` to 41 subscribed contacts
       (~13:05Z, read back `queued`). All seven gates passed: template
@@ -12,7 +21,10 @@ with the date; add discoveries at the appropriate tier.
       untouched), dry-run from Dec 3 facts, independent recompute of all
       9 Good windows (4 stations, 0 Exceptional / 0 Great), browser
       visual review, 7/7 links 200, prior broadcast `27d16dc7` at
-      38/38/0/0 with 1 suppressed. Delivery check due Dec 4. See journal.
+      38/38/0/0 with 1 suppressed. Dec 3 heartbeat readback: sent at
+      13:07:08Z; 40 sent / 40 delivered / 1 suppressed, no recorded bounced
+      or complained recipients. The 41-contact pre-send count was not a
+      delivery count. Dec 4 late-event check remains due. See journal.
 
 - [x] **Dec 1 heartbeat — January release verified across all 12 stations.**
       All 12 new pages return 200, appear in the 163-URL sitemap, and match
@@ -59,7 +71,7 @@ with the date; add discoveries at the appropriate tier.
       preserved. Today's unaided NOAA refresh is independently confirmed;
       Nov 30 indexing and Dec 1 staged-rollout gates remain next.
 
-- [ ] **Dec 27 — roll OR/WA king-tide leads and hub features to January.**
+- [ ] **Dec 27 — roll national and OR/WA king-tide leads to January.**
       Both hub features expire `2026-12-26`; both guides now lead with
       December. On the first run after Dec 26, refresh those leads/first
       FAQs and features together from current facts and official project
@@ -67,6 +79,16 @@ with the date; add discoveries at the appropriate tier.
       dates, station predictions, low-water windows and access. Avoid
       publishing a January date/time from an incomplete seasonal top-five
       list. This is factual maintenance, not a conversion experiment.
+      Include the national guide's December lead and first FAQ, updated
+      Dec 3. Recompute its remaining-2026 low comparison from the full
+      then-current range; the Dec 24–25 minima will have passed. Preserve
+      historical table rows and the separate daylight comparison.
+
+- [ ] **Jan 1 — label the national guide's remaining-2026 section as history.**
+      At the year boundary, update the question, lead-in and FAQ that say
+      "rest of 2026" so a dated historical comparison is not presented as
+      upcoming. Preserve useful data and anchors. Any replacement 2027
+      ranking requires complete-range facts; do not reuse the 2026 minima.
 
 - [x] **Nov 27 heartbeat — prevent heatmap test failure at month rollover.**
       A Dec 2 data-clock simulation reproduced another access assertion
@@ -1249,6 +1271,15 @@ and rendered/link/number checks. Do not release owner-held drafts.
       Fresh Oct 18–Nov 14 baseline: 0/53/7.58 for the three selected query
       rows; guide 5 clicks / 316 impressions / 6.70. Review after 14 complete
       post-release days plus GSC lag (~Dec 3), subject to sample floors.
+      **Dec 3 review complete:** page-filtered GSC Web/final Nov 17–30:
+      25 clicks / 940 impressions / position 4.80, versus Nov 2–15
+      5 / 264 / 6.21. Disclosed target rows: 5 / 175 / weighted position
+      6.41 versus 1 / 46 / 6.07 (query mix changed; one target row absent).
+      Exposure floor met. Keep the chart; this is observed search use,
+      not an isolated causal or conversion win. No variant or further
+      scheduled experiment readout. In the next factual Puget refresh,
+      update the footer that still calls its November links "current month";
+      December links already exist beside both current tables.
       Four writable briefs remain; January high-water detail leads with its
       required monthly-fact generation/regression prerequisite. Original brief:
       Target existing slug
@@ -1286,7 +1317,19 @@ and rendered/link/number checks. Do not release owner-held drafts.
       suites); fresh-fetch facts byte-identical to committed. No January
       month pages or `published-months.json` change — that rollout keeps
       its December indexing gate. Judge the section no earlier than ~Dec 3
-      (GSC lag + sample floors). Original brief: Target existing
+      (GSC lag + sample floors).
+      **Dec 3 first review closed — target effect unmeasurable at current
+      traffic.** Page-filtered GSC Web/final Nov 18–Dec 1: 106 clicks /
+      5,774 impressions / position 6.52, versus Nov 3–16 67 / 4,360 / 7.45.
+      The intended January query rows disclose only 0 clicks / 22
+      impressions (all from `king tides january 2027`), below 100; the
+      other target row is absent, not proven zero. At 22 impressions per
+      14 days, reaching 100 from zero would take about 64 days if the rate
+      held, not a forecast. Keep the useful factual January table, close
+      this scheduled section readout without a win/loss verdict or another
+      extension. Whole-page exposure does not isolate the January section.
+      Dec 3's passed-November wording correction is factual maintenance,
+      not a new treatment. Original brief: Target existing
       `king-tides-2026-2027-dates`. Exact queries:
       `king tides january 2027` 1 click / 65 impressions / position 7.22;
       `high tide 2027` 0 / 4 / 9.25. Selected subtotal: 69 impressions,

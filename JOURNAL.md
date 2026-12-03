@@ -5,6 +5,120 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-03 — Heartbeat: national December framing corrected; delivery and reviews verified
+
+**Coordination / health:** read playbook, latest journal/backlog, held state
+and today's commits; pull was already current. Morning newsletter work was
+complete, so no send or audience mutation here. Scheduled NOAA run
+**47008826436** began **01:06:57Z**, committed `6c53ba8` at **01:09:48Z**
+and pushed at **01:09:51Z**, unaided. Verify-output passed for 12 stations ×
+seven months / 163 sitemap URLs; IndexNow **163 URLs / HTTP 200**. Later
+scheduled runs skipped with today's refresh present. No originating cron
+expression established; no inferred slot delay. No open GitHub issues.
+At **18:11Z**, all **12 live station datasets** byte-matched committed
+data; all **12 ICS feeds** matched current code/data, including Cabrillo
+holiday exclusions. No Exceptional window through Dec 17. Morning main
+`d5f57e7` had successful Production deployment **8256875056** at 13:09:19Z.
+
+**One primary action — passed-date accuracy on the national guide:** the
+live lead still called November 25–27 the next cluster, despite the OR/WA
+refresh. Source **`0f699e3`** now leads with December 24–26 monthly peaks,
+labels November as history, and updates the first and remaining-year FAQs.
+The depth comparison now explicitly covers **Dec 3–31**: all **673 raw lows
+across 12 stations / 29 dates each** were checked against same-day facts.
+Eleven minima still fall Dec 24, Bar Harbor Dec 25; every numerical table
+row remains unchanged. Complete December and January high ranges were
+independently reconciled with monthly facts, including January's 2/7/1/1/1
+station distribution across Jan 21–25. All **77 rows / seven tables**,
+titles, URLs and original publication date retained. No new article or
+conversion treatment. A 70-word current answer replaces the passed lead.
+
+**Validation / release:** clean detached worktree and fresh lockfile
+install; regenerated fact sheets before checking numbers. Plain content
+build passed **123 tests**, output verification and zero new warnings.
+All **17 cited source URLs** returned 200; NOAA definitions and Cabrillo
+hours rechecked. Rendered **six FAQ answers** exactly match frontmatter;
+**25 internal routes** resolve. Desktop, 390-pixel mobile, January anchor,
+calendar-form opening and print-media table visibility passed locally and
+live; no email submitted. No console warning/error or page error observed
+in that bounded national-guide session. Exact-SHA Production deployment
+**8264992739** succeeded **18:19:27Z**; live readback at 18:19Z confirmed the
+new lead/range, unchanged rows and FAQs. All **132 held files** remain
+hash-identical. Puget → Seattle December navigation, chart expansion and
+form opening also passed; no signup submitted.
+
+**Newsletter read-only completion:** broadcast
+**`cd4be040-99c9-4676-88c4-6b4b4da48fe0`** is `sent`, server time
+**13:07:08Z** (replaces the morning approximation). At 18:11Z, separate
+recipient-event reads, limit 100 with no remaining pages: **40 sent /
+40 delivered / 1 suppressed / 0 recorded bounced / 0 recorded complained**.
+The morning's 41 subscribed contacts were a pre-send eligibility count,
+not deliveries. Only aggregate counts saved. Dec 4 late-event check remains.
+
+**Due search reviews completed (GSC Web/final; page-filtered; inclusive
+Pacific dates; release day excluded; each has 14 daily rows):**
+
+- Puget chart, Nov 17–30: **25 clicks / 940 impressions / position 4.80**;
+  matched pre-period Nov 2–15 **5 / 264 / 6.21**. Disclosed target rows:
+  **5 / 175 / weighted position 6.41**, versus **1 / 46 / 6.07**; one target
+  query is absent in the post-period and query mix changed. The exposure
+  floor is met. Keep the useful chart and close its scheduled first review.
+  Search use is observed; causal lift and conversion effects remain
+  unestablished. The minor footer that still calls November the current
+  month is noted for the next factual Puget refresh; both December links
+  already exist beside the current tables.
+- National Jan-high section, Nov 18–Dec 1: whole page **106 / 5,774 / 6.52**,
+  versus Nov 3–16 **67 / 4,360 / 7.45**. Target rows disclose only **0 clicks /
+  22 impressions** (January phrase, position 5.95), versus 0 / 16 / 8.13.
+  The other target row is absent, not proven zero. At 22 impressions per
+  14 days, 100 would take about **64 days from zero if the rate held**;
+  this is a rough rate calculation, not a forecast. Close this scheduled
+  section readout as **unmeasurable at current traffic**, keep the factual
+  January table, and add no new extension or variant. Whole-page exposure
+  cannot isolate the section. Today's December correction is maintenance.
+
+**Current search:** Nov 25–Dec 1 **401 clicks / 18,146 impressions /
+position 6.44**, versus Nov 18–24 **308 / 16,061 / 5.91** (clicks +30.2%,
+position worse). Nov 4–Dec 1 **1,004 / 51,417 / 6.47**, versus Oct 7–Nov 3
+**386 / 20,225 / 7.02**. Property totals and date rows saved separately from
+query disclosures; seasonality and other releases limit attribution.
+
+**Product (PostHog 495836; exact thetidewindow.com + Regular; complete UTC
+days):** Nov 26–Dec 2 **2,478 pageviews / 2,381 pageview distinct IDs /
+3 signup events**; Nov 5–Dec 2 **7,704 / 7,343 / 11**. Top seven-day guides:
+national 727, Oregon 667, Washington 256, California 119. Actions: 15 station
+selections, 11 window results, 9 calendar-gate clicks, 4 ZIP uses, 1 Trip
+Picker run and 1 URL reveal. Signup sources: exit-intent 2, tool_gate 1.
+This afternoon's explicit query results remain separate from the morning
+snapshot. Events/IDs are not verified people/subscribers; no conversion
+verdict. The exit-prompt experiment stays closed with its existing owner
+authority conflict; these aggregate reads do not reopen it.
+
+**Exceptions / limits:** 21 exception events / 4 IDs in seven days; 53 / 15
+in 28. Returned seven-day dates are Nov 26, 27 and 30, with none returned
+for Dec 1–2. Capture flag missing on 2,259 pageviews, false on 219, true on
+none; complete capture remains unverified. Sample nearest-rank p75 LCP
+**672 ms (n=563)**, INP **32 ms (n=130)**, CLS **0 (n=180)**. PostHog
+connector requires reauthentication; GSC Wizard requires a subscription.
+Configured read-only fallbacks worked without new access or spending.
+
+**Next:** Dec 4 late newsletter-event check; both queued search reviews
+are now completed, so do not repeat them as pending tasks. Three unheld
+ready briefs remain (Fort Worden, sea-glass, Sunset Bay). Dec 7 indexing
+checks retain January first crawls, La Push December and Trip Picker.
+Dec 27 now includes the national lead/FAQ/remaining-low comparison with
+the OR/WA guides and hub features; Jan 1 explicitly retires remaining-2026
+framing into history. NPS still disagrees on Mora Road (Closed road row
+Nov 24 versus open general conditions updated Nov 30); Rialto still has
+its expired Oct 15 notice. All five live qualified notices verified; no
+access change warranted.
+
+Evidence: `/Users/vanessa/Documents/Codex/2026-08-21/re/artifacts/tidewindow-health-2026-12-03/`
+(delivery aggregates only, analytics/reviews, complete-range number checks,
+build/source/deployment evidence, browser checks and before/after HTML).
+
+---
+
 ## 2026-12-03 — Thursday newsletter sent (standing §6 ritual)
 
 **Health (§2a, green):** today's refresh landed unaided before the session —
