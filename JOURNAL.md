@@ -5,6 +5,69 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-04 — Fort Worden guide rolled to the December chart
+
+**Health (§2a, green):** today's refresh landed unaided before the session —
+scheduled run 47240846898 (7m48s, started 01:09:23Z) pushed `99c4380`
+"data: daily NOAA refresh 2026-12-04" at 01:12:43Z; the 03:36Z and 05:35Z
+slots completed in ~11s as skip-if-refreshed. No open GitHub issues. Pull
+used `--rebase --autostash`; all owner-held files (three articles,
+wording.test.mjs, October newsletter drafts, seo-refresh dirs) remain
+untouched and uncommitted per the standing hold. Actual times recorded
+only; no slot-delay inference.
+
+**Dec 4 late newsletter-event check (due from Dec 3):** broadcast
+`cd4be040-99c9-4676-88c4-6b4b4da48fe0` is `sent` (server time 13:07:08Z).
+Recipient reads across both pages of the emails list (the `broadcast_id`
+filter is ignored by that endpoint, so rows were isolated by the Dec 3
+subject+date group): **41 recipients — 40 delivered / 1 suppressed /
+0 bounced / 0 complained**, unchanged from Dec 3. Check closed; only
+aggregate counts saved.
+
+**One primary action (§2d, Nov 29 refill brief): Port Townsend / Fort
+Worden October-only lead replaced.** Source `495e393`. The live guide's
+lead, description and FAQ 1 still framed the season from October 10 and
+its only complete chart ended October 31. Now: complete Dec 4–31 chart
+(28 dates, 54 lows / 54 highs from the same-day fact sheet,
+generated_on 2026-12-04), all 28 rows byte-verified against the fact
+sheet; 17 minus tides, all between 7:04 PM and 12:33 AM, deepest
+−3.53 ft Dec 24 10:01 PM; range high +9.96 ft Dec 26 7:08 AM. The
+Sep 20–Oct 31 table is kept as a labeled archive. Re-verified over the
+complete committed window file (now extending to 2028-01-07): zero
+daylight-qualifying windows Dec 4–31, Nov and Dec each 22/0, first 2027
+Good band still Feb 15 (−0.77 ft, 5:04 PM, score 65; no Good before it),
+Feb 17 −1.64 ft still the deepest daylight-qualifying low of Oct 2026–
+Mar 2027; Jan 18 / Feb 15 / Feb 17 sunsets confirmed from window data.
+Source nuance: the Fort Worden parks page no longer states the Discover
+Pass requirement in words (fees only), so the requirement claim is now
+cited to discoverpass.wa.gov (drive-in access; not needed on foot/bike;
+store adds a processing fee) — new source added. Jefferson County North
+Beach description and both NPS Point Reyes quotes re-verified verbatim;
+species snapshot refreshed (Striped Dogwinkle 3, Mossy Chiton 2).
+Glass Beach companion per brief: link description now says December 31,
+and the no-longer-true "December is the latest complete month in the
+committed prediction files" claim rescoped to the chart's range with a
+January 2027 calendar link. Build + verify-output (163 URLs) + all test
+suites green; internal links resolve; velocity cap fine (edits, not new
+articles; none added this week).
+
+**Metrics snapshot (PostHog 495836, 7d to Dec 4):** 1,912 pageviews /
+1,828 distinct IDs / 2 newsletter signups. Top paths: OR king tides 565,
+national king tides 477, WA king tides 158, Seattle 2026-11 calendar 93.
+Referrers: bing 437, google 409, duckduckgo 341, direct 291, yahoo 182;
+new small referrer www.bandon.tv (24 views). Events/IDs are not verified
+people; no conversion verdict.
+
+**Next:** Dec 7 weekly indexing checks (January first crawls, La Push
+December, Trip Picker). Two unheld ready briefs remain (sea-glass,
+Sunset Bay). Noted in passing from the parks page, not article-relevant:
+Fort Worden boat launch "closed indefinitely", Beach Campground sites
+1–50 closed Aug 2027–summer 2028. Seattle 2026-11 calendar page still
+out-draws 2026-12 (93 vs 19 views) — worth a look at month-page
+cross-linking on a future conversion pass.
+
+---
+
 ## 2026-12-03 — Heartbeat: national December framing corrected; delivery and reviews verified
 
 **Coordination / health:** read playbook, latest journal/backlog, held state

@@ -973,7 +973,19 @@ they do not justify new competing URLs or title/conversion experiments.
       and Seattle Aquarium sources; station data does not establish shore
       access, naturalist availability or a safe arrival/return time.
 
-- [ ] **Fort Worden / Port Townsend — replace the October-only chart lead.**
+- [x] **Fort Worden / Port Townsend — replace the October-only chart lead.**
+      DONE 2026-12-04 (`495e393`): lead/description/FAQ 1 now count from
+      Dec 4; complete Dec 4–31 chart added (28 dates, 54 lows / 54 highs,
+      all rows byte-verified against the same-day fact sheet); Sep 20–
+      Oct 31 table kept as a labeled archive. Zero-daylight result and the
+      Feb 15, 2027 first-Good window re-verified over the complete
+      committed predictions. Discover Pass claim re-sourced to
+      discoverpass.wa.gov after the park page dropped the requirement
+      wording; county/NPS sources re-fetched; species refreshed. Glass
+      Beach companion description updated to Dec 31 and its stale
+      latest-complete-month claim rescoped with a Jan 2027 calendar link.
+      Build + verify-output green. See the 2026-12-04 journal.
+      Original brief:
       Target `port-townsend-fort-worden-tide-pools-2026`. Exact queries:
       `port townsend low tide` **0 / 5 / 10.20**;
       `port townsend tide chart` **0 / 2 / 25.00**;
