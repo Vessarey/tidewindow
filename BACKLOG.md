@@ -5,6 +5,21 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 4 heartbeat — Mora Road vehicle closure corrected.**
+      `310005c` aligns five guide notices, three FAQs and the La Push lead
+      with both Dec 4 NPS road reports. Old construction history retained;
+      no route-clearance inference. Isolated build: 123 tests / 163 URLs;
+      all 163 Markdown table lines retained, 23 FAQs and 55 article links
+      verified. Production deployment 8293936870 succeeded 18:25:00Z.
+      See today's journal for live checks and the completed delivery check.
+
+- [ ] **Next operator: refill the ready content queue.** Morning Fort
+      Worden completion leaves sea-glass and Sunset Bay as the two unheld
+      ready briefs, below §2a's floor. Nov 5–Dec 2 `flywheel 28`, `queries 28`
+      and full query/page reports are saved in the Dec 4 heartbeat artifacts.
+      Add three bounded briefs from current evidence before the next routine
+      editorial action; preserve owner-held work and Dec 7 indexing priority.
+
 - [x] **Dec 3 heartbeat — national guide's passed November framing corrected.**
       Source `0f699e3` leads with December's verified monthly highs, labels
       November as history, and rechecks the remaining-year low comparison
@@ -24,7 +39,8 @@ with the date; add discoveries at the appropriate tier.
       38/38/0/0 with 1 suppressed. Dec 3 heartbeat readback: sent at
       13:07:08Z; 40 sent / 40 delivered / 1 suppressed, no recorded bounced
       or complained recipients. The 41-contact pre-send count was not a
-      delivery count. Dec 4 late-event check remains due. See journal.
+      delivery count. Dec 4 late-event check completed: unchanged 40 delivered /
+      1 suppressed / 0 bounced / 0 complained. See journal.
 
 - [x] **Dec 1 heartbeat — January release verified across all 12 stations.**
       All 12 new pages return 200, appear in the 163-URL sitemap, and match
@@ -4082,6 +4098,12 @@ implementation; preserve historical evidence and the owner's Haystack hold.
       additional edit. Restore Rialto/Hole-in-the-Wall to shared recommendations
       only with sufficient current access evidence, never from an elapsed date,
       tide score or road-open label alone. No physical-route clearance claimed.
+      **Dec 4:** road table and general conditions now both report closure
+      **to vehicles past Mora Campground**, both dated Dec 4. Five notices,
+      three FAQ answers and La Push lead corrected in `310005c`; neither
+      road notice gives a reopening date. Rialto page still Jul 31 with
+      expired Oct 15 construction notice; keep this recheck open and do
+      not infer pedestrian/bicycle or shoreline clearance.
       **Dec 1:** sources diverge again — road table still Closed
       (row Nov 24, page updated Nov 29), but conditions.htm, still
       dated Nov 30, now says "Mora Road is currently open," reversing

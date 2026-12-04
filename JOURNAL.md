@@ -5,6 +5,87 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-04 — Heartbeat: Mora vehicle closure aligned across five guides
+
+**Coordination / health:** read playbook, current journal/backlog, held state,
+Actions and today's commits. Morning Fort Worden/chart work (`495e393`) and
+its delivery check were complete; no duplicate article, send or audience edit.
+Unaided scheduled NOAA run **47240846898** started **01:09:23Z**, committed
+`99c4380` at **01:12:43Z**, and pushed at **01:12:46Z**. Verify-output passed
+12 stations × seven months / 163 sitemap URLs; IndexNow **163 / HTTP 200**.
+Later runs are successful, with today's data already landed. No originating
+cron expression established, so no inferred slot delay. No open GitHub issues.
+At **18:18Z**, all **12 live station datasets** byte-matched committed data,
+and all **12 live ICS feeds** matched current code/data, including Cabrillo
+holiday exclusions. No Exceptional windows in the next 14 days. Morning
+Production deployment **8286516017** succeeded at 13:14:11Z.
+
+**One primary action — current Mora Road access accuracy:** fresh direct
+and web reads of the NPS road table and general conditions page both now
+say **closed to vehicles past Mora Campground**, dated **December 4**.
+The five guide notices still described Dec 1's open/closed disagreement.
+Source **`310005c`** updates those notices, three FAQ answers and the La Push
+lead. Neither road notice supplies a reopening date. The Rialto destination
+page remains dated July 31 with an expired Oct 15 construction notice;
+August construction history stays distinct. No inferred pedestrian/bicycle,
+beach or Hole-in-the-Wall clearance; shared recommendations remain Second
+Beach / Third Beach. NPS sources fetched 200 at write time:
+- https://www.nps.gov/olym/planyourvisit/current-road-conditions.htm
+- https://www.nps.gov/olym/planyourvisit/conditions.htm
+- https://www.nps.gov/olym/planyourvisit/rialto-beach.htm
+
+**Validation / release:** built an isolated HEAD snapshot plus only the five
+article changes; `npm run build` passed **123 tests**, zero introduced
+warnings, and verify-output's 163 URLs. All **163 Markdown table lines**
+(including headers/separators) are byte-identical to their prior versions;
+no tide numbers changed. Local browser checks verify **23 rendered FAQ
+answers**, **55 internal-link targets counted within each guide**, all five
+notices, and no horizontal overflow at 390px. The morning Fort Worden guide
+renders **28 Dec 4–31 rows**, and its calendar email form opens without
+submission. Local browser console/page errors: zero observed.
+Production deployment **8293936870** succeeded **18:25:00Z**.
+At **18:25Z**, the same checks passed on all five production pages and the
+Fort Worden guide: HTTP 200, correct notices/FAQs, mobile fit and working
+calendar form, with zero observed browser console/page errors.
+All **132 owner-held files** retain their pre-run hashes. No generated
+NOAA/ICS content, held article or held test changes included.
+
+**Metrics (separate windows, not causal evidence):** GSC Web/final,
+**Nov 26–Dec 2**: **350 clicks / 15,526 impressions / position 6.71**;
+prior Nov 19–25 **364 / 18,704 / 5.83** (clicks −3.8%). Last 28 days,
+Nov 5–Dec 2: **1,011 clicks**, versus **387** for Oct 8–Nov 4.
+Configured read-only PostHog, project **495836**, exact production host
+`thetidewindow.com`, `Regular` classification, UTC **Nov 27–Dec 3**:
+**2,024 pageviews / 1,932 distinct pageview IDs / 3 signup events**
+(2 exit-intent, 1 tool gate); Nov 6–Dec 3 **7,719 / 7,358 / 11**.
+`Regular` and distinct IDs do not prove people or subscribers. Top 7-day
+paths: OR king tides 579, national 532, WA 182, Seattle November calendar
+99, CA king tides 92. Action counts: station 14, gate clicks 10, results
+10, ICS reveals 1, Trip Picker 1. Observed p75 LCP **712ms (446 values)**,
+INP **32ms (101)**, CLS **0 (151)**. Eleven exception events span two IDs
+(Nov 27 and 30), with null messages; capture flags on pageviews are
+1,844 missing / 180 false. Missing coverage is not zero errors.
+
+**Newsletter follow-up:** independent read-only recipient-filter queries
+confirm broadcast `cd4be040-99c9-4676-88c4-6b4b4da48fe0`: **40 sent /
+40 delivered / 1 suppressed / 0 bounced / 0 complained**, no further pages.
+Unchanged from the morning operator; the Dec 4 follow-up is closed.
+Only aggregate delivery counts saved.
+
+**Next / holds:** no new conversion verdict or variant. Yesterday's Puget
+and national readouts remain closed, with their documented sample limits.
+Exit-prompt authority conflict and owner-held files remain unchanged.
+Only **two unheld ready briefs** remain (sea-glass and Sunset Bay); the next
+operator should replenish the queue from the refreshed Nov 5–Dec 2 query
+reports before routine editorial work. Today's changed access evidence
+was the factual-maintenance priority. **Dec 7** retains January first
+crawls, La Push December and Trip Picker inspection. Recheck all three NPS
+sources together; road agreement does not resolve the stale route page.
+Dec 27 national/OR/WA roll-forward and Jan 1 historical-label gates remain.
+Evidence: `artifacts/tidewindow-health-2026-12-04/` in the heartbeat workspace.
+
+---
+
 ## 2026-12-04 — Fort Worden guide rolled to the December chart
 
 **Health (§2a, green):** today's refresh landed unaided before the session —
