@@ -34,7 +34,7 @@ Jefferson County lists **North Beach Park** as a public-access waterfront adjoin
 
 A [2017 Spokesman-Review report](https://www.spokesman.com/stories/2017/aug/27/glass-beach-goes-from-dump-to-destination/) describes an approximately three-mile shoreline route west from the North Beach lot at Kuhn Street, past McCurdy Point toward Glass Beach. [Beachcombing Magazine's 2020 article](https://www.beachcombingmagazine.com/blogs/news/port-townsend-s-glass-beach) calls the trip six miles round trip. These are published route descriptions, not current access or condition reports. They do not establish that a particular tide height makes the whole route passable.
 
-The [Port Townsend and Fort Worden guide](/guides/port-townsend-fort-worden-tide-pools-2026/) covers the neighboring park context and carries the complete Port Townsend tide chart — every predicted high and low at station 9444900 — through October 31. Sharing a prediction station does not make every shoreline section's access requirements identical.
+The [Port Townsend and Fort Worden guide](/guides/port-townsend-fort-worden-tide-pools-2026/) covers the neighboring park context and carries the complete Port Townsend tide chart — every predicted high and low at station 9444900 — through December 31. Sharing a prediction station does not make every shoreline section's access requirements identical.
 
 ## The 2026 daylight windows: all four have passed
 
@@ -57,7 +57,7 @@ October 6 had the most daylight overlap of these four rows, at 67 minutes, while
 
 ## Glass Beach tide chart: Port Townsend predictions, November 29 – December 31, 2026
 
-There is no separate tide gauge at Glass Beach; the chart for this shoreline is the Port Townsend station's, NOAA 9444900. The table below lists every predicted high and low there from November 29 through December 31, 2026 — December is the latest complete month in the committed prediction files. Heights are feet relative to MLLW; all times are local Pacific Standard Time. It answers one question — when the station predicts low water — and cannot answer the other two a walker needs: whether the route is passable at that height, and whether there is enough daylight around it.
+There is no separate tide gauge at Glass Beach; the chart for this shoreline is the Port Townsend station's, NOAA 9444900. The table below lists every predicted high and low there from November 29 through December 31, 2026, the end of this chart's range — the committed prediction files continue into 2027, and the [January 2027 Port Townsend calendar](/beaches/wa/port-townsend-wa/2027-01/) carries the next month. Heights are feet relative to MLLW; all times are local Pacific Standard Time. It answers one question — when the station predicts low water — and cannot answer the other two a walker needs: whether the route is passable at that height, and whether there is enough daylight around it.
 
 | Date | Lows (MLLW) | Highs (MLLW) |
 |---|---|---|

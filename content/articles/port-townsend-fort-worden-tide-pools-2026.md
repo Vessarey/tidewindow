@@ -1,18 +1,18 @@
 ---
 title: "Port Townsend Tide Chart 2026: Low Tide Schedule & Tide Pools at Fort Worden and North Beach"
-description: "Port Townsend tide chart through October 2026: every high and low at NOAA 9444900, archived daylight windows, and the 2027 daylight-overlap return."
+description: "Port Townsend tide chart through December 2026: every high and low at NOAA 9444900, the archived fall chart, and the 2027 daylight-overlap return."
 date: "2026-07-07"
-updated: "2026-10-10"
+updated: "2026-12-04"
 category: "station-guides"
 station: "port-townsend-wa"
 tags: ["port townsend tide chart", "port townsend tides", "port townsend tide pools", "fort worden", "north beach", "point wilson", "puget sound low tide", "tide pooling"]
 faq:
   - q: "Is tide-pooling season over in Port Townsend for 2026?"
-    a: "As of October 10, no modeled window at NOAA Port Townsend station 9444900 has at least 30 minutes of daylight overlap remaining through December 31, 2026. Low tides still occur, including deep nighttime lows. The four marginal daylight windows previously listed for September 22 and October 5–7 are now past; their predictions and the complete tide chart through October 31 remain here as a record."
+    a: "As of December 4, no modeled window at NOAA Port Townsend station 9444900 has at least 30 minutes of daylight overlap remaining through December 31, 2026, re-verified against the complete committed predictions. Low tides still occur: the December 4–31 chart holds 17 minus tides, every one between 7:04 PM and 12:33 AM. The four marginal September–October windows and that season's chart remain here as a record."
   - q: "When is the next good low tide at Port Townsend after 2026?"
     a: "The first 2027 window reaching Tidewindow's Good band is February 15: −0.77 ft MLLW at 5:04 PM, score 65, with 158 minutes of daylight overlap in the modeled window and sunset at 5:33 PM. The deeper February 17 low, −1.64 ft at 7:06 PM, is after 5:36 PM sunset; its 57 daylight minutes occur earlier and it scores Fair. A score describes predictions, not safe access or park opening hours."
   - q: "Do you need a Discover Pass to park at Fort Worden State Park?"
-    a: "Yes. Washington State Parks lists a $10 one-day Discover Pass and a $45 annual pass for Fort Worden. Its posted day-use hours, checked October 10, 2026, are 6:30 a.m. to dusk in summer and 8 a.m. to dusk in winter. These are park hours, not a guarantee of tidepool or shoreline-route access."
+    a: "For drive-in visits, yes. The Discover Pass program's official site describes the pass as providing drive-in access to state recreation lands, and says it is not needed for access on foot or by bicycle. Fort Worden's page lists the fees: $10 one-day, $45 annual (the online store adds a processing fee). Its posted day-use hours, checked December 4, 2026, are 6:30 a.m. to dusk in summer and 8 a.m. to dusk in winter. These are park hours, not a guarantee of tidepool or shoreline-route access."
   - q: "Is North Beach Park part of Fort Worden?"
     a: "No. Jefferson County describes North Beach Park as a one-acre waterfront park adjoining Fort Worden State Park, with a mowed grass area, restrooms, picnic shelter, water and parking. Its listing does not give park hours; the Public Health office hours elsewhere on that page are not beach-opening times. NOAA station 9444900 provides this guide's tide reference, not access rules for either park."
   - q: "What time should I arrive for low tide at Fort Worden?"
@@ -20,17 +20,18 @@ faq:
 sources:
   - "https://tidesandcurrents.noaa.gov/stationhome.html?id=9444900"
   - "https://parks.wa.gov/find-parks/state-parks/fort-worden-historical-state-park"
+  - "https://www.discoverpass.wa.gov/about-pass/what-discover-pass"
   - "https://www.co.jefferson.wa.us/751/Active-Living"
   - "https://www.nps.gov/thingstodo/point-reyes-tidepooling.htm"
 ---
 
-**As of October 10, no window with at least 30 minutes of daylight overlap remains at NOAA Port Townsend station 9444900 through December 31, 2026. That does not mean there are no low tides: the complete high-and-low chart through October 31 is below. The four marginal September–October windows are now history, and the first Good-band window in the available 2027 predictions is February 15.**
+**As of December 4, no window with at least 30 minutes of daylight overlap remains at NOAA Port Townsend station 9444900 through December 31, 2026 — re-verified against the complete committed predictions. The low tides themselves keep coming: the December 4–31 chart below holds 17 minus tides, every one between 7:04 PM and 12:33 AM, bottoming at −3.53 ft on Thursday, December 24 at 10:01 PM. The first Good-band window in the available 2027 predictions remains February 15.**
 
 This page keeps the season's predicted schedule, the passed marginal mornings and the next daylight-overlap dates together. A qualifying window means daylight overlaps part of a modeled interval below +1 ft MLLW; it does not mean the low itself occurs in daylight, or that a beach route is accessible.
 
 ## The four final marginal windows, now past
 
-These were all the remaining daylight-eligible windows at [Port Townsend (9444900)](/beaches/wa/port-townsend-wa/) when this section was computed on September 18. All four dates have passed. A fresh scan on October 10 confirms no later window through December 31 reaches the same 30-minute daylight-overlap threshold.
+These were all the remaining daylight-eligible windows at [Port Townsend (9444900)](/beaches/wa/port-townsend-wa/) when this section was computed on September 18. All four dates have passed. Fresh scans on October 10 and December 4 confirm no later window through December 31 reaches the same 30-minute daylight-overlap threshold.
 
 | Date | Low (ft MLLW) | Time of low | Tide window | Daylight in window | Score |
 |---|---|---|---|---|---|
@@ -43,19 +44,58 @@ These were all the remaining daylight-eligible windows at [Port Townsend (944490
 
 October 5 was the only minus tide in this set, with 39 daylight minutes at the tail of the window. Its modeled sunrise was around 7:16 AM, after the 5:48 AM low; the mechanical one-hour arrival offset, 4:48 AM, was earlier than either published seasonal park opening. September 22 and October 7 had lows in daylight, but all four windows scored Skip. The [October calendar](/beaches/wa/port-townsend-wa/2026-10/) keeps the month's modeled windows alongside their daylight labels.
 
-November and December each contain 22 **modeled below-+1-ft windows** and zero daylight-qualifying windows. These are resolved-window counts, not an exhaustive count of raw NOAA lows; the lows attached to those windows occur after sunset or before sunrise.
+November and December each contain 22 **modeled below-+1-ft windows** and zero daylight-qualifying windows (re-verified December 4). These are resolved-window counts, not an exhaustive count of raw NOAA lows; the lows attached to those windows occur after sunset or before sunrise.
 
 ## The 2027 return: daylight overlap is not daylight at the low
 
-The first 2027 window reaching the Good band in the available predictions is **February 15: −0.77 ft at 5:04 PM, score 65**, with 158 daylight minutes within the modeled window and sunset at 5:33 PM. That score is not an access assessment or a return-time allowance.
+The first 2027 window reaching the Good band in the available predictions is **February 15: −0.77 ft at 5:04 PM, score 65**, with 158 daylight minutes within the modeled window and sunset at 5:33 PM — re-verified December 4 over the complete committed predictions, which now extend into early January 2028. That score is not an access assessment or a return-time allowance.
 
 The deepest daylight-qualifying low of October 2026–March 2027 is February 17's **−1.64 ft at 7:06 PM**, but sunset is at **5:36 PM**. Its 57 daylight minutes fall earlier in the interval, and the window scores Fair. January 18's **−1.46 ft at 6:32 PM** likewise follows **4:49 PM** sunset, with 39 daylight minutes earlier. These are not lows to describe as happening in the evening light.
 
 The [Tide Window Finder](/tools/tide-window-finder/) checks the next 30 days; the [trip picker](/tools/trip-picker/) compares fixed travel dates within the available predictions. The [year heatmap](/tools/year-heatmap/) shows the seasonal pattern, including periods with no qualifying daylight windows.
 
-## Port Townsend tide chart: October 2026 (and the rest of September)
+## Port Townsend tide chart: December 2026
 
-The table below is the complete tide chart for station 9444900 from September 20 through October 31 — the full low tide schedule and the highs, every predicted extreme, not just the four qualifying windows above. Times are local; heights are feet above MLLW, so a negative low means water below the average lowest tide line. Depth alone doesn't make a tide-pool morning — [How Low Does the Tide Need to Be for Tide Pools?](/guides/how-low-does-the-tide-need-to-be-for-tide-pools/) works through that — and here the catch is starker still: this table's deep lows all land in the dark.
+The table below is the complete current tide chart for station 9444900 from December 4 through December 31 — every predicted extreme, 54 lows and 54 highs across 28 dates, nighttime and positive lows included. Times are local Pacific Standard Time; heights are feet relative to MLLW, so a negative low means water below the average lowest tide line. Depth alone doesn't make a tide-pool trip — [How Low Does the Tide Need to Be for Tide Pools?](/guides/how-low-does-the-tide-need-to-be-for-tide-pools/) works through that — and here the catch is stark: every deep low in this table lands in the dark.
+
+| Date | Lows (MLLW) | Highs (MLLW) |
+|---|---|---|
+| Fri, Dec 4 | +5.14 ft @ 5:39 AM · +0.37 ft @ 7:28 PM | +6.33 ft @ 2:00 AM · +8.94 ft @ 12:06 PM |
+| Sat, Dec 5 | +6.21 ft @ 6:47 AM · −0.49 ft @ 7:56 PM | +7.39 ft @ 3:13 AM · +8.74 ft @ 12:28 PM |
+| Sun, Dec 6 | +6.96 ft @ 7:51 AM · −1.09 ft @ 8:25 PM | +8.31 ft @ 4:08 AM · +8.54 ft @ 12:50 PM |
+| Mon, Dec 7 | +7.42 ft @ 8:51 AM · −1.45 ft @ 8:54 PM | +8.99 ft @ 4:53 AM · +8.36 ft @ 1:14 PM |
+| Tue, Dec 8 | +7.64 ft @ 9:46 AM · −1.59 ft @ 9:26 PM | +9.40 ft @ 5:33 AM · +8.19 ft @ 1:41 PM |
+| Wed, Dec 9 | +7.70 ft @ 10:39 AM · −1.54 ft @ 10:00 PM | +9.57 ft @ 6:10 AM · +8.03 ft @ 2:13 PM |
+| Thu, Dec 10 | +7.63 ft @ 11:32 AM · −1.36 ft @ 10:37 PM | +9.59 ft @ 6:46 AM · +7.84 ft @ 2:49 PM |
+| Fri, Dec 11 | +7.47 ft @ 12:29 PM · −1.05 ft @ 11:15 PM | +9.51 ft @ 7:21 AM · +7.60 ft @ 3:30 PM |
+| Sat, Dec 12 | +7.20 ft @ 1:37 PM · −0.62 ft @ 11:54 PM | +9.42 ft @ 7:54 AM · +7.28 ft @ 4:13 PM |
+| Sun, Dec 13 | +6.78 ft @ 2:53 PM | +9.34 ft @ 8:25 AM · +6.83 ft @ 5:02 PM |
+| Mon, Dec 14 | −0.05 ft @ 12:33 AM · +6.17 ft @ 3:50 PM | +9.28 ft @ 8:53 AM · +6.25 ft @ 6:06 PM |
+| Tue, Dec 15 | +0.70 ft @ 1:12 AM · +5.37 ft @ 4:23 PM | +9.23 ft @ 9:19 AM · +5.62 ft @ 7:26 PM |
+| Wed, Dec 16 | +1.66 ft @ 1:50 AM · +4.35 ft @ 4:50 PM | +9.18 ft @ 9:44 AM · +5.13 ft @ 8:59 PM |
+| Thu, Dec 17 | +2.81 ft @ 2:31 AM · +3.12 ft @ 5:19 PM | +9.13 ft @ 10:09 AM · +5.08 ft @ 10:52 PM |
+| Fri, Dec 18 | +4.08 ft @ 3:17 AM · +1.74 ft @ 5:51 PM | +9.09 ft @ 10:35 AM |
+| Sat, Dec 19 | +5.38 ft @ 4:17 AM · +0.30 ft @ 6:26 PM | +5.78 ft @ 1:19 AM · +9.10 ft @ 11:01 AM |
+| Sun, Dec 20 | +6.51 ft @ 5:31 AM · −1.07 ft @ 7:04 PM | +6.93 ft @ 2:49 AM · +9.17 ft @ 11:28 AM |
+| Mon, Dec 21 | +7.33 ft @ 6:44 AM · −2.23 ft @ 7:45 PM | +8.02 ft @ 3:43 AM · +9.28 ft @ 11:58 AM |
+| Tue, Dec 22 | +7.82 ft @ 7:47 AM · −3.08 ft @ 8:28 PM | +8.89 ft @ 4:27 AM · +9.38 ft @ 12:35 PM |
+| Wed, Dec 23 | +8.02 ft @ 8:44 AM · −3.52 ft @ 9:14 PM | +9.48 ft @ 5:08 AM · +9.41 ft @ 1:21 PM |
+| Thu, Dec 24 | +7.97 ft @ 9:39 AM · −3.53 ft @ 10:01 PM | +9.81 ft @ 5:49 AM · +9.29 ft @ 2:16 PM |
+| Fri, Dec 25 | +7.69 ft @ 10:38 AM · −3.10 ft @ 10:49 PM | +9.95 ft @ 6:28 AM · +8.97 ft @ 3:19 PM |
+| Sat, Dec 26 | +7.18 ft @ 11:42 AM · −2.27 ft @ 11:37 PM | +9.96 ft @ 7:08 AM · +8.40 ft @ 4:23 PM |
+| Sun, Dec 27 | +6.42 ft @ 12:55 PM | +9.91 ft @ 7:46 AM · +7.60 ft @ 5:31 PM |
+| Mon, Dec 28 | −1.09 ft @ 12:25 AM · +5.40 ft @ 2:13 PM | +9.83 ft @ 8:22 AM · +6.64 ft @ 6:45 PM |
+| Tue, Dec 29 | +0.38 ft @ 1:12 AM · +4.19 ft @ 3:27 PM | +9.72 ft @ 8:56 AM · +5.75 ft @ 8:14 PM |
+| Wed, Dec 30 | +2.04 ft @ 1:58 AM · +2.92 ft @ 4:32 PM | +9.55 ft @ 9:28 AM · +5.34 ft @ 10:21 PM |
+| Thu, Dec 31 | +3.75 ft @ 2:47 AM · +1.56 ft @ 5:21 PM | +9.33 ft @ 9:57 AM |
+
+*Computed 2026-12-04 from NOAA station 9444900 predictions, MLLW.*
+
+Seventeen of the 54 lows are minus tides, and every one lands between 7:04 PM and 12:33 AM — after sunset or just past midnight. The deepest is −3.53 ft at 10:01 PM on Thursday, December 24, with December 23's −3.52 ft one night earlier nearly identical. The same week carries the range's high-water peak: +9.96 ft at 7:08 AM on Saturday, December 26, with Christmas morning's +9.95 ft just behind — dates covered in the [Washington king tides guide](/guides/king-tides-washington-2027/). The [December calendar](/beaches/wa/port-townsend-wa/2026-12/) attaches the daylight-window math to each date, and the [January 2027 calendar](/beaches/wa/port-townsend-wa/2027-01/) continues the chart into the new year.
+
+## Archived: the September 20 – October 31 chart
+
+The table below was computed September 20 and is kept as a record — the complete tide chart for station 9444900 from September 20 through October 31, every predicted extreme, not just the four qualifying windows above. Times are local; heights are feet above MLLW.
 
 | Date | Lows (MLLW) | Highs (MLLW) |
 |---|---|---|
@@ -104,7 +144,7 @@ The table below is the complete tide chart for station 9444900 from September 20
 
 *Computed 2026-09-20 from NOAA station 9444900 predictions, MLLW.*
 
-Read the timestamps before the depths. Within this range the station records 18 minus tides, and every one of them lands between 10:15 PM and 5:48 AM — deep in the night or, at best, well before sunrise. The deepest is −2.77 ft at 12:19 AM on Thursday, October 29, and the same date carries the range's highest water, +9.03 ft at 8:41 AM. The [2026–2027 king tide calendar](/guides/king-tides-2026-2027-dates/) tracks the high-water side of the season. Of everything in this table, only the four windows in the section above clear the 30-minute daylight-overlap bar.
+Read the timestamps before the depths. Within that archived range the station recorded 18 predicted minus tides, and every one of them lands between 10:15 PM and 5:48 AM — deep in the night or, at best, well before sunrise. The deepest is −2.77 ft at 12:19 AM on Thursday, October 29, and the same date carries the range's highest water, +9.03 ft at 8:41 AM. The [2026–2027 king tide calendar](/guides/king-tides-2026-2027-dates/) tracks the high-water side of the season. Of everything in this table, only the four windows in the section above clear the 30-minute daylight-overlap bar.
 
 The [Puget Sound low tide calendar](/guides/puget-sound-low-tide-calendar-2026/) sets these numbers beside Seattle's, day for day. Live charts with the daylight-window math attached are on this station's monthly calendar pages — [September 2026](/beaches/wa/port-townsend-wa/2026-09/) and [October 2026](/beaches/wa/port-townsend-wa/2026-10/) — and the [station page](/beaches/wa/port-townsend-wa/) always shows the next seven days of highs and lows.
 
@@ -148,17 +188,17 @@ Set against that, September's −1.11 ft was modest — about 2.4 ft less draw-d
 
 [Fort Worden Historical State Park](https://parks.wa.gov/find-parks/state-parks/fort-worden-historical-state-park) is one local shoreline access point. Washington State Parks lists beach exploration and a rocky beach among its activities and features. Its page also lists the natural history museum and aquarium of the **Port Townsend Marine Science Center**. Those visitor facilities and the tide station serve different purposes: a tide prediction does not establish which shoreline route is open.
 
-Access details rechecked October 10, 2026: a **Discover Pass is required for vehicle access**, with the park listing $10 for one day or $45 annually. Posted **day-use hours** are 6:30 a.m. to dusk in summer and 8 a.m. to dusk in winter. The tide model does not encode these hours, current alerts or route-specific access.
+Access details rechecked December 4, 2026: the park's fees section lists the **Discover Pass** at $10 for one day or $45 annually, and the [pass program's official site](https://www.discoverpass.wa.gov/about-pass/what-discover-pass) describes it as providing drive-in access to state recreation lands — it is not needed for arriving on foot or by bicycle, and the online store adds a processing fee. Posted **day-use hours** are 6:30 a.m. to dusk in summer and 8 a.m. to dusk in winter. The tide model does not encode these hours, current alerts or route-specific access.
 
 ## North Beach: the county park next door
 
-**North Beach Park** is a separate county park adjoining Fort Worden, not another name for the state park. Jefferson County's listing, rechecked October 10, describes one acre of waterfront with grass, restrooms, a picnic shelter, water and parking. It does not give park-opening hours; the Public Health office hours in the page footer are not beach hours. The station is a common prediction reference, not evidence that the two parks share access rules.
+**North Beach Park** is a separate county park adjoining Fort Worden, not another name for the state park. Jefferson County's listing, rechecked December 4, describes one acre of waterfront with grass, restrooms, a picnic shelter, water and parking. It does not give park-opening hours; the Public Health office hours in the page footer are not beach hours. The station is a common prediction reference, not evidence that the two parks share access rules.
 
 One boundary worth keeping: the tide predictions above say what the water will do, not what any route allows. Walking west from North Beach toward Glass Beach is a much longer, tide-dependent shoreline route with its own published guidance — the [Glass Beach tide guide](/guides/glass-beach-port-townsend-low-tide-2026/) covers it and is careful to distinguish station windows from route access. Don't stretch a Skip-band window into a point-to-point walk.
 
 ## What you'll find in the pools
 
-The October 10, 2026 snapshot of research-grade iNaturalist observations within 5 km over the preceding 60 days lists **Nuttall's Cockle** (*Clinocardium nuttallii*) and **Mossy Chiton** (*Mopalia muscosa*) with four reports each, followed by **Gumboot Chiton** (*Cryptochiton stelleri*) and **Frilled Dogwinkle** (*Nucella lamellosa*) with three each. These are community records, not a species census or a promise of what can be seen from the beach.
+The December 4, 2026 snapshot of research-grade iNaturalist observations within 5 km over the preceding 60 days lists **Striped Dogwinkle** (*Nucella ostrina*) with three reports and **Mossy Chiton** (*Mopalia muscosa*) with two, followed by a spread of single reports ranging from **Fingered Limpet** (*Lottia digitalis*) to **Giant Pacific Octopus** (*Enteroctopus dofleini*). These are community records, not a species census or a promise of what can be seen from the beach.
 
 *Species reflect recent iNaturalist observations near the station (CC BY-NC, © the individual observers); NOAA is the tide-prediction data source. What you actually see depends on the day.*
 
