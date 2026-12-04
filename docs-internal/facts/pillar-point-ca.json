@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-03",
+ "generated_on": "2026-12-04",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -2147,7 +2147,7 @@
   {
    "commonName": "Mossy Chiton",
    "scientificName": "Mopalia muscosa",
-   "count": 24
+   "count": 25
   },
   {
    "commonName": "Noble Dorid",

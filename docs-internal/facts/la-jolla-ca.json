@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-03",
+ "generated_on": "2026-12-04",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -2117,7 +2117,7 @@
   {
    "commonName": "Hunchback Doris",
    "scientificName": "Atagema alba",
-   "count": 31
+   "count": 30
   },
   {
    "commonName": "Yellow Umbrella Slug",
@@ -2127,7 +2127,7 @@
   {
    "commonName": "Owl Limpet",
    "scientificName": "Lottia gigantea",
-   "count": 23
+   "count": 24
   },
   {
    "commonName": "Spanish Shawl",
