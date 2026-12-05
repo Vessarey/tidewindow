@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-04",
+ "generated_on": "2026-12-05",
  "source": "NOAA CO-OPS station 9444900 (Port Townsend) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "port-townsend-wa",
@@ -1969,6 +1969,11 @@
   {
    "commonName": "Giant Pacific Octopus",
    "scientificName": "Enteroctopus dofleini",
+   "count": 1
+  },
+  {
+   "commonName": "Shield Limpet",
+   "scientificName": "Lottia pelta",
    "count": 1
   },
   {

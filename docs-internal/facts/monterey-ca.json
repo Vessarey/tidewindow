@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-04",
+ "generated_on": "2026-12-05",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2112,12 +2112,12 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 39
+   "count": 38
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 31
+   "count": 32
   },
   {
    "commonName": "Opalescent Nudibranch",
@@ -2135,14 +2135,14 @@
    "count": 26
   },
   {
-   "commonName": "Mossy Chiton",
-   "scientificName": "Mopalia muscosa",
+   "commonName": "East Pacific Red Octopus",
+   "scientificName": "Octopus rubescens",
    "count": 25
   },
   {
-   "commonName": "East Pacific Red Octopus",
-   "scientificName": "Octopus rubescens",
-   "count": 24
+   "commonName": "Mossy Chiton",
+   "scientificName": "Mopalia muscosa",
+   "count": 25
   },
   {
    "commonName": null,
@@ -2150,14 +2150,14 @@
    "count": 24
   },
   {
+   "commonName": "Blue Top Snail",
+   "scientificName": "Calliostoma ligatum",
+   "count": 23
+  },
+  {
    "commonName": "Black Tegula",
    "scientificName": "Tegula funebralis",
    "count": 22
-  },
-  {
-   "commonName": "California Mussel",
-   "scientificName": "Mytilus californianus",
-   "count": 18
   }
  ]
 }

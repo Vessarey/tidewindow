@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-04",
+ "generated_on": "2026-12-05",
  "source": "NOAA CO-OPS station 9435380 (South Beach) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "newport-or",
@@ -452,18 +452,6 @@
    "score": 44,
    "band": "Fair",
    "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-04",
-   "weekday": "Fri",
-   "low_ft": 0.778,
-   "low_time_local": "3:25 PM",
-   "window_local": "2:45 PM–4:10 PM",
-   "arrive_by_local": "2:25 PM",
-   "daylight_min": 85,
-   "score": 22,
-   "band": "Skip",
-   "weekend_or_holiday": false
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [
@@ -2020,20 +2008,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-04",
-   "weekday": "Fri",
-   "low_ft": 0.778,
-   "low_time_local": "3:25 PM",
-   "window_local": "2:45 PM–4:10 PM",
-   "arrive_by_local": "2:25 PM",
-   "daylight_min": 85,
-   "score": 22,
-   "band": "Skip",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 226,
-   "min_to_sun_edge": 71
-  },
-  {
    "date": "2026-12-05",
    "weekday": "Sat",
    "low_ft": 0.165,
@@ -2102,38 +2076,57 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 233,
    "min_to_sun_edge": 24
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tue",
+   "low_ft": -1.418,
+   "low_time_local": "5:04 PM",
+   "window_local": "3:00 PM–7:20 PM",
+   "arrive_by_local": "4:04 PM",
+   "daylight_min": 99,
+   "score": 58,
+   "band": "Fair",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 241,
+   "min_to_sun_edge": -25
   }
  ],
  "species_last60d_5km": [
   {
    "commonName": "Horned Nudibranch",
    "scientificName": "Hermissenda crassicornis",
-   "count": 93
+   "count": 97
   },
   {
    "commonName": "Northern Leopard Dorid",
    "scientificName": "Diaulula odonoghuei",
-   "count": 73
+   "count": 79
   },
   {
    "commonName": "White-and-orange-tipped Nudibranch",
    "scientificName": "Antiopella fusca",
-   "count": 52
+   "count": 56
   },
   {
    "commonName": "Branched Dendronotid",
    "scientificName": "Dendronotus venustus",
-   "count": 48
+   "count": 49
   },
   {
    "commonName": null,
    "scientificName": "Coryphella longicaudata",
-   "count": 39
+   "count": 40
+  },
+  {
+   "commonName": "White-lined Dirona",
+   "scientificName": "Dirona albolineata",
+   "count": 38
   },
   {
    "commonName": "Opalescent Nudibranch",
    "scientificName": "Hermissenda opalescens",
-   "count": 31
+   "count": 37
   },
   {
    "commonName": "Hooded Nudibranch",
@@ -2141,19 +2134,14 @@
    "count": 28
   },
   {
-   "commonName": "White-lined Dirona",
-   "scientificName": "Dirona albolineata",
-   "count": 27
+   "commonName": "White-crusted Aeolid",
+   "scientificName": "Tenellia albocrusta",
+   "count": 28
   },
   {
    "commonName": "Fisher's Aeolid",
    "scientificName": "Orienthella piunca",
-   "count": 27
-  },
-  {
-   "commonName": "White-crusted Aeolid",
-   "scientificName": "Tenellia albocrusta",
-   "count": 22
+   "count": 28
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-04",
+ "generated_on": "2026-12-05",
  "source": "NOAA CO-OPS station 9437540 (Garibaldi) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "garibaldi-or",
@@ -428,18 +428,6 @@
    "score": 38,
    "band": "Skip",
    "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-04",
-   "weekday": "Fri",
-   "low_ft": 0.879,
-   "low_time_local": "3:39 PM",
-   "window_local": "3:25 PM–4:10 PM",
-   "arrive_by_local": "2:39 PM",
-   "daylight_min": 45,
-   "score": 16,
-   "band": "Skip",
-   "weekend_or_holiday": false
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [
@@ -1996,20 +1984,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-04",
-   "weekday": "Fri",
-   "low_ft": 0.879,
-   "low_time_local": "3:39 PM",
-   "window_local": "3:25 PM–4:10 PM",
-   "arrive_by_local": "2:39 PM",
-   "daylight_min": 45,
-   "score": 16,
-   "band": "Skip",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 228,
-   "min_to_sun_edge": 54
-  },
-  {
    "date": "2026-12-05",
    "weekday": "Sat",
    "low_ft": 0.251,
@@ -2078,6 +2052,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 245,
    "min_to_sun_edge": -51
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Sun",
+   "low_ft": 0.592,
+   "low_time_local": "4:03 PM",
+   "window_local": "3:05 PM–5:10 PM",
+   "arrive_by_local": "3:03 PM",
+   "daylight_min": 100,
+   "score": 30,
+   "band": "Skip",
+   "weekend_or_holiday": true,
+   "sun_azimuth_at_low": 230,
+   "min_to_sun_edge": 42
   }
  ],
  "species_last60d_5km": [
