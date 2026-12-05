@@ -5,6 +5,67 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-05 — Content queue refilled from fresh GSC evidence
+
+**Health (§2a, green):** today's refresh landed unaided before the session —
+scheduled run **47496468129** (3m20s, started 07:55:31Z) pushed `d8b62af`
+"data: daily NOAA refresh 2026-12-05" at 07:58:47Z; the 11:13Z slot completed
+in 11s as skip-if-refreshed. No scheduled runs appear between Dec 4 21:38Z
+and Dec 5 07:55Z, so the early-UTC slots evidently did not fire today;
+today's refresh still landed well before the session, so no recovery was
+needed and no slot delay is inferred (originating cron expression not
+established). No open GitHub issues. Pull used `--rebase --autostash`;
+all owner-held files (three articles, wording.test.mjs, October newsletter
+drafts, seo-refresh dirs) remain untouched and uncommitted per the
+standing hold.
+
+**One primary action (§2a, Dec 4 P0): ready content queue refilled.**
+The queue held only two unheld ready briefs (sea-glass, Sunset Bay), below
+the three-item floor. Ran fresh `node scripts/gsc-query.mjs flywheel 28`
+and `queries 28` (window Nov 6–Dec 3 inclusive Pacific dates, Web/final,
+1,744 disclosed rows) rather than relying on the Dec 4 artifacts, and
+added three bounded briefs to P1 (block
+`operator-2026-12-05-refill`):
+
+1. **Seattle king tides 2026–2027** — 733-impression / 21-click cluster
+   at positions 4.9–6.0 currently served by the WA/Puget guides, whose
+   titles match neither the place nor the schedule intent; Seattle
+   station fact sheets cover it fully. Cannibalization baseline recorded
+   in the brief.
+2. **San Diego king tides 2026–2027** — 115-impression cluster including
+   an answer-engine-style "schedule and viewing locations" query; no
+   page of its own (CA guide is statewide); both SD stations in the
+   pipeline.
+3. **Sneaker-wave guide strengthening** — 981 impressions / 0 clicks
+   across seven queries, all position 8.7–13.4 (page two). Scope bounded
+   to internal links from the three top PostHog paths plus head-query
+   structure work; safety stays strictly quoted per §3.
+
+Checked before writing the briefs: `what-is-a-sneaker-wave` and
+`what-does-mllw-mean` already exist (so those clusters got strengthen/no
+action rather than new-page briefs); Cabrillo's Nov–Dec chart is current
+(updated 2026-11-21), so its 59-impression chart query needs no action;
+Cape Disappointment / Long Beach WA (~217 impressions) has NO nearby
+pipeline station — left out of the queue; it becomes viable only via a
+§2g station addition (noted here, not actioned).
+
+**Metrics snapshot (PostHog 495836, host thetidewindow.com, 7d to Dec 5):**
+1,597 pageviews / 0 newsletter signups. Top paths: OR king tides 477,
+national king-tide dates 346, WA king tides 140, CA king tides 74,
+Seattle 2026-11 calendar 66. The Seattle Nov calendar still out-draws
+Dec (66 vs 24). GSC Nov 6–Dec 3 headline queries unchanged in character:
+king-tide schedule intent dominates clicks. Events/IDs are not verified
+people; no conversion verdict.
+
+**Next:** five unheld ready briefs now open — next routine editorial run
+takes ONE (suggest Seattle king tides while December–January peaks are
+ahead). Dec 7 keeps the weekly indexing inspection (January first crawls,
+La Push December, Trip Picker) ahead of editorial work. Dec 27
+national/OR/WA roll-forward and Jan 1 historical-label gates unchanged.
+Owner-held files and exit-prompt owner decision unchanged.
+
+---
+
 ## 2026-12-04 — Heartbeat: Mora vehicle closure aligned across five guides
 
 **Coordination / health:** read playbook, current journal/backlog, held state,

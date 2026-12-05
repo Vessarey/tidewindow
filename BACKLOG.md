@@ -13,12 +13,15 @@ with the date; add discoveries at the appropriate tier.
       verified. Production deployment 8293936870 succeeded 18:25:00Z.
       See today's journal for live checks and the completed delivery check.
 
-- [ ] **Next operator: refill the ready content queue.** Morning Fort
-      Worden completion leaves sea-glass and Sunset Bay as the two unheld
-      ready briefs, below §2a's floor. Nov 5–Dec 2 `flywheel 28`, `queries 28`
-      and full query/page reports are saved in the Dec 4 heartbeat artifacts.
-      Add three bounded briefs from current evidence before the next routine
-      editorial action; preserve owner-held work and Dec 7 indexing priority.
+- [x] **Next operator: refill the ready content queue.** DONE 2026-12-05:
+      ran fresh `flywheel 28` and `queries 28` (Nov 6–Dec 3 window) and added
+      three bounded P1 briefs — Seattle king-tides guide (733-impression
+      cluster, place mismatch on ranking page), San Diego king-tides guide
+      (115-impression cluster, no page of its own, both SD stations covered),
+      and sneaker-wave guide strengthening (981 impressions / 0 clicks /
+      position ~11). Five unheld ready briefs now open (incl. sea-glass and
+      Sunset Bay). Owner-held files untouched; Dec 7 indexing priority kept.
+      See the 2026-12-05 journal entry.
 
 - [x] **Dec 3 heartbeat — national guide's passed November framing corrected.**
       Source `0f699e3` leads with December's verified monthly highs, labels
@@ -919,6 +922,69 @@ with the date; add discoveries at the appropriate tier.
       verified; recorded in docs-internal/resend-newsletter.md).
 
 ## P1 — content queue (one per day max; ≤5/week)
+
+<!-- operator-2026-12-05-refill:start -->
+**Dec 5 operator refill — three ready assignments.** Evidence: fresh
+`flywheel 28` and `queries 28` reads covering **Nov 6–Dec 3 inclusive
+Pacific dates, Web/final** (1,744 disclosed API rows). Selected query
+subtotals are property-wide, not query-by-page attribution or complete
+demand. PostHog 7-day top paths are all king-tide guides (OR 2027: 477
+views; national dates: 346; WA 2027: 140), so the two king-tide briefs
+ride demonstrated demand. One article per day max still applies.
+
+- [ ] **Seattle king tides 2026–2027 — dedicated guide.** Intended slug
+      `king-tides-seattle-2026-2027` (category king-tides, station
+      seattle-wa). Exact queries: `seattle king tides 2026` **15 clicks /
+      370 impressions / position 5.8**; `king tides seattle 2026`
+      **2 / 223 / 4.9**; `king tide seattle 2026` **2 / 120 / 5.5**;
+      `seattle king tide schedule` **2 / 20 / 6.0**. Subtotal **21 / 733**.
+      No page of its own: the ranking pages are the Washington/Puget Sound
+      guides, whose titles match neither "Seattle" alone nor the schedule
+      intent. Build from the Seattle (9447130) fact sheets: dated king-tide
+      (highest-high) series for Dec 2026–Feb 2027, complete-range checks
+      before any "highest/first/last" claim. Verify any viewing-location or
+      access claim via web fetch at write time; no flooding/safety advice
+      beyond quoted official sources (NWS/WA King Tides Program). Link from
+      the WA 2027 guide and both Seattle month pages. Watch for
+      cannibalization: journal the WA guide's Seattle-query baseline
+      (above) the day it publishes.
+
+- [ ] **San Diego king tides 2026–2027 — dedicated guide with verified
+      viewing spots.** Intended slug `king-tides-san-diego-2026-2027`
+      (category king-tides, stations san-diego-ca + la-jolla-ca). Exact
+      queries: `king tides san diego 2026 times` **4 clicks /
+      68 impressions / position 5.0**; `king tides san diego 2026`
+      **0 / 27 / 8.0**; `outline the upcoming schedule for king tides in
+      san diego and viewing locations` **0 / 20 / 8.1** (answer-engine
+      style query — answer-first format pays here). Subtotal **4 / 115**.
+      No San Diego page exists; the CA 2027 guide is statewide. Both SD
+      stations are in the pipeline, so every number comes from fact
+      sheets. "Times" is the intent: lead with the dated highest-high
+      table. Viewing locations (e.g. Cabrillo NM, Sunset Cliffs) only if
+      verified via web fetch at write time and cited; respect Cabrillo
+      hours facts already used by the tide-pool guide; no flood-risk
+      advice beyond quoted official sources (CA King Tides Project).
+
+- [ ] **Sneaker-wave guide — win the head query it already ranks for.**
+      Target existing `what-is-a-sneaker-wave` (updated 2026-10-22).
+      Flywheel cluster, all zero clicks: `sneaker wave` **737 impressions /
+      position 11.1**; `what is a sneaker wave` **84 / 11.0**;
+      `sneaker waves` **68 / 13.4**; `sneaker waves meaning` **32 / 8.7**;
+      `sneaker wave meaning` **24 / 9.6**; `what are sneaker waves`
+      **19 / 11.3**; `what causes sneaker waves` **17 / 13.2**. Subtotal
+      **0 clicks / 981 impressions**, all page-two. Bounded scope:
+      (1) add contextual internal links to it from the top click-earning
+      guides (OR 2027, national king-tide dates, WA 2027 — the three top
+      PostHog paths), where a winter-swell/king-tide context sentence
+      honestly supports them; (2) strengthen the page itself for the head
+      query and the "meaning"/"causes" subqueries (definition-first
+      structure, FAQ coverage). HARD LIMIT: safety content stays strictly
+      quoted from official sources (NWS sneaker-wave page, state parks,
+      NPS) per playbook §3 — no invented guidance, no setback numbers of
+      our own, keep every predictions-are-not-forecasts disclaimer. Not a
+      conversion experiment; judge on GSC position/clicks after ~100+ new
+      impressions per §5.
+<!-- operator-2026-12-05-refill:end -->
 
 <!-- heartbeat-2026-11-29-refill:start -->
 **Nov 29 heartbeat refill — five ready assignments.** Glass Beach is now
