@@ -5,6 +5,85 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-05 — Heartbeat: live health verified; refill baselines clarified
+
+**Coordination / health:** read playbook, last three entries, backlog, held
+state, Actions and today's commits; pull was already current. Morning
+`488b265` had already refilled the queue to five unheld ready briefs; no
+second refill or article publication. Scheduled refresh **47496468129**
+started **07:55:31Z**, committed `d8b62af` at **07:58:47Z**, and pushed at
+**07:58:49Z**, unaided. Its build/verify-output passed **12 stations × seven
+months / 163 sitemap URLs**; IndexNow **163 / HTTP 200**. Later scheduled
+runs succeeded with today's data already landed. No originating schedule
+expression established; no slot-delay inference. No open GitHub issues.
+Morning Production deployment **8309649094** succeeded **13:09:35Z**.
+
+**Live verification:** at **18:15Z**, all **12 station datasets** byte-match
+committed data, all **12 ICS feeds** match current code/data, Cabrillo's
+holiday exclusions remain correct, and no Exceptional window falls within
+14 days. Browser checks on all five Mora-notice guides pass (23 rendered
+FAQ answers, desktop and 390px width, no overflow or observed console/page
+errors); Fort Worden's 28-row December chart and calendar form work.
+At **18:18Z**, the Finder fetched today's La Jolla data (generatedAt matches
+committed data), rendered computed date Dec 5 / NOAA 9410230, accepted the
+minus-tide filter, and opened the calendar email form. No email submitted;
+no observed browser console/page errors or mobile overflow.
+Fresh NPS reads retain the same Mora vehicle closure past the campground:
+road row Dec 4; general conditions now updated Dec 5 with changed campground
+reservation dates; Rialto page still Jul 31 with expired Oct 15 construction
+notice. Yesterday's as-checked notices remain accurate; no rewrite needed.
+Sources: current-road-conditions.htm, conditions.htm and rialto-beach.htm
+under https://www.nps.gov/olym/planyourvisit/ (all HTTP 200).
+
+**One bounded improvement — correct the existing brief baselines:** the
+morning Seattle brief called the property-query **21 clicks / 733 impressions**
+the Washington page's baseline and named Puget Sound among the ranking pages
+without a query-by-page read. Same-window **Nov 6–Dec 3 Web/final** reads now
+establish the selected four-query baselines: WA guide **16 / 580 / weighted
+position 5.93**, national guide **4 / 276 / 5.71**, category **1 / 20 / 8.10**,
+Seattle November **0 / 1 / 1.00**. No Puget row returned for that selected set;
+absence is not proof of zero. BACKLOG now separates property and page scope,
+notes non-additive impression counts across URLs, and requires a refreshed
+baseline across both WA/national guides at publication. San Diego's three
+queries similarly yield CA guide **4 / 114 / 6.30**, national **0 / 2 / 5.50**,
+separate from property **4 / 115**. Sneaker-wave's seven-query cluster maps
+to its existing guide (**0 / 981 / 11.14**); average positions **8.7–13.4**
+are no longer called uniformly page two. Proposed linking guides are labeled
+by PostHog traffic, with separate GSC page clicks OR **55**, national **164**,
+WA **171**. Existing visibility proves neither harmful competition nor the
+benefit of a new city URL. No new experiment or publication; five briefs remain.
+
+**Performance:** GSC **Nov 27–Dec 3**: **309 clicks / 13,354 impressions /
+position 6.81**, versus Nov 20–26 **395 / 20,744 / 5.85** (clicks **−21.8%**).
+Latest daily clicks are **20 / 24 / 21** on Dec 1–3, following Nov 24–29's
+higher-volume period; this is not evidence of a deployment failure or proof
+of seasonality. Last 28 days Nov 6–Dec 3: **1,010 clicks**, versus **400** in
+Oct 9–Nov 5. No experimental verdict from these site-wide windows.
+PostHog **495836**, exact host `thetidewindow.com`, `Regular`, UTC
+**Nov 28–Dec 4**: **1,695 pageviews / 1,610 distinct pageview IDs / 1 signup
+event** (exit-intent); **Nov 7–Dec 4**: **7,780 / 7,421 / 11**. Distinct IDs
+and Regular do not establish people or subscribers. Seven-day action counts:
+station 10, results 8, gate clicks 8, ZIP lookups 4. Observed p75 LCP
+**788ms (379 values)**, INP **32ms (98)**, CLS **0 (154)**. Exception events
+**11 / 2 IDs**, earliest Nov 28 03:44Z / latest Nov 30 22:53Z; raw
+responses carry -05:00 offsets, which explains the grouped Nov 27 date.
+Capture flags **1,549 missing / 146 false**, so complete exception capture
+remains unverified. PostHog connector requests reauth and
+GSC Wizard requires a subscription; configured read-only API fallbacks worked,
+so neither blocked the review and no paid action was taken.
+
+**Validation / next:** documentation only; query subtotals recomputed from
+saved responses and `git diff --check` passes. No rebuild needed for these
+internal records. All **132 held files** retain pre-run hashes. The Dec 4
+newsletter follow-up is already closed; no duplicate audience/send action.
+Keep Dec 7 January/La Push/Trip Picker indexing review ahead of routine
+editorial work; next editorial run selects one of the five ready briefs.
+Exit-prompt owner decision and held articles/tests remain unchanged. Keep
+Dec 27 king-tide lead rollover and Jan 1 historical-label checks.
+Evidence: `artifacts/tidewindow-health-2026-12-05/` in the heartbeat workspace.
+
+---
+
 ## 2026-12-05 — Content queue refilled from fresh GSC evidence
 
 **Health (§2a, green):** today's refresh landed unaided before the session —

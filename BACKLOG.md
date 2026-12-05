@@ -938,16 +938,25 @@ ride demonstrated demand. One article per day max still applies.
       370 impressions / position 5.8**; `king tides seattle 2026`
       **2 / 223 / 4.9**; `king tide seattle 2026` **2 / 120 / 5.5**;
       `seattle king tide schedule` **2 / 20 / 6.0**. Subtotal **21 / 733**.
-      No page of its own: the ranking pages are the Washington/Puget Sound
-      guides, whose titles match neither "Seattle" alone nor the schedule
-      intent. Build from the Seattle (9447130) fact sheets: dated king-tide
+      No dedicated city guide. Dec 5 heartbeat query-by-page read for the
+      same four queries and Nov 6–Dec 3 window finds the Washington guide
+      at **16 clicks / 580 impressions / weighted position 5.93**, national
+      dates guide **4 / 276 / 5.71**, king-tides category **1 / 20 / 8.10**,
+      and Seattle November calendar **0 / 1 / 1.00**. No Puget Sound guide
+      row returned for this selected query set; absent rows do not prove
+      zero. The **21 / 733** above is property-query scope, not the WA
+      guide's baseline. Multiple URLs can appear for one property impression;
+      query-by-page impression totals are not additive to property totals.
+      Build from the Seattle (9447130) fact sheets: dated king-tide
       (highest-high) series for Dec 2026–Feb 2027, complete-range checks
       before any "highest/first/last" claim. Verify any viewing-location or
       access claim via web fetch at write time; no flooding/safety advice
       beyond quoted official sources (NWS/WA King Tides Program). Link from
-      the WA 2027 guide and both Seattle month pages. Watch for
-      cannibalization: journal the WA guide's Seattle-query baseline
-      (above) the day it publishes.
+      the WA 2027 guide and the December/January Seattle month pages.
+      Watch for cannibalization across the existing WA and national guides:
+      refresh the query-by-page baseline at publication, then compare the
+      combined cluster as well as each page. Existing visibility does not
+      by itself prove either harmful competition or a benefit from a new URL.
 
 - [ ] **San Diego king tides 2026–2027 — dedicated guide with verified
       viewing spots.** Intended slug `king-tides-san-diego-2026-2027`
@@ -957,9 +966,12 @@ ride demonstrated demand. One article per day max still applies.
       **0 / 27 / 8.0**; `outline the upcoming schedule for king tides in
       san diego and viewing locations` **0 / 20 / 8.1** (answer-engine
       style query — answer-first format pays here). Subtotal **4 / 115**.
-      No San Diego page exists; the CA 2027 guide is statewide. Both SD
-      stations are in the pipeline, so every number comes from fact
-      sheets. "Times" is the intent: lead with the dated highest-high
+      No dedicated San Diego king-tides page exists; the CA 2027 guide is
+      statewide. Same-window query-by-page baseline: CA guide **4 clicks /
+      114 impressions / weighted position 6.30**; national guide **0 / 2 /
+      5.50**. Keep these separate from the **4 / 115** property-query subtotal;
+      refresh both baselines when publishing. Both SD stations are in the
+      pipeline, so every number comes from fact sheets. "Times" is the intent: lead with the dated highest-high
       table. Viewing locations (e.g. Cabrillo NM, Sunset Cliffs) only if
       verified via web fetch at write time and cited; respect Cabrillo
       hours facts already used by the tide-pool guide; no flood-risk
@@ -972,10 +984,15 @@ ride demonstrated demand. One article per day max still applies.
       `sneaker waves` **68 / 13.4**; `sneaker waves meaning` **32 / 8.7**;
       `sneaker wave meaning` **24 / 9.6**; `what are sneaker waves`
       **19 / 11.3**; `what causes sneaker waves` **17 / 13.2**. Subtotal
-      **0 clicks / 981 impressions**, all page-two. Bounded scope:
-      (1) add contextual internal links to it from the top click-earning
-      guides (OR 2027, national king-tide dates, WA 2027 — the three top
-      PostHog paths), where a winter-swell/king-tide context sentence
+      **0 clicks / 981 impressions** at average positions **8.7–13.4**;
+      this does not establish a fixed results page. Dec 5 query-by-page read
+      attributes all returned rows in this selected cluster to the existing
+      guide (weighted position **11.14**). Bounded scope:
+      (1) add contextual internal links from OR 2027, national king-tide
+      dates and WA 2027 — the top three PostHog guide paths. Separate GSC
+      page totals for Nov 6–Dec 3 are **55 / 164 / 171 clicks**, respectively;
+      they are not the top three site URLs by Google clicks. Use links only
+      where a winter-swell/king-tide context sentence
       honestly supports them; (2) strengthen the page itself for the head
       query and the "meaning"/"causes" subqueries (definition-first
       structure, FAQ coverage). HARD LIMIT: safety content stays strictly
