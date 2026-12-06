@@ -2,11 +2,12 @@
 title: "King Tides Seattle 2026 & 2027: December and January Dates, and Why They All Arrive Before Breakfast"
 description: "Seattle king tide dates 2026-27: Dec 25-29 peaks at 13.01 ft and Jan 23-27 at 13.09 ft MLLW, NOAA station 9447130, with every peak time before 9:21 AM."
 date: "2026-12-06"
+updated: "2026-12-06"
 category: "king-tides"
 station: "seattle-wa"
 endSignup:
-  headline: "A heads-up before each Seattle king-tide run"
-  blurb: "One email a week, sent Thursdays: the daylight windows worth the drive in Washington, with the king-tide dates flagged as they come into range. Computed from NOAA predictions, never padded."
+  headline: "Get the weekly Minus Tide Alert"
+  blurb: "One email each Thursday with predicted daylight low-tide windows across our covered coasts, plus a quiet-week note when none reaches Good."
 tags: ["seattle king tides 2026", "king tides seattle 2026", "king tide seattle 2026", "seattle king tide schedule", "king tides seattle 2027", "puget sound tides", "perigean spring tide", "elliott bay"]
 faq:
   - q: "When are the king tides in Seattle in 2026?"
@@ -22,6 +23,7 @@ faq:
 sources:
   - "https://oceanservice.noaa.gov/facts/kingtide.html"
   - "https://oceanservice.noaa.gov/facts/perigean-spring-tide.html"
+  - "https://oceanservice.noaa.gov/education/tutorial_tides/tides08_othereffects.html"
   - "https://waseagrant.uw.edu/our-programs/coastal-hazards-climate-resilience/king-tides/"
   - "https://waseagrant.uw.edu/our-programs/coastal-hazards-climate-resilience/king-tides/king-tides-calendar/"
   - "https://mycoast.org/wa"
@@ -82,9 +84,9 @@ A footnote for the record books: within calendar year 2026, December 26's 13.006
 
 ## Why every Seattle king tide is a dawn appointment
 
-NOAA describes a **king tide** as a popular, non-scientific term for an exceptionally high tide, and a **perigean spring tide** — one mechanism behind them — as what happens when a new or full moon coincides with the Moon's closest approach to Earth. [NOAA's explainer](https://oceanservice.noaa.gov/facts/perigean-spring-tide.html) covers the astronomy; what it means in Seattle is a schedule: in winter, Puget Sound's biggest predicted highs consistently land in early morning. Every monthly peak from December through February arrives before sunrise itself — December 26 peaks at 7:22 AM against a roughly 7:56 AM late-December sunrise, January 25 at 7:16 AM against 7:44 AM, February 22 at 5:55 AM against 7:02 AM. The best light for a photograph is often the half hour after the peak, with the water barely lower and the sky brightening.
+NOAA describes a **king tide** as a popular, non-scientific term for an exceptionally high tide, and a **perigean spring tide** — one mechanism behind them — as what happens when a new or full moon coincides with the Moon's closest approach to Earth. [NOAA's explainer](https://oceanservice.noaa.gov/facts/perigean-spring-tide.html) covers the astronomy; what it means in Seattle is a schedule: in winter, Puget Sound's biggest predicted highs consistently land in early morning. Every monthly peak from December through February arrives before sunrise itself — December 26 peaks at 7:22 AM against a roughly 7:56 AM late-December sunrise, January 25 at 7:16 AM against 7:44 AM, February 22 at 5:55 AM against 7:02 AM.
 
-Those photographs are the point of the **Washington King Tides Program**, Washington Sea Grant's citizen-science project: photograph high water at a waterfront spot whose ordinary tide you know, and submit it through the [MyCoast website or app](https://mycoast.org/wa), a project of the Washington Department of Natural Resources. Sea Grant's [2026-27 king-tides calendar](https://waseagrant.uw.edu/our-programs/coastal-hazards-climate-resilience/king-tides/king-tides-calendar/) lists Seattle's five largest tides per month under King County; checked December 6, 2026, its December and January dates, times and MLLW heights match the tables above to the hundredth of a foot. Predictions are the floor, not the ceiling: a winter low-pressure system or strong onshore wind can push observed water well above these numbers, which is exactly what the photos document.
+High-water photographs are the point of the **Washington King Tides Program**, Washington Sea Grant's citizen-science project: photograph high water at a waterfront spot whose ordinary tide you know, and submit it through the [MyCoast website or app](https://mycoast.org/wa), a project of the Washington Department of Natural Resources. Sea Grant's [2026-27 king-tides calendar](https://waseagrant.uw.edu/our-programs/coastal-hazards-climate-resilience/king-tides/king-tides-calendar/) lists Seattle's five largest tides per month under King County; checked December 6, 2026, its December and January dates, times and MLLW heights match the tables above to the hundredth of a foot. Observed water levels can be higher or lower than these astronomical predictions. [NOAA explains how wind and air pressure change water levels](https://oceanservice.noaa.gov/education/tutorial_tides/tides08_othereffects.html).
 
 ## The honest half: king-tide mornings, midnight lows
 
