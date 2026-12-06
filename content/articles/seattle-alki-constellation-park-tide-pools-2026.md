@@ -83,7 +83,7 @@ The window tables above only show the days worth a trip. This one shows everythi
 
 Two things the chart makes plain. All 17 of its minus tides land between 7:53 PM and 1:29 AM — and with sunset running from 4:17 to 4:24 PM across those dates, every one bottoms out more than three hours after dark. The depth, meanwhile, is extraordinary: the Christmas-week run of December 21–25 bottoms below −2.3 ft five nights straight, reaching −3.93 ft at 10:58 PM on Thursday, December 24 — deeper than the −3.80 ft low that led the entire 2026 daylight season in July. The deepest water of the Seattle winter arrives when nobody can see it.
 
-The top of the column tells the king-tide story instead: Saturday, December 26's 13.01 ft high at 7:22 AM is December's highest water at the station, and January 25's 13.09 ft edges past it for the seasonal crown. The [Washington king tides guide](/guides/king-tides-washington-2027/) lines those peaks up across La Push, Port Townsend, and Seattle, with the viewing spots to match.
+The top of the column tells the king-tide story instead: Saturday, December 26's 13.01 ft high at 7:22 AM is December's highest water at the station, and January 25's 13.09 ft edges past it for the seasonal crown. The dated city schedule is in [King Tides Seattle 2026 & 2027](/guides/king-tides-seattle-2026-2027/), and the [Washington king tides guide](/guides/king-tides-washington-2027/) lines those peaks up across La Push, Port Townsend, and Seattle, with the viewing spots to match.
 
 | Date | Lows (MLLW) | Highs (MLLW) |
 |---|---|---|

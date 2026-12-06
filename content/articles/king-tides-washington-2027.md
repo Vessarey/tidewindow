@@ -86,7 +86,7 @@ These are **January monthly maxima**, separate from the October–March seasonal
 
 NOAA describes a **king tide** as an informal term for an exceptionally high tide. One mechanism is a **perigean spring tide**, when a new or full moon occurs near the Moon's closest approach to Earth. These alignments can raise predicted high tides; they are not a forecast of the weather or the observed water level. This guide compares the high tides people photograph with the separate low-tide windows. [NOAA's explanation](https://oceanservice.noaa.gov/facts/perigean-spring-tide.html) describes the astronomical mechanism.
 
-The same season at all twelve stations we compute is in [King Tides 2026 & 2027 Dates](/guides/king-tides-2026-2027-dates/). This page is Washington only, and Washington needs its own page because the two halves come apart here in a way they don't in [Oregon](/guides/king-tides-oregon-2027/).
+The same season at all twelve stations we compute is in [King Tides 2026 & 2027 Dates](/guides/king-tides-2026-2027-dates/). This page is Washington only, and Washington needs its own page because the two halves come apart here in a way they don't in [Oregon](/guides/king-tides-oregon-2027/). Seattle also has a city schedule of its own — [King Tides Seattle 2026 & 2027](/guides/king-tides-seattle-2026-2027/) — with the complete December, January and February monthly top-five tables and peak-versus-sunrise times.
 
 ## The Washington king tide dates: the season's highest highs
 
