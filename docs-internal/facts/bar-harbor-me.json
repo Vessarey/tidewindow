@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-05",
+ "generated_on": "2026-12-06",
  "source": "NOAA CO-OPS station 8413320 (Bar Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "bar-harbor-me",
@@ -2108,16 +2108,16 @@
   {
    "commonName": "Common Periwinkle",
    "scientificName": "Littorina littorea",
-   "count": 10
-  },
-  {
-   "commonName": "Atlantic Dogwhelk",
-   "scientificName": "Nucella lapillus",
-   "count": 7
+   "count": 9
   },
   {
    "commonName": "Fuzzy Onchidoris",
    "scientificName": "Onchidoris muricata",
+   "count": 5
+  },
+  {
+   "commonName": "Atlantic Dogwhelk",
+   "scientificName": "Nucella lapillus",
    "count": 5
   },
   {
@@ -2129,11 +2129,6 @@
    "commonName": "Pearly Topshell",
    "scientificName": "Margarites helicinus",
    "count": 4
-  },
-  {
-   "commonName": "Common Atlantic Slippersnail",
-   "scientificName": "Crepidula fornicata",
-   "count": 2
   },
   {
    "commonName": "Sea Lemon",
@@ -2153,6 +2148,11 @@
   {
    "commonName": "Flat Periwinkle",
    "scientificName": "Littorina obtusata",
+   "count": 1
+  },
+  {
+   "commonName": "Rim-backed Nudibranch",
+   "scientificName": "Palio dubia",
    "count": 1
   }
  ]

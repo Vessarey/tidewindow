@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-05",
+ "generated_on": "2026-12-06",
  "source": "NOAA CO-OPS station 9442396 (La Push, Quillayute River) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-push-wa",
@@ -425,18 +425,6 @@
    "arrive_by_local": "2:36 PM",
    "daylight_min": 123,
    "score": 37,
-   "band": "Skip",
-   "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Sat",
-   "low_ft": 0.342,
-   "low_time_local": "4:24 PM",
-   "window_local": "3:15 PM–5:35 PM",
-   "arrive_by_local": "3:24 PM",
-   "daylight_min": 71,
-   "score": 28,
    "band": "Skip",
    "weekend_or_holiday": true
   }
@@ -1995,20 +1983,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-05",
-   "weekday": "Sat",
-   "low_ft": 0.342,
-   "low_time_local": "4:24 PM",
-   "window_local": "3:15 PM–5:35 PM",
-   "arrive_by_local": "3:24 PM",
-   "daylight_min": 71,
-   "score": 28,
-   "band": "Skip",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 236,
-   "min_to_sun_edge": 2
-  },
-  {
    "date": "2026-12-06",
    "weekday": "Sun",
    "low_ft": -0.11,
@@ -2077,6 +2051,20 @@
    "weekend_or_holiday": true,
    "sun_azimuth_at_low": 229,
    "min_to_sun_edge": 34
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "Mon",
+   "low_ft": 0.252,
+   "low_time_local": "4:49 PM",
+   "window_local": "3:30 PM–6:10 PM",
+   "arrive_by_local": "3:49 PM",
+   "daylight_min": 70,
+   "score": 20,
+   "band": "Skip",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 238,
+   "min_to_sun_edge": -9
   }
  ],
  "species_last60d_5km": [

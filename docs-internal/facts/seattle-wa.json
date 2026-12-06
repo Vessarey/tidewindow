@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-05",
+ "generated_on": "2026-12-06",
  "source": "NOAA CO-OPS station 9447130 (Seattle) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "seattle-wa",
@@ -1864,12 +1864,7 @@
   {
    "commonName": "Horned Nudibranch",
    "scientificName": "Hermissenda crassicornis",
-   "count": 7
-  },
-  {
-   "commonName": null,
-   "scientificName": "Aeolidia",
-   "count": 3
+   "count": 5
   },
   {
    "commonName": null,
@@ -1897,11 +1892,6 @@
    "count": 1
   },
   {
-   "commonName": "Mossy Chiton",
-   "scientificName": "Mopalia muscosa",
-   "count": 1
-  },
-  {
    "commonName": "Opalescent Inshore Squid",
    "scientificName": "Doryteuthis opalescens",
    "count": 1
@@ -1909,6 +1899,11 @@
   {
    "commonName": "Boreal limpet",
    "scientificName": "Lottia paradigitalis",
+   "count": 1
+  },
+  {
+   "commonName": "Northern Leopard Dorid",
+   "scientificName": "Diaulula odonoghuei",
    "count": 1
   }
  ]

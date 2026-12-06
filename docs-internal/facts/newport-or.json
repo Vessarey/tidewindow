@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-05",
+ "generated_on": "2026-12-06",
  "source": "NOAA CO-OPS station 9435380 (South Beach) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "newport-or",
@@ -427,18 +427,6 @@
    "daylight_min": 81,
    "score": 42,
    "band": "Fair",
-   "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Sat",
-   "low_ft": 0.165,
-   "low_time_local": "4:11 PM",
-   "window_local": "2:50 PM–5:35 PM",
-   "arrive_by_local": "3:11 PM",
-   "daylight_min": 106,
-   "score": 37,
-   "band": "Skip",
    "weekend_or_holiday": true
   },
   {
@@ -2008,20 +1996,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-05",
-   "weekday": "Sat",
-   "low_ft": 0.165,
-   "low_time_local": "4:11 PM",
-   "window_local": "2:50 PM–5:35 PM",
-   "arrive_by_local": "3:11 PM",
-   "daylight_min": 106,
-   "score": 37,
-   "band": "Skip",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 234,
-   "min_to_sun_edge": 25
-  },
-  {
    "date": "2026-12-06",
    "weekday": "Sun",
    "low_ft": -0.252,
@@ -2090,6 +2064,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 241,
    "min_to_sun_edge": -25
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Wed",
+   "low_ft": -1.91,
+   "low_time_local": "5:53 PM",
+   "window_local": "3:40 PM–8:20 PM",
+   "arrive_by_local": "4:53 PM",
+   "daylight_min": 60,
+   "score": 61,
+   "band": "Good",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 249,
+   "min_to_sun_edge": -73
   }
  ],
  "species_last60d_5km": [
