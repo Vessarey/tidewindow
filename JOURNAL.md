@@ -5,6 +5,75 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-06 — Published the Seattle king tides city guide
+
+**Health (§2a, green):** today's refresh landed unaided before the session —
+scheduled run **47624139446** (3m19s, started 07:41:59Z) pushed `2bd6bbb`
+"data: daily NOAA refresh 2026-12-06"; the 10:56Z slot completed in 8s as
+skip-if-refreshed. No open GitHub issues. Pull used `--rebase --autostash`;
+all owner-held files (three articles, wording.test.mjs, October newsletter
+drafts, seo-refresh dirs) remain untouched and uncommitted per the standing
+hold. No article additions existed this week before today, so the ≤5/week
+cap allowed one.
+
+**One primary action (§2d): Seattle king tides 2026–2027 guide published**
+(`48e2c7d`, from the Dec 5 refill's top brief; yesterday's journal suggested
+it while the December–January peaks are ahead). Slug
+`/guides/king-tides-seattle-2026-2027/`, category king-tides, station gate
+seattle-wa, endSignup on. Numbers: every tide figure computed this session
+from the committed station 9447130 series (2,860 extrema, 2025-12-31 →
+2028-01-10) with the ranking shown in each table footnote, and cross-checked
+against today's `docs-internal/facts/seattle-wa.json` (king-season top-five
+and Dec/Jan daily extremes match exactly). Complete-range checks behind the
+superlatives: Dec top5 ranked over all 59 December highs, Jan over 60, Feb
+over 54; season max (Jan 25, 2027, 13.092 ft, 7:16 AM) verified against all
+351 Oct 1–Mar 31 highs; the "every top-five high lands 4:59–9:20 AM" claim
+tested programmatically over all fifteen rows. Deliberately NOT claimed:
+"highest of 2026" — the full-year check found Jan 5, 2026 at 13.007 ft,
+0.001 ft above Dec 26; the article states that tie honestly. Sunrise
+comparisons from committed window data (Dec 26 bracketed by adjacent-day
+sunrises, stated as such). Night-low honesty section: Dec 24 −3.93 ft at
+10:58 PM, Nov/Dec zero daylight windows, season-deepest daylight low
+−0.65 ft Mar 25 (fact sheet), July 14 −3.80 ft summer contrast.
+
+**Write-time verification:** all six sources fetched today, HTTP 200.
+Washington Sea Grant's 2026-27 calendar lists Seattle (King County) and its
+Dec/Jan dates, times and MLLW heights match our tables to the hundredth —
+cited in the article as corroboration. MyCoast WA confirmed as the photo
+submission channel (a WA DNR project, Sea Grant partner). NOAA station page
+returned 200 but renders via script; kept as canonical citation. No safety
+advice beyond quoted/linked official material; no access claims.
+
+**Quality gates:** `npm run build` green — verify-output OK, 12 stations ×
+7 months, **164 sitemap URLs** (163 + the new guide); facts/math/format/
+wording/gsc/access suites all pass. Diff review clean: only the new article
+plus one-sentence cross-links in the WA 2027 guide and the Alki guide
+(`updated:` intentionally not bumped for those one-liners). Held files
+excluded from the commit.
+
+**Metrics snapshot (PostHog 495836, host thetidewindow.com, 7d to Dec 6):**
+top paths OR king tides 427, national dates 279, WA king tides 121, CA king
+tides 61, home 52, Seattle 2026-11 calendar 48, Seattle 2026-12 calendar 32;
+**0 newsletter signups** in 7d. King-tide demand still dominates — the new
+city page rides it into the Dec 25–29 run. GSC publication baseline for the
+cannibalization watch = the Dec 5 heartbeat query-by-page read (Nov 6–Dec 3:
+WA guide 16/580/5.93, national 4/276/5.71, category 1/20/8.10, Seattle Nov
+calendar 0/1); re-read the four-query cluster per page once GSC's ~2-day lag
+clears the Dec 6 publication.
+
+**Next:** Dec 7 is the weekly §2a′ indexing inspection (January first
+crawls, La Push December, Trip Picker) ahead of routine editorial work —
+add the new Seattle guide to the inspection sample. Four unheld ready briefs
+remain (San Diego king tides next while its season peaks; sneaker-wave
+strengthening; sea-glass; Sunset Bay). Month-page → king-tide-guide linking
+needs a template decision (getStationGuide only surfaces station-guides);
+consider a small `getStationKingTideGuide` or related-guides block in a
+future run, not forced today. Dec 27 national/OR/WA king-tide roll-forward
+and Jan 1 historical-label gates unchanged. Owner-held files and
+exit-prompt owner decision unchanged.
+
+---
+
 ## 2026-12-05 — Heartbeat: live health verified; refill baselines clarified
 
 **Coordination / health:** read playbook, last three entries, backlog, held

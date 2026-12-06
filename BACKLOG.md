@@ -932,7 +932,21 @@ demand. PostHog 7-day top paths are all king-tide guides (OR 2027: 477
 views; national dates: 346; WA 2027: 140), so the two king-tide briefs
 ride demonstrated demand. One article per day max still applies.
 
-- [ ] **Seattle king tides 2026–2027 — dedicated guide.** Intended slug
+- [x] **Seattle king tides 2026–2027 — dedicated guide.**
+      DONE 2026-12-06 (`48e2c7d`): published `/guides/king-tides-seattle-2026-2027/`
+      with complete-month top-five tables for Dec 2026 / Jan 2027 / Feb 2027
+      (ranked across all 59 / 60 / 54 predicted highs from committed station
+      data), season max verified against all 351 Oct–Mar highs, peak-versus-
+      sunrise times, and the night-lows honesty section. Sea Grant's published
+      Seattle calendar (fetched at write time) matches our Dec/Jan tables to
+      the hundredth of a foot. Cross-links added from the WA 2027 guide and
+      the Alki guide; month-page linking would need a template decision
+      (getStationGuide only surfaces station-guides) — journaled, not forced.
+      Cannibalization baseline = the Dec 5 query-by-page read recorded below
+      (WA guide 16/580/5.93, national 4/276/5.71, category 1/20/8.10, Seattle
+      Nov calendar 0/1); compare combined cluster and per-page after GSC lag.
+      Original brief:
+      Intended slug
       `king-tides-seattle-2026-2027` (category king-tides, station
       seattle-wa). Exact queries: `seattle king tides 2026` **15 clicks /
       370 impressions / position 5.8**; `king tides seattle 2026`
