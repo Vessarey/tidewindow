@@ -5,6 +5,89 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-06 — Heartbeat: Seattle release verified and prediction wording corrected
+
+**Health / coordination:** morning `48e2c7d` already published the Seattle
+city guide; no second new article. Scheduled NOAA run **47624139446** started
+**07:41:59Z**, committed `2bd6bbb` **07:45:12Z**, and pushed **07:45:15Z**,
+unaided. Build/verify-output passed 12 stations × seven months / **163 URLs**
+(the new guide was published later); IndexNow **163 / HTTP 200**. Later
+scheduled runs succeeded with today's refresh present; no originating cron
+expression established and no inferred slot delay. No open GitHub issues.
+Morning Production deployment **8326423996** succeeded **13:11:58Z**.
+At **18:20Z**, all **12 live station datasets** byte-matched current files,
+all **12 ICS feeds** matched current code/data, and the live sitemap held
+**164 URLs**. No Exceptional window within 14 days. Finder selection,
+minus-tide filter and calendar form work with Dec 6 La Jolla data; no email
+submitted, mobile overflow or observed browser console/page errors.
+Mora vehicle closure remains unchanged (road row Dec 4; conditions Dec 5;
+Rialto route page still Jul 31 with expired Oct 15 notice); no notice edit.
+
+**One primary action — accuracy in the newly published Seattle guide:**
+source **`9445099`** removes the incorrect claim that predictions are a
+minimum water level. The replacement explains observed water can be higher
+or lower, with a write-time verified NOAA source (HTTP 200 using a browser
+user agent; the initial Python default-agent request returned 403):
+https://oceanservice.noaa.gov/education/tutorial_tides/tides08_othereffects.html
+Also removed the unsupported half-hour-after-peak photography recommendation.
+The signup now describes the actual Thursday Minus Tide Alert: daylight
+low-tide picks across covered coasts and a quiet-week note. The current
+`send-weekly.mjs` does not guarantee an alert before every Seattle high-tide
+run or include the promised high-tide date block. This is factual copy
+maintenance, not an A/B test or a newsletter-template change. No send or
+audience mutation. The WA guide retains similar older wording; queued a
+bounded consistency follow-up instead of expanding today's release.
+
+**Verification:** all **15 numeric rows** match current station predictions;
+all 21 Markdown table lines are unchanged. Independently checked **351**
+Oct–Mar highs (season max Jan 25, 13.092 ft) and **705** calendar-2026 highs
+(Jan 5, 13.007 ft); Nov/Dec raw lows below +1 ft are **21 / 21**, modeled
+daylight windows **0 / 0**, and seasonal deepest daylight low remains
+March 25, **−0.65 ft / 175 daylight minutes / score 57**. Sea Grant's Seattle
+Dec/Jan rows independently agree to the hundredth and minute. Isolated HEAD
+plus the single changed article passes `npm run build`: **123 tests**,
+zero introduced warnings, verify-output **164 URLs**. Local browser checks
+pass three tables / 15 rows, five FAQ schema answers, 10 internal targets,
+canonical, two incoming guide links, mobile fit and three print-visible
+tables; calendar form opens without submission. Desktop/mobile/signup
+screenshots inspected. Production deployment **8330525092** succeeded at
+**18:26:42Z**. Live checks at **18:27Z** verified HTTP 200, corrected copy,
+three tables / 15 rows, five FAQ answers, 10 internal targets, canonical,
+two incoming links, mobile fit and print tables. Calendar form opens;
+no email submitted and no observed page or console errors.
+All **132 held files** retain their pre-run hashes; no held article/test or
+generated NOAA/ICS file included in the change.
+
+**Metrics:** configured read-only fallback APIs worked; PostHog connector
+still requests reauth and GSC Wizard still requires subscription. GSC
+Web/final **Nov 28–Dec 4: 274 clicks / 11,983 impressions / position 6.99**,
+versus Nov 21–27 **428 / 21,792 / 5.86** (clicks −36.0%). Dec 1–4 daily
+clicks **20 / 24 / 21 / 31**; the rolling comparison includes November's
+higher-volume peak, with no demonstrated deployment cause. Last 28 days
+Nov 7–Dec 4 **1,027 clicks**, versus **400** Oct 10–Nov 6. No attribution
+or verdict on today's new page is possible yet.
+PostHog **495836**, exact host `thetidewindow.com`, `Regular`, UTC
+**Nov 29–Dec 5: 1,489 pageviews / 1,413 distinct pageview IDs / zero observed
+signup events**; **Nov 8–Dec 5: 7,816 / 7,463 / 11**. IDs and Regular do
+not establish people/subscribers. Seven-day gate clicks 9, station selections
+9, results 7, ZIP uses 4. p75 LCP **796ms (343 values)**, INP **32ms (92)**,
+CLS **0 (138)**. Two exception events / one ID; capture flags missing on
+1,365 pageviews and false on 124, so this is not complete error coverage.
+
+**Next:** Dec 7 indexing review retains January, La Push December and Trip
+Picker, and adds the new Seattle guide; confirm the next actual refresh's
+IndexNow batch includes its URL. Four ready briefs remain. Refreshed
+publication baseline for the same four Seattle queries, **Nov 7–Dec 4**:
+WA **16 clicks / 581 impressions / weighted position 5.93**, national
+**4 / 276 / 5.73**, category **1 / 20 / 8.10**, November calendar **0 / 1**.
+Keep page impressions separate from property totals; collect post-release
+samples before any verdict. Exit-prompt authority hold unchanged. Dec 27
+national/OR/WA rollover and Jan 1 historical-label gates remain; add Dec 30
+Seattle lead/first-FAQ review after its Dec 25–29 run. Evidence is in
+`artifacts/tidewindow-health-2026-12-06/` in the heartbeat workspace.
+
+---
+
 ## 2026-12-06 — Published the Seattle king tides city guide
 
 **Health (§2a, green):** today's refresh landed unaided before the session —

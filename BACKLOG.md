@@ -5,6 +5,28 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 6 heartbeat — Seattle prediction and signup accuracy.**
+      Source `9445099` corrects the prediction-as-minimum claim with NOAA
+      support, removes unsupported photo timing, and describes the actual
+      weekly digest. Fifteen numeric rows unchanged; isolated build passes
+      123 tests / 164 URLs. See journal for release and browser evidence.
+      Dec 7 inspection must include the new Seattle guide and verify its
+      inclusion in the next actual NOAA-refresh IndexNow batch.
+
+- [ ] **Seattle guide date maintenance — Dec 30.** After the Dec 25–29
+      sequence, label December's lead and first FAQ as history and lead
+      with January/February from current complete-range facts. Preserve
+      tables; inspect again after January 27. This supplements the existing
+      Dec 27 national/OR/WA and Jan 1 historical-label gates.
+
+- [ ] **Regional king-tide signup accuracy follow-up.** The Washington
+      guide still promises dates flagged in the weekly email; its headline
+      and Oregon's headline promise a heads-up before each regional run.
+      Verify actual delivered scope against `send-weekly.mjs` and the
+      established rare-alert workflow, then align any unsupported promises
+      with the current digest. Do not change the email template or send
+      to satisfy copy; do not treat factual correction as an A/B result.
+
 - [x] **Dec 4 heartbeat — Mora Road vehicle closure corrected.**
       `310005c` aligns five guide notices, three FAQs and the La Push lead
       with both Dec 4 NPS road reports. Old construction history retained;
