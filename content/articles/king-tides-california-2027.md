@@ -63,7 +63,7 @@ The height reference matters. [MLLW means Mean Lower Low Water](https://tidesand
 
 ## December and January: the monthly peaks
 
-December's maximum lands on **December 24 at all four stations**. January splits: Monterey and Pillar Point peak on January 21, while San Diego and La Jolla peak on January 22.
+December's maximum lands on **December 24 at all four stations**. January splits: Monterey and Pillar Point peak on January 21, while San Diego and La Jolla peak on January 22. San Diego now has [a dedicated king-tides page](/guides/king-tides-san-diego-2026-2027/) with the complete monthly top-five tables and the paired afternoon minus tides.
 
 | Station | Date | High (ft MLLW) | Pacific time |
 |---|---|---|---|
