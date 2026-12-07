@@ -5,13 +5,39 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 7 heartbeat — San Diego daylight and access accuracy.**
+      Source `ca47bb5` separates daylight overlap from daylight at the low,
+      corrects December's qualifying minus-window count to 16 and the season's
+      qualifying daylight-window count to 126 (175 windows before filtering),
+      and compares Cabrillo opening/closing hours without promising visit
+      time. All 20 table rows preserved and independently matched. Isolated
+      build: 123 tests / 165 URLs; see journal for release/browser evidence.
+
+- [ ] **Dec 14 crawl follow-up — targeted gaps outside the weekly sample.**
+      Dec 7 morning sample: 36/40 indexed. Targeted heartbeat inspection:
+      Seattle and San Diego city guides indexed; January month pages 7/12
+      indexed, Charleston/Monterey/Pillar Point/Port Orford discovered-not-
+      indexed, San Diego unknown. La Push December remains discovered-not-
+      indexed; Trip Picker remains unknown/never crawled. Reinspect these
+      with the weekly sample and review existing incoming links before any
+      additional crawl-path change. Do not run conversion work on an
+      uncrawled target. Verify the Dec 8 actual refresh's IndexNow batch
+      includes San Diego's new city-guide URL (published after Dec 7 refresh).
+
+- [ ] **San Diego city-guide date maintenance — Dec 27.** After December
+      26, label December's lead and first FAQ as history and lead with the
+      January run using current complete-range facts. Preserve all historic
+      table rows and explicit daylight/park-hour limits; recheck again after
+      January 24. Coordinate with the existing Dec 27 national/OR/WA task.
+
 - [x] **Dec 6 heartbeat — Seattle prediction and signup accuracy.**
       Source `9445099` corrects the prediction-as-minimum claim with NOAA
       support, removes unsupported photo timing, and describes the actual
       weekly digest. Fifteen numeric rows unchanged; isolated build passes
       123 tests / 164 URLs. See journal for release and browser evidence.
-      Dec 7 inspection must include the new Seattle guide and verify its
-      inclusion in the next actual NOAA-refresh IndexNow batch.
+      Dec 7 follow-up complete: Seattle is Submitted and indexed (Dec 6
+      crawl); the actual Dec 7 refresh built its route and submitted the
+      full 164-URL sitemap to IndexNow, HTTP 200.
 
 - [ ] **Seattle guide date maintenance — Dec 30.** After the Dec 25–29
       sequence, label December's lead and first FAQ as history and lead

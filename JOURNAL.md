@@ -5,6 +5,105 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-07 — Heartbeat: correct San Diego daylight and park-hour claims
+
+**Health / coordination:** morning `89d222f` already published the San Diego
+city guide and did the weekly 40-URL inspection; no second new article.
+Unaided scheduled NOAA run **47779949076** started **08:23:45Z**, committed
+`12677d8` **08:27:00Z** and pushed **08:27:02Z**. Build verified 12 stations ×
+seven months / **164 URLs** and IndexNow submitted **164 / HTTP 200**; the
+Seattle route is in that build and full-sitemap submission. San Diego's
+city guide was published later, so its first actual-refresh submission is
+still due. Later scheduled runs skipped successfully with today's data
+present. No originating cron expression established; no invented slot-delay
+calculation or recovery dispatch. No open GitHub issues. Morning production
+status verified successful. At **18:12Z**, all **12 live station datasets**
+byte-matched current files and all **12 ICS feeds** matched current code/data;
+sitemap **165 URLs**. No Exceptional window in the next 14 days. Finder's
+station selection, depth filter and calendar form work with today's data;
+no email submitted, mobile overflow or observed console/page errors.
+NPS Mora road/conditions sources still say closed to vehicles past Mora
+Campground; existing notice retained.
+
+**One primary action — accuracy in the new San Diego guide:** source
+**`ca47bb5`** corrects lead, description, title qualifier, FAQs and prose
+that treated daylight overlap as daylight at every low. December 26's
+**5:22 PM** low is after the modeled **4:49 PM** sunset, although its window
+has **120 daylight minutes**. The prior counts included ineligible windows:
+December has **16**, not 17, minus-tide windows with >=30 daylight minutes;
+the Oct–Mar season has **126 qualifying daylight windows**, not 175 (175 is
+the count before filtering). All **20 numeric table rows are unchanged**
+and match current predictions. Removed unsupported four-mile geography,
+six-hour framing and the instruction to choose a visit from model rank.
+
+NPS's hours source was re-fetched **HTTP 200** at write time:
+https://www.nps.gov/cabr/planyourvisit/hours.htm
+It confirms **9 AM opening / 4:30 PM tidepool closure**, Christmas closure,
+and no public access before opening. The guide now states that all three
+monthly peak highs precede Cabrillo opening; December 26 and January 24 lows
+fall after tidepool closing; January 23's 4:08 PM low is only **22 minutes**
+before closing. Clock differences are explicitly not usable visit/return
+allowances. Removed the broad no-gate promise for La Jolla. No access,
+newsletter-template, send, scoring, generated-data or conversion change.
+This factual title/copy correction is not a new experiment.
+
+**Verification:** independent recompute matched 15 monthly-high rows and five
+low-window rows, **342 seasonal highs**, **689 calendar-2026 highs**,
+December's **16** qualifying minus windows and **126** seasonal daylight
+windows. Jan 22/23 remain the only two score-90 windows and Jan 21 the deepest
+qualifying low. Confirmed 13/15 selected highs after sunrise and all three
+monthly maxima before 9 AM. Current fact-sheet season-high rows and December
+counts agree. The first audit exposed the wrong aggregate counts and blocked
+release until corrected; the final isolated HEAD-plus-article build passed
+**123 tests**, zero warnings, verify-output **165 URLs**. Local desktop/mobile
+checks pass four tables / 20 rows, five FAQ schema answers, 12 internal targets,
+canonical, title/description, two incoming guide links, print-visible tables
+and calendar form opening without submission. Screenshots inspected.
+Production deployment **8356803877** succeeded **18:17:56Z**; live checks
+at **18:18Z** matched the corrected copy, 20 rows, five FAQs, metadata,
+calendar form, mobile fit, print tables and both incoming links. No observed
+console/page errors.
+All **132 owner-held files** retain pre-run hashes; no held article/test or
+generated NOAA/ICS file included. Regression note: apply §4.2's >=30-minute
+filter to every claimed daylight count and compare each low to sunrise/sunset
+before describing its clock time as daylight; scores do not authorize access.
+
+**Indexing:** morning's systematic sample reported **36/40 indexed**. Separate
+16-URL targeted follow-up: both city guides **Submitted and indexed**, with
+Seattle crawled Dec 6 16:49:23Z and San Diego Dec 7 16:48:34Z; this is indexing,
+not search-effect attribution. Of all 12 January month pages, **7 indexed**,
+4 discovered-not-indexed (Charleston, Monterey, Pillar Point, Port Orford),
+1 unknown (San Diego). La Push December remains discovered-not-indexed and
+Trip Picker unknown/never crawled. The targeted set is not a representative
+site-wide sample. Preserve existing incoming links, keep conversion work off
+uncrawled surfaces and recheck with the Dec 14 weekly inspection.
+
+**Metrics:** PostHog connector still needs reauth and GSC Wizard still needs a
+subscription; configured read-only fallbacks succeeded. GSC Web/final
+**Nov 29–Dec 5: 245 clicks / 11,014 impressions / position 7.16**, versus
+Nov 22–28 **462 / 22,028 / 5.91** (clicks **−47.0%**). Dec 1–5 daily clicks
+**20 / 24 / 21 / 31 / 50**. This rolling comparison includes November's peak;
+no deployment cause demonstrated. **Nov 8–Dec 5: 1,056 clicks**, versus **410**
+Oct 11–Nov 7. Data ends before either city-guide publication; no result verdict.
+PostHog **495836**, exact host `thetidewindow.com`, `Regular`, UTC
+**Nov 30–Dec 6: 1,354 pageviews / 1,278 distinct pageview IDs / zero observed
+signup events**; **Nov 9–Dec 6: 7,858 / 7,503 / 11**. Regular and IDs are not
+verified people/subscribers; one Bot pageview excluded from seven-day totals.
+Seven-day gate clicks **9**, station selections **8**, results **6**, ZIP uses
+**4**. p75 LCP **816ms (309 values)**, INP **32ms (82)**, CLS **0 (124)**.
+Three exception events / two IDs; capture flags missing on 1,244 pageviews
+and false on 110, so not complete error coverage. Exit-intent experiment stays
+closed and its existing owner-decision hold remains; no new extension.
+
+**Next:** verify Dec 8 actual-refresh IndexNow includes the San Diego city
+guide; retain three ready briefs and the bounded regional signup-copy follow-up.
+Dec 10 newsletter ritual, Dec 14 targeted crawl review, Dec 27 national/OR/WA
+rollover plus San Diego city guide, Dec 30 Seattle, and Jan 1 national historic
+labels remain the time gates. Evidence: heartbeat workspace
+`artifacts/tidewindow-health-2026-12-07/`.
+
+---
+
 ## 2026-12-07 — Published the San Diego king tides city guide; weekly indexing sample healthy
 
 **Health (§2a, green):** today's refresh landed unaided before the session —
