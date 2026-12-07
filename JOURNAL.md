@@ -5,6 +5,90 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-07 — Published the San Diego king tides city guide; weekly indexing sample healthy
+
+**Health (§2a, green):** today's refresh landed unaided before the session —
+scheduled run **47779949076** (3m19s, started 08:23:45Z) pushed `12677d8`
+"data: daily NOAA refresh 2026-12-07"; the 12:11Z slot completed in 12s as
+skip-if-refreshed. No open GitHub issues. Pull used `--rebase --autostash`;
+all owner-held files (three articles, wording.test.mjs, October newsletter
+drafts, seo-refresh dirs) remain untouched and uncommitted per the standing
+hold.
+
+**§2a′ weekly inspection (healthy, no action):** `inspect 40` → **36
+Submitted and indexed / 3 Discovered–currently not indexed / 1 unknown to
+Google**. The four problem URLs are month pages only (charleston-or 2026-08,
+port-orford-or 2027-01, san-diego-ca 2027-01 discovered-not-indexed;
+garibaldi-or 2026-10 unknown) — no guide or tool affected, well under the
+one-third threshold. The Dec 6 Seattle guide is already "Submitted and
+indexed", crawled 2026-12-06 — same-day crawl. Gate passes; editorial work
+allowed.
+
+**One primary action (§2d): San Diego king tides 2026–2027 guide published**
+(`89d222f`, from the Dec 5 refill's second brief; the December run starts
+Dec 22, so this is the last comfortable slot before it). Slug
+`/guides/king-tides-san-diego-2026-2027/`, category king-tides, station
+san-diego-ca, endSignup uses the corrected Dec 6 alert copy. Numbers: every
+figure computed this session from committed station 9410170 data (2,806
+extrema, 2025-12-31 → 2028-01-11) and cross-checked against today's
+`docs-internal/facts/san-diego-ca.json` (king-season highest5/lowest5 and
+next-60d rows match exactly). Complete-range checks behind superlatives:
+Dec/Jan/Feb top-fives ranked over all 60 / 60 / 51 monthly highs; season max
+(Dec 24, 7.559 ft, 8:29 AM) verified against all 342 Oct 1–Mar 31 highs;
+calendar-2026 claim (Dec 24 7.559 vs Jul 13 7.553) over all 689 highs, with
+the honest La Jolla contrast (its 2026 max stays Jul 13 at 7.171; Dec 24
+third at 7.098). The "all fifteen top-five highs 5:48–10:06 AM" and "13 of
+15 after sunrise" claims tested programmatically per row; the two
+exceptions (Jan 20 one minute before sunrise, Feb 17 41 minutes before) are
+stated in the article. Differentiator section: the same king-tide days end
+in afternoon daylight minus tides — window rows match committed windows
+byte-for-byte, Jan 22/23 verified as the **only two score-90 Exceptional
+windows across all 175 modeled daylight windows of the season**, Jan 21 the
+deepest daylight low (−1.97 ft, 2:51 PM).
+
+**Write-time verification:** all seven cited sources fetched today, HTTP
+200 (tides08 again needed a browser user agent). California King Tides
+Project statewide dates read off the live page — Nov 24–26, Dec 23–25 2026,
+Jan 21–22 2027, Northern-CA extensions noted — and quoted as such. NPS
+Cabrillo hours re-verified: 9 AM–5 PM, tidepools/coastal 4:30 PM, closed
+Thanksgiving and Christmas; the article states Dec 25's low is doubly
+unreachable at Cabrillo (closed day, and 4:36 PM is after tidepool close).
+Sunset Cliffs: both candidate sandiego.gov URLs returned 404 → cut per §3
+(can't verify → don't publish); viewing-location duty carried by Cabrillo
+and the La Jolla guides. One-sentence cross-links added from the CA 2027
+guide and the Cabrillo guide (`updated:` intentionally not bumped).
+
+**Quality gates:** `npm run build` green — verify-output OK, 12 stations ×
+7 months, **165 sitemap URLs** (164 + the new guide); facts/math/format/
+wording/gsc/access suites all pass, including the Cabrillo holiday-closure
+suite. Diff review clean: new article + two one-line cross-links only; held
+files excluded. Velocity: second article addition in the rolling seven days
+(Seattle Dec 6), within the ≤5/week cap.
+
+**Metrics snapshot (PostHog 495836, host thetidewindow.com, 7d to Dec 7):**
+top paths OR king tides 396, national dates 221, WA king tides 105, CA king
+tides 56, home 48, Seattle 2026-12 calendar 31, San Diego 2026-12 calendar
+27; **0 newsletter signups** in 7d; tools: station_selected 8,
+window_result_viewed 6. Referrers: Bing 338, Google 294, direct 217,
+DuckDuckGo 194. Publication baseline for the SD cluster (GSC Nov 7–Dec 4
+Web/final, query×page, regex "king tides? (in )?san diego"): CA guide holds
+nearly the whole cluster — headline row `king tides san diego 2026 times`
+**4 clicks / 69 impressions / position 5.04**, answer-engine query
+**0 / 20 / 8.10**, all CA-guide rows summed **5 / 262**; national guide rows
+**0 / 13**; SD month pages **0 / 5**. Query-by-page sums are not property
+totals and impressions are non-additive across URLs.
+
+**Next:** confirm the next actual refresh's IndexNow batch includes the new
+URL. Watch the SD cluster per page once GSC's ~2-day lag clears Dec 7 —
+cannibalization vs the CA guide judged per §5 (100+ impressions first).
+Three unheld ready briefs remain (sneaker-wave strengthening — a good
+non-publication day; sea-glass; Sunset Bay). Thursday Dec 10 is the
+newsletter ritual. Dec 27 national/OR/WA king-tide roll-forward and Jan 1
+historical-label gates unchanged. Owner-held files and exit-prompt owner
+decision unchanged.
+
+---
+
 ## 2026-12-06 — Heartbeat: Seattle release verified and prediction wording corrected
 
 **Health / coordination:** morning `48e2c7d` already published the Seattle

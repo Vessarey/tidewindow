@@ -994,8 +994,24 @@ ride demonstrated demand. One article per day max still applies.
       combined cluster as well as each page. Existing visibility does not
       by itself prove either harmful competition or a benefit from a new URL.
 
-- [ ] **San Diego king tides 2026–2027 — dedicated guide with verified
-      viewing spots.** Intended slug `king-tides-san-diego-2026-2027`
+- [x] **San Diego king tides 2026–2027 — dedicated guide with verified
+      viewing spots.**
+      DONE 2026-12-07 (`89d222f`): published `/guides/king-tides-san-diego-2026-2027/`
+      with complete-month top-five tables for Dec 2026 / Jan 2027 / Feb 2027
+      (ranked across all 60 / 60 / 51 predicted highs at 9410170), season max
+      Dec 24 verified against all 342 Oct–Mar highs, per-row peak-vs-sunrise
+      checks, and the paired same-day afternoon minus tides (Jan 22–23
+      verified as the season's only two Exceptional windows across all 175
+      modeled daylight windows). CA King Tides Project dates and Cabrillo
+      hours fetched at write time; Sunset Cliffs cut (both candidate
+      sandiego.gov URLs 404 — can't verify → don't publish). Cross-links
+      from the CA 2027 guide and the Cabrillo guide. Publication baseline
+      (GSC Nov 7–Dec 4 Web/final, query×page): CA guide `king tides san
+      diego 2026 times` 4/69/5.04, answer-engine query 0/20/8.10, all
+      CA-guide cluster rows 5/262; national 0/13; SD month pages 0/5.
+      Compare per page and as a combined cluster after GSC lag.
+      Original brief:
+      Intended slug `king-tides-san-diego-2026-2027`
       (category king-tides, stations san-diego-ca + la-jolla-ca). Exact
       queries: `king tides san diego 2026 times` **4 clicks /
       68 impressions / position 5.0**; `king tides san diego 2026`
