@@ -1,6 +1,6 @@
 ---
-title: "King Tides San Diego 2026 & 2027: Dates, Times, and the Minus Tides That Follow the Same Afternoon"
-description: "San Diego king tide times 2026-27: Dec 22-26 peaks at 7.56 ft on Dec 24 at 8:29 AM, Jan 20-24 peaks Jan 22, NOAA 9410170 - plus same-day afternoon minus tides."
+title: "King Tides San Diego 2026 & 2027: Dates, Times, and the Minus Tides That Follow"
+description: "San Diego king tides 2026-27: Dec 24 peaks at 7.56 ft at 8:29 AM, Jan 22 at 7.41 ft. NOAA 9410170 times, same-day minus tides and daylight limits."
 date: "2026-12-07"
 updated: "2026-12-07"
 category: "king-tides"
@@ -15,11 +15,11 @@ faq:
   - q: "When are the king tides in San Diego in 2027?"
     a: "January 20-24, 2027, peaking at 7.41 ft MLLW on Friday, January 22 at 8:25 AM at NOAA station 9410170, ranked across all 60 predicted January highs. February 17-21 is the season's last comparable run, peaking at 6.90 ft on Friday, February 19 at 7:31 AM. March steps down again: its monthly maximum is 6.11 ft on March 20."
   - q: "What time of day are San Diego king tides?"
-    a: "Mid-morning. All fifteen of the December, January and February monthly top-five highs at station 9410170 arrive between 5:48 and 10:06 AM local time, and thirteen of the fifteen peak after that day's sunrise. Each monthly peak lands in full daylight: December 24 at 8:29 AM, January 22 at 8:25 AM and February 19 at 7:31 AM, from 64 minutes to just over an hour and a half after sunrise."
+    a: "Morning, sometimes before sunrise. All fifteen of the December, January and February monthly top-five highs at station 9410170 arrive between 5:48 and 10:06 AM local time, and thirteen of the fifteen peak after that day's sunrise. Each monthly peak lands in full daylight: December 24 at 8:29 AM, January 22 at 8:25 AM and February 19 at 7:31 AM, 64-101 minutes after sunrise."
   - q: "Can you go tide pooling during San Diego's king tides?"
-    a: "Yes - the same days, in the afternoon. Each December and January king-tide morning is followed by a daylight minus tide that afternoon: December 24 reaches -1.88 ft at 3:50 PM, and January 22 reaches -1.96 ft at 3:30 PM. January 22 and 23, 2027 are the only two windows of the whole October-March season that reach Tidewindow's Exceptional band (score 90). Predictions do not establish access: Cabrillo National Monument's tidepools close at 4:30 PM and the park is closed on Christmas Day."
+    a: "These dates also have minus-tide windows with daylight overlap, but the low itself can fall after sunset. December 24 reaches -1.88 ft at 3:50 PM, and January 22 reaches -1.96 ft at 3:30 PM. December 26's 5:22 PM low is after the modeled 4:49 PM sunset. Cabrillo's tidepools close at 4:30 PM; January 23's 4:08 PM low is only 22 minutes before that closure, and the park is closed on Christmas Day. A score or tide time does not establish access or enough time for a visit."
   - q: "Where can I watch or photograph a San Diego king tide?"
-    a: "The California King Tides Project, run by the California Coastal Commission, collects citizen photographs of high water and lists statewide dates of November 24-26 and December 23-25, 2026 and January 21-22, 2027 (checked December 7, 2026). Photos are submitted through its How to Participate page. For shoreline access, use places whose rules you can verify: Cabrillo National Monument publishes 9:00 AM-5:00 PM hours with tidepool areas closing at 4:30 PM."
+    a: "The California King Tides Project, run by the California Coastal Commission, collects citizen photographs of high water and lists statewide dates of November 24-26 and December 23-25, 2026 and January 21-22, 2027 (checked December 7, 2026). Photos are submitted through its How to Participate page. Cabrillo National Monument opens at 9:00 AM, after the December 24, January 22 and February 19 peak times listed here; NPS prohibits public access before opening. Its tidepool areas close at 4:30 PM, and the park is closed on Christmas Day. These tide times do not establish access to a viewing location."
 sources:
   - "https://oceanservice.noaa.gov/facts/kingtide.html"
   - "https://oceanservice.noaa.gov/facts/perigean-spring-tide.html"
@@ -30,9 +30,9 @@ sources:
   - "https://tidesandcurrents.noaa.gov/stationhome.html?id=9410230"
 ---
 
-**San Diego's king tides peak at 7.56 ft MLLW on Thursday, December 24, 2026 at 8:29 AM - the highest predicted tide of the entire October-March season at NOAA San Diego station 9410170 - with a second run peaking at 7.41 ft on Friday, January 22, 2027 at 8:25 AM. Each run spans five mid-morning highs (December 22-26, January 20-24), and each of those king-tide days ends with a daylight minus tide the same afternoon. These are astronomical predictions, not observed water levels.**
+**San Diego's highest predicted tide of October 2026-March 2027 is 7.56 ft MLLW on December 24 at 8:29 AM, at NOAA station 9410170. January's run peaks at 7.41 ft on January 22 at 8:25 AM. The December 22-26 and January 20-24 runs also have same-day minus-tide windows with daylight overlap; some lows fall after sunset or Cabrillo's closing time. These are predictions, not observed water levels or access guarantees.**
 
-San Diego already appears in the [California king-tide guide](/guides/king-tides-california-2027/) alongside Monterey and Pillar Point, and in the [national comparison](/guides/king-tides-2026-2027-dates/) across all twelve stations we compute. This page is the city's own schedule: the dated December, January and February tables, the mid-morning clock pattern, and the part the high-water calendars skip - the deep afternoon lows that make these same days the best tide-pool dates of the winter.
+San Diego already appears in the [California king-tide guide](/guides/king-tides-california-2027/) alongside Monterey and Pillar Point, and in the [national comparison](/guides/king-tides-2026-2027-dates/) across all twelve stations we compute. This page is the city's own schedule: the dated December, January and February tables, the morning clock pattern, and the part the high-water calendars skip - the same-day minus tides and their daylight and park-hour limits.
 
 ## San Diego king tide dates: December 2026
 
@@ -52,7 +52,7 @@ October and November's monthly peaks have passed: 7.10 ft on October 27 at 9:51 
 
 ## San Diego king tide dates: January 2027
 
-**January 20-24 is the second run: five consecutive mid-mornings at 6.64 ft or higher, peaking at 7.41 ft on Friday, January 22 at 8:25 AM.** The Coastal Commission's statewide January dates are January 21-22, with some Northern California locations extending to January 20 and 23.
+**January 20-24 is the second run: five consecutive mornings at 6.64 ft or higher, peaking at 7.41 ft on Friday, January 22 at 8:25 AM.** The Coastal Commission's statewide January dates are January 21-22, with some Northern California locations extending to January 20 and 23.
 
 | Rank | Date | High (ft MLLW) | Local time |
 |---|---|---|---|
@@ -66,7 +66,7 @@ October and November's monthly peaks have passed: 7.10 ft on October 27 at 9:51 
 
 The season's five highest tides overall are December 24, December 23, November 25, January 22 and December 25 - unlike Seattle, where January wins, San Diego's season belongs to Christmas week. January's grid of every high and low is on the [San Diego January 2027 calendar](/beaches/ca/san-diego-ca/2027-01/).
 
-A footnote for the record books: across all 689 predicted highs of calendar 2026 at this station, December 24's 7.559 ft edges out July 13's 7.553 ft by six thousandths of a foot - San Diego's highest tide of the year is Christmas Eve, by a margin thinner than a coat of paint. The same is not true four miles up the coast: at [La Jolla station 9410230](/beaches/ca/la-jolla-ca/), July 13's 7.17 ft keeps the 2026 crown and December 24 ranks third at 7.10 ft. Each station's heights sit on its own local MLLW zero - [here is what MLLW means](/guides/what-does-mllw-mean/).
+A footnote for the record books: across all 689 predicted highs of calendar 2026 at this station, December 24's 7.559 ft edges out July 13's 7.553 ft by six thousandths of a foot - San Diego's highest tide of the year is Christmas Eve, by a margin thinner than a coat of paint. At [La Jolla station 9410230](/beaches/ca/la-jolla-ca/), July 13's 7.17 ft keeps the 2026 crown and December 24 ranks third at 7.10 ft. Each station's heights sit on its own local MLLW zero - [here is what MLLW means](/guides/what-does-mllw-mean/).
 
 ## February 2027: the season's last run
 
@@ -82,17 +82,17 @@ A footnote for the record books: across all 689 predicted highs of calendar 2026
 
 *Computed December 7, 2026 from NOAA station 9410170 predictions, ranking all 51 predicted February highs across all 28 days before rounding. Heights in ft MLLW, times Pacific Standard Time. March's monthly peak is lower again - 6.11 ft on March 20 at 8:22 AM - and March's big highs begin migrating to late evening.*
 
-## A mid-morning show, not a dawn one
+## Morning highs: check sunrise and opening hours
 
 NOAA describes a **king tide** as a popular, non-scientific term for an exceptionally high tide, and a **perigean spring tide** - one mechanism behind them - as what happens when a new or full moon coincides with the Moon's closest approach to Earth. [NOAA's explainer](https://oceanservice.noaa.gov/facts/perigean-spring-tide.html) covers the astronomy. In San Diego the schedule it produces is friendlier than Puget Sound's: all fifteen of the December-February top-five highs arrive between 5:48 and 10:06 AM, and thirteen of the fifteen peak after that day's sunrise (the exceptions are January 20, one minute before its 6:49 AM sunrise, and February 17, 41 minutes before). Each monthly peak lands in full morning light - December 24 peaks 101 minutes after sunrise, January 22 peaks 97 minutes after, February 19 peaks 64 minutes after. In Seattle, every monthly peak arrives before sunrise itself; San Diego gets its king tides with coffee, not a headlamp.
 
 High-water photographs are the point of the **California King Tides Project**, the California Coastal Commission's citizen-science program: photograph high water at a shoreline spot whose ordinary tide you know, and submit it through the project's [How to Participate page](https://www.coastal.ca.gov/kingtides/). Checked December 7, 2026, the project's statewide dates - November 24-26 and December 23-25, 2026, then January 21-22, 2027 - all fall inside the station-ranked runs on this page. Observed water levels can be higher or lower than these astronomical predictions; [NOAA explains how wind and air pressure change water levels](https://oceanservice.noaa.gov/education/tutorial_tides/tides08_othereffects.html).
 
-## The same days, six hours later: the winter's best minus tides
+## Later the same day: minus tides and daylight overlap
 
-Here is what makes San Diego's king-tide week different from the northern stations': the deep lows that come paired with these highs land in the **afternoon, in daylight**. On December 24, the water falls from the season's highest tide at 8:29 AM to -1.88 ft at 3:50 PM - a predicted swing of 9.44 ft in about seven and a half hours. December has 17 daylight minus-tide windows in total; the king-tide run holds the five deepest.
+The December and January king-tide runs also have **minus-tide windows with daylight overlap**. That overlap does not mean every low occurs before sunset: December 26's low is at 5:22 PM, after the modeled 4:49 PM sunset, although its wider window has 120 daylight minutes. On December 24, the water falls from the season's highest tide at 8:29 AM to -1.88 ft at 3:50 PM - a predicted swing of 9.44 ft in about seven and a half hours. December has 16 minus-tide windows with at least 30 minutes of daylight overlap; the king-tide run holds the five deepest.
 
-| Date | Afternoon low (ft MLLW) | Low time | Daylight minutes | Score |
+| Date | Predicted low (ft MLLW) | Low time | Daylight minutes | Score |
 |---|---|---|---|---|
 | Tue, Dec 22, 2026 | -1.49 | 2:20 PM | 307 | 76 (Great) |
 | Wed, Dec 23, 2026 | -1.81 | 3:05 PM | 268 | 82 (Great) |
@@ -102,8 +102,10 @@ Here is what makes San Diego's king-tide week different from the northern statio
 
 *Modeled daylight low-tide windows at station 9410170, computed December 7, 2026 from the same committed data. Daylight minutes count the window's overlap with daylight (eligibility requires at least 30); the score and band are defined on the [methodology page](/methodology/). A window is a prediction about water and light, not about parking, closures or conditions.*
 
-January's run is better still. January 22 (-1.96 ft at 3:30 PM) and January 23 (-1.69 ft at 4:08 PM) are the **only two windows of the entire October 2026-March 2027 season that reach the Exceptional band (score 90)** - checked across all 175 modeled daylight windows of the season. January 21 holds the season's deepest daylight low outright, -1.97 ft at 2:51 PM, with 306 daylight minutes (score 85). If you want one tide-pool date this winter, it is January 22 or 23.
+January's run is better still. January 22 (-1.96 ft at 3:30 PM) and January 23 (-1.69 ft at 4:08 PM) are the **only two windows of the entire October 2026-March 2027 season that reach the Exceptional band (score 90)** - checked across all 126 windows with at least 30 minutes of daylight overlap in the season. January 21 holds the season's deepest daylight low outright, -1.97 ft at 2:51 PM, with 306 daylight minutes (score 85). These are model rankings, not a guarantee of access or time available at a particular shore.
 
-Access is the separate question, and the gate matters more than the tide table. [Cabrillo National Monument's published hours](https://www.nps.gov/cabr/planyourvisit/hours.htm), re-checked December 7, 2026, remain 9:00 AM-5:00 PM with the tidepool and coastal areas closing at 4:30 PM, and the park closed on Thanksgiving and Christmas Day. That clock fits December 24's 3:50 PM low with 40 minutes to spare, takes December 25 off the Cabrillo board entirely (the park is closed, and the 4:36 PM low falls after tidepool closing anyway), and comfortably fits January 21-23's early-afternoon lows. The [Cabrillo guide](/guides/cabrillo-tide-pools-2026/) has the full hours-versus-lows comparison, and the [La Jolla tide pools guide](/guides/la-jolla-tide-pools-best-dates-2026/) covers the shore where no entrance gate applies. For any other date, [check your dates in the Tide Window Finder](/tools/tide-window-finder/).
+Access is the separate question, and the gate matters more than the tide table. [Cabrillo National Monument's published hours](https://www.nps.gov/cabr/planyourvisit/hours.htm), re-checked December 7, 2026, remain 9:00 AM-5:00 PM with the tidepool and coastal areas closing at 4:30 PM, and the park closed on Thanksgiving and Christmas Day. December 24's 3:50 PM low is 40 minutes before tidepool closing. January 21, 22 and 23 have lows at 2:51 PM, 3:30 PM and 4:08 PM respectively; January 23 is only 22 minutes before closing. Those clock differences do not establish enough time for a visit or return journey. December 25 is a full park closure; December 26's 5:22 PM low and January 24's 4:45 PM low both fall after tidepool closing.
 
-King tides in San Diego are a double feature: high-water photographs at mid-morning, wet rocks and anemones by mid-afternoon. The [San Diego station page](/beaches/ca/san-diego-ca/) carries the live-updated window list as the dates move on, and the [what is a minus tide](/guides/what-is-a-minus-tide/) explainer covers the other half of the vocabulary.
+For high-water photographs, the December 24, January 22 and February 19 monthly peaks all occur before Cabrillo's 9:00 AM opening, when NPS prohibits public access. The [Cabrillo guide](/guides/cabrillo-tide-pools-2026/) has the full hours-versus-lows comparison, and the [La Jolla tide pools guide](/guides/la-jolla-tide-pools-best-dates-2026/) covers a different shoreline with its own access context. For any other date, [check your dates in the Tide Window Finder](/tools/tide-window-finder/).
+
+The morning high and the later low answer different questions; daylight overlap and local access need separate checks. The [San Diego station page](/beaches/ca/san-diego-ca/) carries the live-updated window list as the dates move on, and the [what is a minus tide](/guides/what-is-a-minus-tide/) explainer covers the other half of the vocabulary.
