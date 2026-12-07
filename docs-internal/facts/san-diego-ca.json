@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-06",
+ "generated_on": "2026-12-07",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -2112,7 +2112,7 @@
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 4
+   "count": 3
   },
   {
    "commonName": "Gland Dorid",
@@ -2140,6 +2140,11 @@
    "count": 2
   },
   {
+   "commonName": "Pacific Oyster",
+   "scientificName": "Magallana gigas",
+   "count": 2
+  },
+  {
    "commonName": "California Aglaja",
    "scientificName": "Navanax inermis",
    "count": 1
@@ -2152,11 +2157,6 @@
   {
    "commonName": "Owl Limpet",
    "scientificName": "Lottia gigantea",
-   "count": 1
-  },
-  {
-   "commonName": "Giant Rock Scallop",
-   "scientificName": "Crassadoma gigantea",
    "count": 1
   }
  ]

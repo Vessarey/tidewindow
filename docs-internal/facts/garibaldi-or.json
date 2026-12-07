@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-06",
+ "generated_on": "2026-12-07",
  "source": "NOAA CO-OPS station 9437540 (Garibaldi) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "garibaldi-or",
@@ -101,14 +101,14 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-12-06",
+   "date": "2027-01-03",
    "weekday": "Sun",
-   "low_ft": -0.191,
-   "low_time_local": "5:08 PM",
-   "window_local": "3:40 PM–6:50 PM",
-   "arrive_by_local": "4:08 PM",
-   "daylight_min": 52,
-   "score": 35,
+   "low_ft": 0.592,
+   "low_time_local": "4:03 PM",
+   "window_local": "3:05 PM–5:10 PM",
+   "arrive_by_local": "3:03 PM",
+   "daylight_min": 100,
+   "score": 30,
    "band": "Skip",
    "weekend_or_holiday": true
   }
@@ -392,18 +392,6 @@
    "score": 43,
    "band": "Fair",
    "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Sun",
-   "low_ft": -0.191,
-   "low_time_local": "5:08 PM",
-   "window_local": "3:40 PM–6:50 PM",
-   "arrive_by_local": "4:08 PM",
-   "daylight_min": 52,
-   "score": 35,
-   "band": "Skip",
-   "weekend_or_holiday": true
   },
   {
    "date": "2026-12-20",
@@ -1972,20 +1960,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-06",
-   "weekday": "Sun",
-   "low_ft": -0.191,
-   "low_time_local": "5:08 PM",
-   "window_local": "3:40 PM–6:50 PM",
-   "arrive_by_local": "4:08 PM",
-   "daylight_min": 52,
-   "score": 35,
-   "band": "Skip",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 244,
-   "min_to_sun_edge": -36
-  },
-  {
    "date": "2026-12-20",
    "weekday": "Sun",
    "low_ft": 0.251,
@@ -2054,6 +2028,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 238,
    "min_to_sun_edge": -2
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tue",
+   "low_ft": -0.002,
+   "low_time_local": "5:28 PM",
+   "window_local": "4:05 PM–7:05 PM",
+   "arrive_by_local": "4:28 PM",
+   "daylight_min": 42,
+   "score": 20,
+   "band": "Skip",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 245,
+   "min_to_sun_edge": -41
   }
  ],
  "species_last60d_5km": [

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-06",
+ "generated_on": "2026-12-07",
  "source": "NOAA CO-OPS station 9431647 (Port Orford) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "port-orford-or",
@@ -454,14 +454,14 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-20",
    "weekday": "Sun",
-   "low_ft": -0.411,
-   "low_time_local": "4:29 PM",
-   "window_local": "2:35 PM–6:25 PM",
-   "arrive_by_local": "3:29 PM",
-   "daylight_min": 129,
-   "score": 53,
+   "low_ft": -0.051,
+   "low_time_local": "3:02 PM",
+   "window_local": "1:20 PM–4:50 PM",
+   "arrive_by_local": "2:02 PM",
+   "daylight_min": 207,
+   "score": 54,
    "band": "Fair",
    "weekend_or_holiday": true
   }
@@ -2020,20 +2020,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-06",
-   "weekday": "Sun",
-   "low_ft": -0.411,
-   "low_time_local": "4:29 PM",
-   "window_local": "2:35 PM–6:25 PM",
-   "arrive_by_local": "3:29 PM",
-   "daylight_min": 129,
-   "score": 53,
-   "band": "Fair",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 237,
-   "min_to_sun_edge": 15
-  },
-  {
    "date": "2026-12-07",
    "weekday": "Mon",
    "low_ft": -0.659,
@@ -2102,6 +2088,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 244,
    "min_to_sun_edge": -38
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thu",
+   "low_ft": -2.211,
+   "low_time_local": "6:14 PM",
+   "window_local": "3:40 PM–8:55 PM",
+   "arrive_by_local": "5:14 PM",
+   "daylight_min": 69,
+   "score": 65,
+   "band": "Good",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 252,
+   "min_to_sun_edge": -85
   }
  ],
  "species_last60d_5km": [
