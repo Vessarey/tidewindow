@@ -5,6 +5,75 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-08 — Newsletter signup promises aligned with the delivered digest
+
+**Health (§2a, green):** today's refresh landed unaided before the session —
+scheduled run **47976669101** (4m2s, started 03:10:14Z) pushed `43771a0`
+"data: daily NOAA refresh 2026-12-08" at **03:14:12Z**; verify-output passed
+12 stations × 7 months / **165 sitemap URLs** and IndexNow submitted
+**165 / HTTP 200**, which includes the San Diego city guide — Dec 7's
+follow-up item is closed. Later slots (10:58Z and others) completed as
+skip-if-refreshed. No originating cron expression established; no slot-delay
+calculation. No open GitHub issues. Pull used `--rebase --autostash`; all
+owner-held files (three articles, wording.test.mjs, October newsletter
+drafts, seo-refresh dirs) remain untouched and uncommitted per the hold.
+
+**One primary action (P0): regional king-tide signup accuracy follow-up**
+(`c2b9260`). Verified the delivered scope directly against
+`scripts/newsletter/send-weekly.mjs`: the weekly digest lists each station's
+best Good-or-better (score ≥60) daylight windows for the 7 days from issue
+start, grouped by region, with a quiet-week least-bad fallback and species
+logged near the week's best station. It contains no king-tide flagging of
+any kind, and JOURNAL records no rare king-tide alert ever sent. Unsupported
+promises corrected: WA guide ("heads-up before each Washington king-tide
+window", "king-tide dates flagged"), OR guide ("heads-up before each Oregon
+king-tide low", "king-tide lows included as they come into range"), national
+guide (same "come into range" blurb plus a body line now stating the actual
+weekly scope). All three now carry the exact wording already live on the
+Seattle and San Diego guides since Dec 6–7. /newsletter/ itself also
+over-promised and was corrected: meta description claimed a coast picker,
+pool sightings and king-tide heads-ups (none exist); signup blurb promised
+"a heads-up before rare daylight king-tide lows"; the sample was labeled
+"Oregon coast edition" (no regional editions exist) with a "next 30 days"
+heading (issues cover 7 days); "logged in the pools" contradicted the
+send script's own near-not-in rule (5 km iNat radius includes uplands).
+Per the backlog brief: email template and send path untouched; this is a
+factual correction, not an A/B experiment — no baseline games. The
+widespread "your coast's ranked windows" CTA on other pages was left alone
+(the digest does cover every coast by region; a site-wide CTA rewrite would
+be an uncontrolled copy change) and the exit-intent surface stays under its
+owner-decision hold.
+
+**Quality gates:** isolated HEAD-plus-changes worktree build (held files
+excluded): `npm run build` green, verify-output **165 URLs**, all suites
+pass — **123 tests, 0 failures**. Rendered output grep confirms zero
+over-promise phrases and corrected copy on all four pages. Diff review:
+4 files, 13 insertions / 13 deletions, nothing unintended, no data-json or
+template changes. No new tide numbers were published (nothing to recompute);
+no new external links. Production deployment **8379178993** succeeded
+(created 13:10:41Z); live checks on all four URLs confirm the corrected
+copy and zero remaining over-promise phrases.
+
+**Metrics (PostHog 495836, host thetidewindow.com, 7d to Dec 8):** top
+paths OR king tides 379, national dates 200, WA king tides 106, CA king
+tides 50, home 48, Seattle 2026-12 calendar 33, San Diego 2026-12 calendar
+31; **1,206 unique pageview IDs; 0 newsletter signups in 7d** — the pages
+corrected today are the three highest-traffic pages on the site, so honest
+signup copy here is also the highest-exposure conversion surface. Tools:
+station_selected 5, window_result_viewed 3. Referrers: Google 330, Bing
+317, direct 245, DuckDuckGo 175. GSC not re-pulled (lags ~2 days; Dec 7
+heartbeat's read stands).
+
+**Next:** Thursday Dec 10 is the newsletter ritual (template unchanged —
+today's edits touched only site copy, so the standing blanket approval
+still applies). Three unheld ready briefs remain (sneaker-wave
+strengthening, sea-glass, Sunset Bay). Dec 14 weekly inspection + targeted
+crawl follow-up, Dec 27 national/OR/WA roll-forward + San Diego date
+maintenance, Dec 30 Seattle, Jan 1 historical labels. Signup copy on
+corrected pages: watch signups÷uniques only after §5's minimum sample.
+
+---
+
 ## 2026-12-07 — Heartbeat: correct San Diego daylight and park-hour claims
 
 **Health / coordination:** morning `89d222f` already published the San Diego

@@ -45,13 +45,19 @@ with the date; add discoveries at the appropriate tier.
       tables; inspect again after January 27. This supplements the existing
       Dec 27 national/OR/WA and Jan 1 historical-label gates.
 
-- [ ] **Regional king-tide signup accuracy follow-up.** The Washington
-      guide still promises dates flagged in the weekly email; its headline
-      and Oregon's headline promise a heads-up before each regional run.
-      Verify actual delivered scope against `send-weekly.mjs` and the
-      established rare-alert workflow, then align any unsupported promises
-      with the current digest. Do not change the email template or send
-      to satisfy copy; do not treat factual correction as an A/B result.
+- [x] **Regional king-tide signup accuracy follow-up.** DONE 2026-12-08
+      (`c2b9260`): verified delivered scope against send-weekly.mjs —
+      the digest lists Good-or-better daylight windows for the 7 days
+      ahead by region, quiet-week fallback, species near the week's best
+      station; it has no king-tide flagging and no rare alert has ever
+      been sent (JOURNAL has no such send). Replaced the WA/OR/national
+      endSignup promises with the sanctioned Seattle/San Diego wording,
+      fixed the national guide's "follows windows as they come into
+      range" line, and corrected /newsletter/ (king-tide heads-up, "in
+      the pools", "Oregon coast edition", coast-picker description,
+      "next 30 days" issue framing). Email template, send path and the
+      widespread "your coast's ranked windows" CTA untouched; factual
+      correction, not an experiment. See the 2026-12-08 journal entry.
 
 - [x] **Dec 4 heartbeat — Mora Road vehicle closure corrected.**
       `310005c` aligns five guide notices, three FAQs and the La Push lead
