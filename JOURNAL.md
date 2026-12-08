@@ -5,6 +5,78 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-08 — Heartbeat: morning signup release and IndexNow follow-up verified
+
+**Coordination / decision:** morning `c2b9260` completed the regional signup
+accuracy follow-up and `/newsletter/` copy correction; no duplicate public
+edit or new experiment. Three ready unheld briefs remain. Today's audit
+found no additional release-worthy defect; only this evidence record and
+completion of the already-done IndexNow follow-up were committed.
+
+**Operational health:** unaided scheduled run **47976669101** started
+**03:10:14Z**, created `43771a0` **03:14:10Z**, and pushed **03:14:12Z**.
+Its build verified **12 stations × seven months / 165 sitemap URLs**;
+**IndexNow 165 / HTTP 200**. The build explicitly includes the San Diego
+city-guide route; `indexnow.mjs` submitted the full built sitemap, closing
+Dec 7's follow-up. Later runs successfully skipped with today's refresh
+present. No known originating cron expression, no inferred slot delay,
+no recovery dispatch and no open GitHub issues. Production deployment
+**8379178993** for the morning content commit is successful.
+
+**Live validation, 18:14–18:16Z:** all **12 station datasets** byte-match
+current committed data; all **12 ICS feeds** match current code/data, with
+Cabrillo holiday exclusions intact. Live sitemap **165 URLs**. Finder
+station selection, depth filter and calendar form work with the Dec 8
+stamp. The three corrected guide signup boxes and newsletter landing page
+return 200 with the intended copy and metadata; guide FAQ JSON-LD matches
+source (5 / 5 / 6 answers). All **174 Markdown table lines** in the three
+guides are unchanged by the morning release (32 WA / 51 OR / 91 national;
+132 rendered body rows). Newsletter's three illustrative sample entries
+match current outer-coast data (Dec 22–23); they are examples selected from
+`best30`, not a claim to be this week's sent issue. Desktop/mobile screenshots
+inspected; no horizontal overflow or observed console/page errors. Form
+controls visible; no email submitted. No new application/content changes,
+so no repeat build; morning isolated build and refresh CI each passed the
+123-test suite. All **132 held files** retain pre-run hashes.
+
+**Access / time gates:** freshly fetched NPS road and general-conditions
+pages still close Mora Road to vehicles past Mora Campground. The direct
+conditions response now also closes the campground temporarily for weather;
+no published Tidewindow claim says that campground is open, so no notice
+rewrite needed. Cabrillo's 9 AM opening, 4:30 PM tidepool closure and
+Thanksgiving/Christmas closures remain stated. No Exceptional window in the
+next 14 days; the Dec 22 king-tide sequence is already covered. Dec 10
+newsletter, Dec 14 indexing review, Dec 27 national/OR/WA/San Diego rollover,
+Dec 30 Seattle and Jan 1 historical-label gates remain current.
+
+**Search:** configured read-only GSC fallback, Web/final **Nov 30–Dec 6:
+219 clicks / 10,675 impressions / position 7.23**, versus Nov 23–29
+**475 / 21,322 / 6.01** (clicks **−53.9%**). The comparison still includes
+November's peak. Dec 1–6 daily clicks **20 / 24 / 21 / 31 / 50 / 35**;
+no deployment cause established. **Nov 9–Dec 6: 1,073 clicks**, versus **415**
+Oct 12–Nov 8. Data does not cover today's copy or San Diego publication;
+no conversion/content-effect verdict. Retain the Dec 14 targeted crawl
+review from yesterday, rather than repeat the same inspections daily.
+
+**Product analytics:** configured read-only PostHog fallback, project
+**495836**, exact host `thetidewindow.com`, `Regular`, UTC **Dec 1–7:
+1,300 pageviews / 1,211 distinct pageview IDs / zero observed signup events**.
+UTC **Nov 10–Dec 7: 7,863 / 7,489 / 10**. One Bot pageview excluded from
+seven-day totals; Regular and IDs are not verified people/subscribers.
+Seven-day gate clicks **11 (10 IDs)**, station selections **5**, results
+**3**, ZIP uses **4**. p75 LCP **848ms (311 values)**, INP **32ms (81)**,
+CLS **0 (132)**. One exception event / one ID; capture flags missing on
+1,171 pageviews and false on 129, so this is not complete error coverage.
+Connectors remain restricted (PostHog reauth / GSC Wizard subscription),
+but configured fallbacks worked. Closed signup experiments and exit-prompt
+owner-decision hold unchanged; no new extension or tiny-sample judgment.
+
+**Next:** Dec 9 routine refresh verification and the existing ready queue;
+Dec 10 newsletter under its existing gates. No new owner action required.
+Evidence: heartbeat workspace `artifacts/tidewindow-health-2026-12-08/`.
+
+---
+
 ## 2026-12-08 — Newsletter signup promises aligned with the delivered digest
 
 **Health (§2a, green):** today's refresh landed unaided before the session —

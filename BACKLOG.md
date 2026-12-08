@@ -21,8 +21,9 @@ with the date; add discoveries at the appropriate tier.
       indexed; Trip Picker remains unknown/never crawled. Reinspect these
       with the weekly sample and review existing incoming links before any
       additional crawl-path change. Do not run conversion work on an
-      uncrawled target. Verify the Dec 8 actual refresh's IndexNow batch
-      includes San Diego's new city-guide URL (published after Dec 7 refresh).
+      uncrawled target. Dec 8 IndexNow follow-up DONE: actual refresh
+      47976669101 built the San Diego city-guide route and submitted the
+      full 165-URL sitemap (HTTP 200); independently verified in heartbeat.
 
 - [ ] **San Diego city-guide date maintenance — Dec 27.** After December
       26, label December's lead and first FAQ as history and lead with the
