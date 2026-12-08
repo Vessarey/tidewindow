@@ -5,7 +5,7 @@ import EmailSignup from "@/components/email-signup";
 export const metadata: Metadata = {
   title: "The Minus Tide Alert — one useful email a week",
   description:
-    "Pick your stretch of coast and get one weekly email: this week's ranked tide windows within driving distance, what's in the pools right now, and king-tide heads-ups.",
+    "One weekly email: the week's Good-or-better daylight tide windows across our covered coasts, plus recent sightings logged near the week's best station.",
   alternates: { canonical: "./" },
 };
 
@@ -25,14 +25,14 @@ export default function Newsletter() {
       <EmailSignup
         source="landing"
         headline="Join the list"
-        blurb="Weekly ranked windows for your coast · what's being spotted in the pools · a heads-up before rare daylight king-tide lows. No spam, unsubscribe anytime."
+        blurb="Weekly ranked windows across our covered coasts · recent sightings logged near the week's best station · a quiet-week note when nothing reaches Good. No spam, unsubscribe anytime."
         cta="Subscribe"
       />
 
       <h2 className="mt-10 text-2xl">What an issue looks like</h2>
       <div className="mt-4 max-w-2xl rounded-lg border border-ink/20 bg-white/70 p-6">
-        <p className="mono text-[0.72rem] uppercase tracking-wider text-ink-soft">Sample · Oregon coast edition · computed {fmtStamp(generatedAt)}</p>
-        <h3 className="mt-2 text-xl">Upcoming tide windows, next 30 days</h3>
+        <p className="mono text-[0.72rem] uppercase tracking-wider text-ink-soft">Sample entries · Washington and Oregon outer-coast stations · computed {fmtStamp(generatedAt)}</p>
+        <h3 className="mt-2 text-xl">Upcoming tide windows</h3>
         {sample.map(({ s, w }) => (
           <p key={`${s.slug}-${w.lowTime}`} className="mt-3 text-[0.95rem]">
             <strong>{s.name}</strong> — {fmtDate(w.date)} ({w.weekday}): {w.lowHeight.toFixed(1)} ft at{" "}
@@ -49,8 +49,8 @@ export default function Newsletter() {
           Skip a visit without a safe return margin, and check current access, weather, surf and tides before setting out.
         </p>
         <p className="mt-4 text-[0.9rem] text-ink-soft">
-          …plus what iNaturalist observers logged in the pools this month, and nothing else. Reading time: about two
-          minutes.
+          Each issue covers the seven days ahead, grouped by region — plus research-grade iNaturalist observations
+          logged near the week's best station, and nothing else. Reading time: about two minutes.
         </p>
       </div>
     </div>

@@ -11,8 +11,8 @@ featuredRoundup:
   until: "2026-12-26"
   teaser: "Oregon's December king-tide photo series peaks December 24: all four covered stations post their October-March maximum that midday, topping out at 10.58 ft MLLW at Newport at 11:39 AM. Compare official dates, high-water peaks and low-tide windows."
 endSignup:
-  headline: "A heads-up before each Oregon king-tide low"
-  blurb: "One email a week, sent Thursdays: upcoming daylight low-tide windows on the Oregon coast, with king-tide lows included as they come into range. Computed from NOAA predictions."
+  headline: "Get the weekly Minus Tide Alert"
+  blurb: "One email each Thursday with predicted daylight low-tide windows across our covered coasts, plus a quiet-week note when none reaches Good."
 tags: ["king tides oregon 2027", "king tides oregon 2026", "king tides oregon coast", "oregon king tides", "king tide dates 2027", "perigean spring tide", "winter tidepooling", "port orford", "charleston", "newport", "garibaldi"]
 faq:
   - q: "When are the Oregon coast king tides in 2026 and 2027?"

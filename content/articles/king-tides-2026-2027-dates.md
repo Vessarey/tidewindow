@@ -6,8 +6,8 @@ updated: "2026-12-03"
 category: "king-tides"
 gateStations: ["la-jolla-ca", "newport-or", "bar-harbor-me", "seattle-wa"]
 endSignup:
-  headline: "Take these tide dates with you"
-  blurb: "One email a week, sent Thursdays: the daylight windows worth the drive on your coast, this season's king-tide lows included as they come into range. Computed from NOAA predictions, never padded."
+  headline: "Get the weekly Minus Tide Alert"
+  blurb: "One email each Thursday with predicted daylight low-tide windows across our covered coasts, plus a quiet-week note when none reaches Good."
 tags: ["king tides 2027", "king tides 2026", "king tide dates", "king tide schedule", "perigean spring tide", "minus tide", "winter tidepooling", "2026-2027 season"]
 faq:
   - q: "When are the king tides in late 2026 and January 2027?"
@@ -226,6 +226,6 @@ For a fixed trip later in the season, start with the [Trip Picker](/tools/trip-p
 
 For low-water photography, [Golden Hour × Low Tide](/tools/golden-hour/) compares lows near sunrise or sunset and labels whether the low falls before or after that sun edge. It is a low-tide planning tool, not a high-water photography calendar or confirmation of beach access.
 
-The [calendar feeds](/calendars/) carry Good-or-better daylight windows, not every monthly high above. The station picker below offers the same low-window subscription. For a broader view, use the [year heatmap](/tools/year-heatmap/), or inspect the prediction data on the [open datasets page](/data/). The weekly email follows windows as they come into range.
+The [calendar feeds](/calendars/) carry Good-or-better daylight windows, not every monthly high above. The station picker below offers the same low-window subscription. For a broader view, use the [year heatmap](/tools/year-heatmap/), or inspect the prediction data on the [open datasets page](/data/). The weekly email lists each covered station's Good-or-better daylight windows for the week ahead, with a quiet-week note when none qualifies.
 
 A high-tide date answers one question. A low-water time, daylight overlap and the relevant access information answer the next ones.

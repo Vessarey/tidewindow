@@ -11,8 +11,8 @@ featuredRoundup:
   until: "2026-12-26"
   teaser: "La Push tops its October-March season at 11.01 ft on December 24 and Port Townsend at 9.96 ft on December 26; Seattle's own maximum waits for January 25. Compare station times and the separate Long Beach Peninsula sources."
 endSignup:
-  headline: "A heads-up before each Washington king-tide window"
-  blurb: "One email a week, sent Thursdays: the daylight windows worth the drive in Washington, with the king-tide dates flagged as they come into range. Computed from NOAA predictions, never padded."
+  headline: "Get the weekly Minus Tide Alert"
+  blurb: "One email each Thursday with predicted daylight low-tide windows across our covered coasts, plus a quiet-week note when none reaches Good."
 tags: ["king tides washington 2026", "king tides washington 2027", "king tides seattle", "king tide dates washington", "perigean spring tide", "puget sound tides", "la push", "port townsend", "winter tidepooling"]
 faq:
   - q: "When are the king tides in Washington in 2026 and 2027?"
