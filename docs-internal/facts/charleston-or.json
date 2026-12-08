@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-07",
+ "generated_on": "2026-12-08",
  "source": "NOAA CO-OPS station 9432780 (Charleston) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "charleston-or",
@@ -426,18 +426,6 @@
    "arrive_by_local": "4:56 PM",
    "daylight_min": 41,
    "score": 32,
-   "band": "Skip",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-07",
-   "weekday": "Mon",
-   "low_ft": -0.533,
-   "low_time_local": "5:19 PM",
-   "window_local": "3:30 PM–7:20 PM",
-   "arrive_by_local": "4:19 PM",
-   "daylight_min": 71,
-   "score": 35,
    "band": "Skip",
    "weekend_or_holiday": false
   },
@@ -2008,20 +1996,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-07",
-   "weekday": "Mon",
-   "low_ft": -0.533,
-   "low_time_local": "5:19 PM",
-   "window_local": "3:30 PM–7:20 PM",
-   "arrive_by_local": "4:19 PM",
-   "daylight_min": 71,
-   "score": 35,
-   "band": "Skip",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 245,
-   "min_to_sun_edge": -38
-  },
-  {
    "date": "2026-12-08",
    "weekday": "Tue",
    "low_ft": -0.631,
@@ -2090,6 +2064,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 247,
    "min_to_sun_edge": -56
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Sun",
+   "low_ft": 0.328,
+   "low_time_local": "3:39 PM",
+   "window_local": "2:20 PM–5:05 PM",
+   "arrive_by_local": "2:39 PM",
+   "daylight_min": 154,
+   "score": 42,
+   "band": "Fair",
+   "weekend_or_holiday": true,
+   "sun_azimuth_at_low": 225,
+   "min_to_sun_edge": 75
   }
  ],
  "species_last60d_5km": [

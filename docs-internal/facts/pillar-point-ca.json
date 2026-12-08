@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-07",
+ "generated_on": "2026-12-08",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -454,15 +454,15 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-07",
-   "weekday": "Mon",
-   "low_ft": -0.755,
-   "low_time_local": "4:01 PM",
-   "window_local": "1:30 PM–6:50 PM",
-   "arrive_by_local": "3:01 PM",
-   "daylight_min": 202,
-   "score": 60,
-   "band": "Good",
+   "date": "2026-12-09",
+   "weekday": "Wed",
+   "low_ft": -0.753,
+   "low_time_local": "5:15 PM",
+   "window_local": "2:40 PM–8:10 PM",
+   "arrive_by_local": "4:15 PM",
+   "daylight_min": 132,
+   "score": 52,
+   "band": "Fair",
    "weekend_or_holiday": false
   }
  ],
@@ -2024,20 +2024,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-07",
-   "weekday": "Mon",
-   "low_ft": -0.755,
-   "low_time_local": "4:01 PM",
-   "window_local": "1:30 PM–6:50 PM",
-   "arrive_by_local": "3:01 PM",
-   "daylight_min": 202,
-   "score": 60,
-   "band": "Good",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 234,
-   "min_to_sun_edge": 51
-  },
-  {
    "date": "2026-12-08",
    "weekday": "Tue",
    "low_ft": -0.799,
@@ -2106,38 +2092,52 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 235,
    "min_to_sun_edge": 34
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thu",
+   "low_ft": -1.904,
+   "low_time_local": "5:10 PM",
+   "window_local": "2:20 PM–8:25 PM",
+   "arrive_by_local": "4:10 PM",
+   "daylight_min": 157,
+   "score": 79,
+   "band": "Great",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 243,
+   "min_to_sun_edge": -13
   }
  ],
  "species_last60d_5km": [
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 133
+   "count": 152
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 106
+   "count": 113
   },
   {
    "commonName": "Spotted Dorid",
    "scientificName": "Triopha maculata",
-   "count": 97
+   "count": 98
   },
   {
    "commonName": "Monterey Dorid",
    "scientificName": "Doris montereyensis",
-   "count": 83
+   "count": 84
   },
   {
    "commonName": "Opalescent Nudibranch",
    "scientificName": "Hermissenda opalescens",
-   "count": 67
+   "count": 68
   },
   {
    "commonName": "Hilton's Aeolid",
    "scientificName": "Phidiana hiltoni",
-   "count": 52
+   "count": 54
   },
   {
    "commonName": "San Diego Dorid",
@@ -2147,7 +2147,7 @@
   {
    "commonName": "Mossy Chiton",
    "scientificName": "Mopalia muscosa",
-   "count": 25
+   "count": 27
   },
   {
    "commonName": "Noble Dorid",

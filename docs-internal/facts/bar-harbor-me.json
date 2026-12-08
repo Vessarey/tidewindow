@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-07",
+ "generated_on": "2026-12-08",
  "source": "NOAA CO-OPS station 8413320 (Bar Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "bar-harbor-me",
@@ -430,18 +430,6 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-12-07",
-   "weekday": "Mon",
-   "low_ft": -0.098,
-   "low_time_local": "3:47 PM",
-   "window_local": "2:35 PM–5:00 PM",
-   "arrive_by_local": "2:47 PM",
-   "daylight_min": 78,
-   "score": 26,
-   "band": "Skip",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2026-12-08",
    "weekday": "Tue",
    "low_ft": -0.064,
@@ -462,6 +450,18 @@
    "arrive_by_local": "6:42 AM",
    "daylight_min": 97,
    "score": 27,
+   "band": "Skip",
+   "weekend_or_holiday": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tue",
+   "low_ft": 0.275,
+   "low_time_local": "8:42 AM",
+   "window_local": "7:45 AM–9:35 AM",
+   "arrive_by_local": "7:42 AM",
+   "daylight_min": 110,
+   "score": 24,
    "band": "Skip",
    "weekend_or_holiday": false
   }
@@ -2020,20 +2020,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-07",
-   "weekday": "Mon",
-   "low_ft": -0.098,
-   "low_time_local": "3:47 PM",
-   "window_local": "2:35 PM–5:00 PM",
-   "arrive_by_local": "2:47 PM",
-   "daylight_min": 78,
-   "score": 26,
-   "band": "Skip",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 237,
-   "min_to_sun_edge": 6
-  },
-  {
    "date": "2026-12-08",
    "weekday": "Tue",
    "low_ft": -0.064,
@@ -2102,6 +2088,20 @@
    "weekend_or_holiday": true,
    "sun_azimuth_at_low": 118,
    "min_to_sun_edge": -25
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Mon",
+   "low_ft": 0.013,
+   "low_time_local": "7:42 AM",
+   "window_local": "6:35 AM–8:45 AM",
+   "arrive_by_local": "6:42 AM",
+   "daylight_min": 97,
+   "score": 27,
+   "band": "Skip",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 129,
+   "min_to_sun_edge": 34
   }
  ],
  "species_last60d_5km": [
