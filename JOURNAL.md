@@ -5,6 +5,85 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-09 — Heartbeat: verify morning release and refill ready queue
+
+**Coordination / one primary action (§2a):** morning `14c95be` already
+strengthened the sneaker-wave guide. With only sea-glass and Sunset Bay
+ready, added three evidence-backed maintenance briefs to BACKLOG: Newport
+remaining-date/access accuracy first, then Pacific Grove's passed November
+run and Pillar Point's October planning pointers. Fresh GSC query and
+query-by-page evidence distinguishes regional-page demand from the small
+destination-page baselines. Five ready briefs now; no second public article,
+new title/conversion experiment, station or template change. Dec 10's
+newsletter remains first. Newport's unsupported sunset-only/access language
+is explicitly in the next editorial correction rather than treated as
+verified guidance. All 132 pre-existing modified/untracked files preserved.
+
+**Refresh / production:** unaided scheduled run **48194818570** started
+**00:18:26Z**, created `215a974` **00:21:52Z**, and its log confirms push
+completion **00:21:54Z** (distinct from the commit timestamp quoted in the
+morning entry). Build: **12 stations × seven months / 165 sitemap URLs**,
+**123 tests / zero failures**; IndexNow **165 / HTTP 200**. Later runs
+including 15:34Z skipped successfully with today's refresh already landed.
+Originating cron expression not established; no inferred slot delay or
+recovery dispatch. No open GitHub issues. Morning Production deployment
+**8410404439**, SHA `29cb219`, is successful.
+
+**Live verification, 18:19–18:23Z:** all **12 station datasets** byte-match
+current committed data, all **12 ICS feeds** match current code/data, and
+Cabrillo holiday exclusions remain intact. Sitemap has **165 URLs**.
+Finder station selection, minus-depth filter and calendar form work with
+the Dec 9 data stamp. Morning sneaker and OR-guide titles/descriptions and
+FAQ JSON-LD match source (five answers each); new headings and the OR contextual
+link are live. All **58 Markdown table lines** in the two edited articles
+are unchanged; 548 / 164 / 132 counts match Dec 9 global facts and their
+July–December scope. NWS quotes in the new location section match the
+freshly fetched official page. Desktop/mobile screenshots inspected; no
+horizontal overflow or observed page/console errors. No email submitted.
+Only operating docs changed in this heartbeat, so no redundant app build.
+
+**Access / upcoming gates:** NPS road and general-conditions pages still
+close Mora Road to vehicles past Mora Campground; the latter also closes
+the campground for weather. Rialto's destination page still carries the
+expired October construction notice. Preserve existing qualified notices
+and infer no route clearance. Cabrillo's official hours and Christmas
+closure unchanged. No Exceptional window through Dec 23; Dec 22 king-tide
+coverage is already present. Keep Dec 10 newsletter, Dec 14 weekly/targeted
+crawl review, Dec 27 national/OR/WA/San Diego maintenance, Dec 30 Seattle,
+and Jan 1 historical-label gates. Today is too early to judge the sneaker
+change; wait for finalized post-change data and §5's sample floor. Closed
+signup experiments and the exit-intent owner-decision hold remain closed.
+
+**Search:** configured read-only GSC fallback, Web/final **Dec 1–7:
+226 clicks / 10,767 impressions / position 7.25**, versus Nov 24–30
+**459 / 20,010 / 6.15** (clicks **−50.8%**). Comparator includes the
+November peak; Dec 1–7 daily clicks **20 / 24 / 21 / 31 / 50 / 35 / 45**.
+No deployment cause established. **Nov 10–Dec 7: 1,097 clicks**, versus
+**422** Oct 13–Nov 9. Data ends before today's release and yesterday's
+signup-copy change, so no effect verdict. Queue reads returned **1,888
+query rows / 122 page rows**; selected cluster totals are not complete
+demand and are not interchangeable with query-by-page impressions.
+
+**Product analytics:** configured read-only PostHog, project **495836**,
+exact host `thetidewindow.com`, `Regular`, UTC **Dec 2–8: 1,260 pageviews /
+1,173 distinct pageview IDs / zero observed signup events**. UTC
+**Nov 11–Dec 8: 7,871 / 7,497 / 9**. Four Bot pageviews excluded from
+seven-day totals; Regular and IDs are not verified people or subscribers.
+Seven-day calendar-gate clicks **10 (9 IDs)**, station selections **5**,
+results **3**, ZIP uses **4**. p75 LCP **848ms (308 values)**, INP **32ms
+(78)**, CLS **0 (126)**. One exception event / one ID; capture flag missing
+on 1,125 pageviews and false on 135, so error coverage remains incomplete.
+GSC Wizard still requires a subscription; PostHog connector unavailable
+in this session. Both configured read-only fallbacks worked; neither
+restriction requires owner action for this review.
+
+**Next:** Dec 10 newsletter under the established template/send gates;
+then Newport's bounded accuracy refresh. Review the existing crawl gaps
+Dec 14; do not repeat the same inspections daily. Evidence: heartbeat
+workspace `artifacts/tidewindow-health-2026-12-09/`. No owner action needed.
+
+---
+
 ## 2026-12-09 — Sneaker-wave guide strengthened for its head-query cluster
 
 **Health (§2a, green):** today's refresh landed unaided before the session —

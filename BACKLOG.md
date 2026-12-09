@@ -978,6 +978,91 @@ with the date; add discoveries at the appropriate tier.
 
 ## P1 — content queue (one per day max; ≤5/week)
 
+<!-- heartbeat-2026-12-09-refill:start -->
+**Dec 9 heartbeat refill — five ready assignments.** Morning sneaker-wave
+work left only sea-glass and Sunset Bay, below §2a's three-item floor.
+Fresh `flywheel 28` / `queries 28` and companion query-by-page reads cover
+**Nov 10–Dec 7 inclusive Pacific dates, Web/final**: 1,888 disclosed query
+rows and 122 page rows. The three place clusters below currently appear
+mainly against regional/national king-tide pages; they are property demand,
+not exposure earned by the destination guides. Each target has a verified
+freshness/accuracy gap. Refresh the existing URL and link the regional
+high-water answer; no competing city URL or speculative title experiment.
+Small query totals do not predict a traffic gain. Thursday Dec 10's
+newsletter ritual remains first; Newport is the first editorial task after it.
+
+- [ ] **Newport / Yaquina Head — correct remaining-date and access claims.**
+      Target existing `yaquina-head-otter-rock-tide-pools-2026`.
+      Queries: `king tides newport oregon 2026` **0 clicks / 18 impressions /
+      position 7.83**; `newport king tides 2026` **0 / 7 / 5.57**;
+      `newport oregon king tides 2026` **0 / 5 / 8.80**. Selected subtotal
+      **0 / 30 / weighted position 7.47**. Query-by-page: OR king-tides
+      guide **0 / 25 / 6.84**, national **0 / 5 / 10.60**. Separate target
+      guide baseline **1 / 67 / 8.03**. Its October/November calendar
+      pointers are passed, and the closing calls Dec 21 the only remaining
+      afternoon with low water in daylight. Complete Dec 9–31 data also
+      has Dec 20 (+0.226 ft, 3:24 PM); distinguish positive lows, minus lows,
+      a selected deepest-eight table and the full remaining period.
+      Recompute the lead/FAQ and current selection from NOAA 9435380 facts;
+      preserve valid October/November rows as history. Remove the unsupported
+      claim that sunset is Otter Rock's only constraint and the tide-derived
+      return/arrival instructions. Re-fetch BLM and Oregon Parks hours,
+      holiday/closure notices and access sources; use direct official quotes
+      for any safety guidance. Posted hours, daylight and water-level
+      predictions do not establish access or time for a visit. Link current
+      December/January calendars and the Newport high-water section in
+      `king-tides-oregon-2027`; retain station-versus-shoreline limits.
+
+- [ ] **Pacific Grove / Monterey — retire the passed November run.**
+      Target existing `pacific-grove-tide-pools-2026`. Queries:
+      `king tides monterey 2026` **1 / 50 / 7.16**;
+      `monterey king tides 2026` **0 / 5 / 6.80**;
+      `king tides monterey 2026 schedule` **0 / 3 / 6.00**;
+      `king tides monterey` **0 / 5 / 1.20**. Selected subtotal
+      **1 / 63 / weighted position 6.60**. Query-by-page: CA king-tides
+      guide **1 / 52 / 6.96**, national **0 / 7 / 7.14**, November/December
+      station calendars **0 / 3 / 1.00** and **0 / 1 / 1.00**. Separate
+      destination-guide baseline **0 / 24 / 8.33**. Description/lead still
+      present Nov 22–27 as the current run and call Dec 6 the near-term
+      best. Archive that framing and recompute the remaining December
+      selection from NOAA 9413450, including explicit daylight at each low.
+      Dec 9 readiness: 11 windows overlap daylight ≥30 minutes, ten with
+      minus lows; five lows themselves occur in daylight. These are period
+      counts, not shore-access findings. Keep useful historical tables and
+      their dates. Replace the November current-calendar pointer, retain the
+      existing CA king-tides link and make its high-water scope clear beside
+      the low-water selection. Re-fetch current State Parks/CDFW sources;
+      preserve no-take and reference-station caveats. No new high-water page.
+
+- [ ] **Pillar Point / Half Moon Bay — replace the October planning lead.**
+      Target existing `pillar-point-tide-pools-2026`. Queries:
+      `king tide half moon bay 2026` **0 / 31 / 8.77**;
+      `king tides half moon bay 2026` **0 / 22 / 8.18**. Selected subtotal
+      **0 / 53 / weighted position 8.53**. Query-by-page: CA king-tides
+      guide **0 / 49 / 8.37**, national **0 / 4 / 10.50**. Separate target
+      guide baseline **0 / 2 / 14.50**; no indexing or conversion verdict
+      follows from this tiny sample. Its lead still uses Oct 15 remaining
+      counts and directs readers to October for nearer dates. Label those
+      counts as historical, add a same-day remaining-December selection from
+      NOAA 9414131, and point to December/January calendars. Dec 9 readiness:
+      11 qualifying windows, ten with minus lows; five lows themselves are
+      in daylight. Preserve the August–September history and valid table
+      rows. Add a concise Half Moon Bay king-tide pointer to the CA guide's
+      Pillar Point high-water comparison, distinguishing reference-station
+      predictions from reef conditions. Re-fetch Harbor District, CDFW and
+      County Parks sources; preserve Pillar Point/Fitzgerald differences.
+
+All three stations have complete December and January raw dates (31 each)
+and 60 highs per month, with current fact-sheet month summaries available;
+no station expansion or data-generation change is needed. Recompute from
+same-day facts at implementation, preserve titles/slugs/original dates and
+calendar gates, set `updated:` only for actual edits, and run the normal
+content build plus number/link/rendered checks. Keep the existing regional
+pages as the high-water destinations; query-by-page rows do not prove
+harmful cannibalization. Owner-held files remain excluded. Evidence:
+`/Users/vanessa/Documents/Codex/2026-08-21/re/artifacts/tidewindow-health-2026-12-09/queue-evidence.json`.
+<!-- heartbeat-2026-12-09-refill:end -->
+
 <!-- operator-2026-12-05-refill:start -->
 **Dec 5 operator refill — three ready assignments.** Evidence: fresh
 `flywheel 28` and `queries 28` reads covering **Nov 6–Dec 3 inclusive
