@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-08",
+ "generated_on": "2026-12-09",
  "source": "NOAA CO-OPS station 8413320 (Bar Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "bar-harbor-me",
@@ -430,18 +430,6 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-12-08",
-   "weekday": "Tue",
-   "low_ft": -0.064,
-   "low_time_local": "4:28 PM",
-   "window_local": "3:15 PM–5:35 PM",
-   "arrive_by_local": "3:28 PM",
-   "daylight_min": 38,
-   "score": 19,
-   "band": "Skip",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2026-12-28",
    "weekday": "Mon",
    "low_ft": 0.013,
@@ -464,6 +452,18 @@
    "score": 24,
    "band": "Skip",
    "weekend_or_holiday": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sun",
+   "low_ft": 0.287,
+   "low_time_local": "1:02 PM",
+   "window_local": "11:55 AM–2:05 PM",
+   "arrive_by_local": "12:02 PM",
+   "daylight_min": 130,
+   "score": 37,
+   "band": "Skip",
+   "weekend_or_holiday": true
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [
@@ -2020,20 +2020,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-08",
-   "weekday": "Tue",
-   "low_ft": -0.064,
-   "low_time_local": "4:28 PM",
-   "window_local": "3:15 PM–5:35 PM",
-   "arrive_by_local": "3:28 PM",
-   "daylight_min": 38,
-   "score": 19,
-   "band": "Skip",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 244,
-   "min_to_sun_edge": -35
-  },
-  {
    "date": "2026-12-22",
    "weekday": "Tue",
    "low_ft": -0.925,
@@ -2102,6 +2088,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 129,
    "min_to_sun_edge": 34
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "Mon",
+   "low_ft": 0.374,
+   "low_time_local": "2:37 PM",
+   "window_local": "1:40 PM–3:30 PM",
+   "arrive_by_local": "1:37 PM",
+   "daylight_min": 110,
+   "score": 22,
+   "band": "Skip",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 222,
+   "min_to_sun_edge": 90
   }
  ],
  "species_last60d_5km": [
@@ -2113,7 +2113,7 @@
   {
    "commonName": "Fuzzy Onchidoris",
    "scientificName": "Onchidoris muricata",
-   "count": 5
+   "count": 4
   },
   {
    "commonName": "Northern Lacuna",

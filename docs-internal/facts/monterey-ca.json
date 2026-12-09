@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-08",
+ "generated_on": "2026-12-09",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2112,11 +2112,16 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 42
+   "count": 43
   },
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
+   "count": 33
+  },
+  {
+   "commonName": "Blue Top Snail",
+   "scientificName": "Calliostoma ligatum",
    "count": 33
   },
   {
@@ -2130,34 +2135,29 @@
    "count": 31
   },
   {
-   "commonName": "Blue Top Snail",
-   "scientificName": "Calliostoma ligatum",
-   "count": 29
-  },
-  {
-   "commonName": "Opalescent Nudibranch",
-   "scientificName": "Hermissenda opalescens",
-   "count": 28
-  },
-  {
    "commonName": "East Pacific Red Octopus",
    "scientificName": "Octopus rubescens",
    "count": 25
   },
   {
-   "commonName": "Mossy Chiton",
-   "scientificName": "Mopalia muscosa",
-   "count": 24
-  },
-  {
-   "commonName": null,
-   "scientificName": "Doto urak",
-   "count": 24
-  },
-  {
    "commonName": "Black Tegula",
    "scientificName": "Tegula funebralis",
    "count": 21
+  },
+  {
+   "commonName": "White-speckled Dorid",
+   "scientificName": "Doriopsilla fulva",
+   "count": 20
+  },
+  {
+   "commonName": "Opalescent Nudibranch",
+   "scientificName": "Hermissenda opalescens",
+   "count": 20
+  },
+  {
+   "commonName": "Leafy Hornmouth",
+   "scientificName": "Ceratostoma foliatum",
+   "count": 19
   }
  ]
 }

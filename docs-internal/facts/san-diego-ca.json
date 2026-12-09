@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-08",
+ "generated_on": "2026-12-09",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -454,14 +454,14 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-12-08",
-   "weekday": "Tue",
-   "low_ft": -0.635,
-   "low_time_local": "3:11 PM",
-   "window_local": "12:50 PM–5:45 PM",
-   "arrive_by_local": "2:11 PM",
-   "daylight_min": 233,
-   "score": 59,
+   "date": "2026-12-09",
+   "weekday": "Wed",
+   "low_ft": -0.583,
+   "low_time_local": "3:45 PM",
+   "window_local": "1:25 PM–6:20 PM",
+   "arrive_by_local": "2:45 PM",
+   "daylight_min": 198,
+   "score": 58,
    "band": "Fair",
    "weekend_or_holiday": false
   }
@@ -2115,11 +2115,6 @@
    "count": 3
   },
   {
-   "commonName": "Gland Dorid",
-   "scientificName": "Polycerella glandulosa",
-   "count": 3
-  },
-  {
    "commonName": "Hooded Nudibranch",
    "scientificName": "Melibe leonina",
    "count": 2
@@ -2130,13 +2125,13 @@
    "count": 2
   },
   {
-   "commonName": "Lesser Two-spot Octopus",
-   "scientificName": "Octopus bimaculoides",
+   "commonName": "Gland Dorid",
+   "scientificName": "Polycerella glandulosa",
    "count": 2
   },
   {
-   "commonName": "File Limpet",
-   "scientificName": "Lottia limatula",
+   "commonName": "Lesser Two-spot Octopus",
+   "scientificName": "Octopus bimaculoides",
    "count": 2
   },
   {
@@ -2157,6 +2152,11 @@
   {
    "commonName": "Owl Limpet",
    "scientificName": "Lottia gigantea",
+   "count": 1
+  },
+  {
+   "commonName": "Purple-Ring Topsnail",
+   "scientificName": "Calliostoma annulatum",
    "count": 1
   }
  ]

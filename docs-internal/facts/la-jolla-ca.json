@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-08",
+ "generated_on": "2026-12-09",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -454,13 +454,13 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-12-08",
-   "weekday": "Tue",
-   "low_ft": -0.72,
-   "low_time_local": "3:11 PM",
-   "window_local": "12:40 PM–5:55 PM",
-   "arrive_by_local": "2:11 PM",
-   "daylight_min": 243,
+   "date": "2026-12-09",
+   "weekday": "Wed",
+   "low_ft": -0.679,
+   "low_time_local": "3:45 PM",
+   "window_local": "1:15 PM–6:30 PM",
+   "arrive_by_local": "2:45 PM",
+   "daylight_min": 208,
    "score": 60,
    "band": "Good",
    "weekend_or_holiday": false
@@ -2127,7 +2127,7 @@
   {
    "commonName": "Owl Limpet",
    "scientificName": "Lottia gigantea",
-   "count": 24
+   "count": 25
   },
   {
    "commonName": "Spanish Shawl",
@@ -2140,13 +2140,13 @@
    "count": 17
   },
   {
-   "commonName": "Lesser Two-spot Octopus",
-   "scientificName": "Octopus bimaculoides",
-   "count": 16
-  },
-  {
    "commonName": "California Aglaja",
    "scientificName": "Navanax inermis",
+   "count": 15
+  },
+  {
+   "commonName": "Lesser Two-spot Octopus",
+   "scientificName": "Octopus bimaculoides",
    "count": 15
   },
   {
