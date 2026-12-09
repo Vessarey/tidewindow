@@ -1062,7 +1062,22 @@ ride demonstrated demand. One article per day max still applies.
       hours facts already used by the tide-pool guide; no flood-risk
       advice beyond quoted official sources (CA King Tides Project).
 
-- [ ] **Sneaker-wave guide — win the head query it already ranks for.**
+- [x] **Sneaker-wave guide — win the head query it already ranks for.**
+      DONE 2026-12-09 (`14c95be`): definition-first bold lead, headings
+      retargeted to the cluster ("What does 'sneaker wave' mean?", "What
+      causes sneaker waves?", new "Where do sneaker waves happen?"), fifth
+      FAQ added; title/description now carry meaning+causes intent. Every
+      safety sentence quoted verbatim from the NWS sneaker-wave page,
+      re-fetched at write time (page has no seasonal claim — none added).
+      Data sections, historical table, 548/164/132 counts unchanged and
+      re-verified against the Dec 9 fact sheets; isolated build 123 tests /
+      165 URLs. Link part: OR 2027 guide (top path, 350 views/7d) now links
+      the sneaker guide with the WA guide's honest framing; WA and national
+      guides already linked it, so no edit there. Baselines for the §5
+      verdict (~100+ new impressions): Dec 5 cluster read 0 clicks / 981
+      impressions, query-by-page weighted pos 11.14; fresh 28d page read at
+      publication 5 clicks / 2,008 impressions / pos 9.6.
+      Original brief:
       Target existing `what-is-a-sneaker-wave` (updated 2026-10-22).
       Flywheel cluster, all zero clicks: `sneaker wave` **737 impressions /
       position 11.1**; `what is a sneaker wave` **84 / 11.0**;

@@ -5,6 +5,69 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-09 — Sneaker-wave guide strengthened for its head-query cluster
+
+**Health (§2a, green):** today's refresh landed unaided before the session —
+scheduled run **48194818570** (3m32s, started 00:18:26Z) pushed `215a974`
+"data: daily NOAA refresh 2026-12-09" at **00:21:52Z**; later slots
+completed as skip-if-refreshed (latest 11:33Z). No originating cron
+expression established; no slot-delay calculation; no recovery dispatch.
+No open GitHub issues. Pull used `--rebase --autostash`; all owner-held
+files (three articles, wording.test.mjs, October newsletter drafts,
+seo-refresh dirs) remain untouched and uncommitted per the hold.
+
+**One primary action (§2d/P1): sneaker-wave guide strengthening**
+(`14c95be`), the first unheld ready brief. Changes to
+`/guides/what-is-a-sneaker-wave/`: definition-first bold lead (keeps the
+548-count stat and La Push NOAA 9442396), headings retargeted to the
+flywheel cluster — "What does 'sneaker wave' mean?", "What causes sneaker
+waves?", and a new "Where do sneaker waves happen?" section — plus a fifth
+FAQ (where), and title/description rewritten to carry the meaning+causes
+intent. Every safety statement is quoted verbatim from the NWS sneaker-wave
+page, re-fetched at write time; the fetch confirmed the page carries **no
+seasonal or winter claim**, so none was added anywhere. Data sections
+untouched: historical table rows, 548 / 164 / 132 counts and the July 1–
+December 31, 2026 range re-verified against today's regenerated fact
+sheets (global.json generated_on 2026-12-09 matches all three). Link part
+of the brief: the WA 2027 and national guides already link the sneaker
+guide, so the only gap was the OR 2027 guide (top PostHog path, 350
+views/7d) — added one sentence mirroring the WA guide's honest framing
+(swell can erase a calm-water window; predictions are not observations)
+with the internal link, and bumped its `updated:`. Not a conversion
+experiment; judge on GSC position/clicks after ~100+ new impressions (§5).
+
+**Baselines recorded at publication:** Dec 5 cluster read 0 clicks / 981
+impressions at positions 8.7–13.4, query-by-page weighted position 11.14
+(all rows attributed to this page); fresh GSC 28d page read today:
+**5 clicks / 2,008 impressions / position 9.6**. Compare the page and the
+cluster after GSC lag; the title change also resets snippet presentation,
+so allow the §5 minimum sample before any verdict.
+
+**Quality gates:** isolated HEAD-plus-changes worktree build (held files
+excluded): `npm run build` green, verify-output **12 stations × 7 months /
+165 sitemap URLs**, all suites pass — **123 tests, 0 failures**. NWS
+source re-fetched 200 with verbatim quote check; both added internal links
+(/beaches/wa/la-push-wa/, /beaches/ca/san-diego-ca/) and the OR-guide link
+resolve against existing routes. Diff review: 2 content files only,
+nothing unintended, no data-json changes.
+
+**Metrics (PostHog 495836, host thetidewindow.com, 7d to Dec 9):**
+1,266 pageviews; top paths OR king tides 350, national dates 181, WA king
+tides 102, CA king tides 47, home 44, San Diego 2026-12 calendar 43,
+Seattle 2026-12 calendar 38. **0 newsletter signups in 7d**;
+station_selected 5, window_result_viewed 3. The sneaker guide is not in
+the top 15 paths — its demand is sitting in impressions, which is what
+today's action targets.
+
+**Next:** Thursday Dec 10 is the newsletter ritual (template unchanged —
+today's edits are site content only, so the standing blanket approval
+applies). Two unheld ready briefs remain (sea-glass, Sunset Bay). Dec 14
+weekly inspection + targeted crawl follow-up; Dec 27 national/OR/WA
+roll-forward + San Diego date maintenance; Dec 30 Seattle; Jan 1
+historical labels.
+
+---
+
 ## 2026-12-08 — Heartbeat: morning signup release and IndexNow follow-up verified
 
 **Coordination / decision:** morning `c2b9260` completed the regional signup
