@@ -1,19 +1,21 @@
 ---
-title: "What Is a Sneaker Wave? The Science Behind the Ocean's Quietest Trick"
-description: "What sneaker waves are, what research says about extreme run-up, and why a low-tide time or daylight window is not a wave forecast."
+title: "What Is a Sneaker Wave? Meaning, Causes, and Why Tide Tables Can't Predict Them"
+description: "Sneaker wave meaning and causes in plain terms: NWS guidance on run-up, the infragravity-wave research, and why a tide prediction is not a wave forecast."
 date: "2026-07-26"
-updated: "2026-10-22"
+updated: "2026-12-09"
 category: "tide-basics"
 tags: ["sneaker waves", "beach safety", "pacific northwest", "infragravity waves", "oregon coast", "minus tide"]
 faq:
   - q: "What is a sneaker wave?"
-    a: "A sneaker wave is an unexpectedly far-reaching surge up a beach. The National Weather Service describes potentially deadly run-up that can follow a stretch of small waves; the preceding surf does not establish how far the next surge will reach."
+    a: "A sneaker wave is a wave that runs much farther up the beach than the waves before it suggested. The National Weather Service calls sneaker waves potentially deadly and notes they can follow 10 to 20 minutes of small waves; the preceding surf does not establish how far the next surge will reach."
   - q: "What causes sneaker waves?"
     a: "A 2023 Pacific Northwest study identifies energy transfer from swell into much longer infragravity waves as a plausible mechanism for extreme run-up. It is an explanation supported by observations and modeling, not a timetable for individual waves."
   - q: "Can a low-tide window predict sneaker waves?"
     a: "No. Tidewindow calculates tide heights, below-threshold intervals and daylight overlap; it does not forecast sneaker waves. Its one-hour-before-low offset and scores do not verify wave conditions, arrival times or route access. The linked National Weather Service page provides official guidance and forecast links."
   - q: "How far up the beach can a sneaker wave reach?"
     a: "The National Weather Service describes run-up of at least 150 feet (45 meters) into dry beach. That figure is not a maximum, a recommended setback or a boundary calculated by Tidewindow."
+  - q: "Where do sneaker waves happen?"
+    a: "The National Weather Service says sneaker waves don't only occur on Northwest beaches and can be present on surf beaches around the nation. It singles out the Northwest because frigid water compounds the danger. Tidewindow's predictions cover specific NOAA stations and say nothing about wave conditions at any of them."
 sources:
   - "https://www.weather.gov/safety/sneaker-waves"
   - "https://nhess.copernicus.org/articles/23/107/2023/"
@@ -23,19 +25,23 @@ sources:
   - "https://tidesandcurrents.noaa.gov/stationhome.html?id=9442396"
 ---
 
-**A sneaker wave surges farther up a beach than the preceding surf suggests. Tide predictions do not forecast it: our July 1–December 31, 2026 data contain 548 minus tides with daylight-overlapping windows across 11 West Coast stations, including La Push (NOAA 9442396), but that count says nothing about wave risk. A low tide, daylight overlap or high Tidewindow score does not establish safe arrival or beach access.**
+**A sneaker wave is a wave that suddenly surges much farther up the beach than the surf before it, sometimes after 10 to 20 minutes of small waves. Tide predictions do not forecast it: our July 1–December 31, 2026 data contain 548 minus tides with daylight-overlapping windows across 11 West Coast stations, including La Push (NOAA 9442396), but that count says nothing about wave risk, safe arrival or beach access.**
 
-## What is a sneaker wave?
+## What does "sneaker wave" mean?
 
-The National Weather Service's [sneaker-wave page](https://www.weather.gov/safety/sneaker-waves) describes unexpectedly extensive, potentially deadly run-up. Small waves may precede it for 10–20 minutes. NWS gives an example reach of at least 150 feet (45 meters) into dry beach, not a maximum distance or a setback rule. It also describes heavy, water-soaked logs being lifted or rolled by the surge.
+The name describes the behavior: a wave that sneaks past the pattern the beach had settled into. The National Weather Service's [sneaker-wave page](https://www.weather.gov/safety/sneaker-waves) defines them as "potentially deadly waves that surge further up the beach than expected, overtaking the unaware," and notes that "there can be 10 to 20 minutes of small waves right before a sneaker wave strikes." NWS gives an example reach of at least 150 feet (45 meters) into dry beach, not a maximum distance or a setback rule. It also describes heavy, water-soaked logs being lifted or rolled by the surge.
 
 A tide table answers a different question: the predicted water level at a reference station. It does not describe the reach of an individual breaking wave.
 
-## What the research explains—and what it does not
+## What causes sneaker waves?
 
 The 2023 paper [Observations of extreme wave runup events on the US Pacific Northwest coast](https://nhess.copernicus.org/articles/23/107/2023/) examines observations and numerical simulations. Its central case is January 16, 2016, when extreme run-up occurred along roughly 1,000 kilometers of Washington, Oregon and northern California coastline within five hours.
 
 The authors identify a plausible mechanism: energy transfers from ordinary swell into much longer infragravity waves, producing an unusually large run-up response. Their observations link the event to a rapid increase in low-frequency wave energy. This helps explain the phenomenon; it does not turn a tide-table hour, a season or a count of visible breakers into a prediction of the next wave.
+
+## Where do sneaker waves happen?
+
+NWS warns that sneaker waves "don't only occur on the beaches of the Northwest" but "can be present on surf beaches around the nation." The same page singles out the Northwest anyway, because there "water temperatures are frigid" and, in its words, exposure "can cause cold water paralysis in the limbs within minutes." Our station coverage spans both framings — from [La Push](/beaches/wa/la-push-wa/) on the outer Washington coast to [San Diego](/beaches/ca/san-diego-ca/) — and at every one of them the tide prediction is a water-level forecast, not a surf report.
 
 ## Dawn tide timing is not a wave-risk forecast
 

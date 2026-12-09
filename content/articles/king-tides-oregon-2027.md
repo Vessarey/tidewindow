@@ -2,7 +2,7 @@
 title: "Oregon Coast King Tides 2026 & 2027: Official Dates, Highs and Low-Tide Windows"
 description: "Oregon king tide dates: Nov 23–27 and Dec 22–26, 2026; Jan 20–24, 2027. Compare official photo dates, NOAA high tides and daylight low-tide windows."
 date: "2026-09-02"
-updated: "2026-11-28"
+updated: "2026-12-09"
 category: "king-tides"
 gateStations: ["port-orford-or", "charleston-or", "newport-or", "garibaldi-or"]
 featuredRoundup:
@@ -153,6 +153,8 @@ These are **each station's five lowest lows whose below-+1.0-ft MLLW window over
 **Nineteen of these twenty lows occur after sunset.** The exception is Port Orford on January 21, 2027: its 5:12 PM low precedes the computed 5:16 PM sunset. Even there, the below-+1-ft window continues until 7:45 PM, so the whole window is not in daylight.
 
 Port Orford's December 24 example shows the distinction especially clearly. Its -2.21-ft low occurs at 6:14 PM, after the computed 4:48 PM sunset. The window begins at 3:40 PM and contains 69 daylight minutes earlier in the afternoon. January 21 has 152 daylight minutes and the highest score among the twenty rows shown: 76, the selection's only Great-band result. That comparison says nothing about a particular beach being open or passable.
+
+Winter lows also come with winter surf, and predictions are not observations: swell can erase a calm-water window entirely. What a sneaker wave is, and the National Weather Service's watch-the-ocean guidance, is collected in [What is a sneaker wave?](/guides/what-is-a-sneaker-wave/).
 
 For more Oregon context, see the [Oregon tide-pools guide](/guides/best-tide-pools-oregon-2026/), [Port Orford guide](/guides/port-orford-tide-pools-2026/) and [agate-hunting guide](/guides/agate-hunting-oregon-coast/). Their local context is separate from the station-level numbers above.
 
