@@ -5,6 +5,59 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-10 (Thursday) — Newsletter #22 sent (quiet week)
+
+**Health (§2a, green):** today's refresh landed unaided before the session —
+scheduled run 48444097202 (3m24s, started 00:56:15Z) pushed `0462cd7`
+"data: daily NOAA refresh 2026-12-10" at 00:59:34Z; the 04:34Z slot
+completed as skip-if-refreshed (9s). No originating cron expression
+established; no slot-delay calculation; no recovery dispatch. No open
+GitHub issues. Pull used `--rebase --autostash`; all owner-held files
+(three articles, wording.test.mjs, October newsletter drafts, seo-refresh
+dirs) remain untouched and uncommitted per the hold.
+
+**One primary action (§6 Thursday ritual): weekly send.**
+1. sync-audience: 0 added, 42 already present, 42 contacts total,
+   3 unsubscribed (left untouched), 39 subscribed.
+2. send-weekly --dry-run for Dec 10–16: a genuinely quiet week — 0
+   Good-or-better daylight windows at any of the 12 stations. Fallback
+   (established template branch, precedent issues #6 Aug 20 and #9
+   Sep 10) names the least-bad option: La Jolla (Scripps Pier),
+   Thu Dec 10, −0.56 ft at 4:19 PM, walkable 1:50 PM–7:05 PM, score
+   56/100 (Fair). Subject: "Minus Tide Alert, Dec 10-Dec 16: a quiet
+   week on the coast".
+3. Recompute-check against committed public/data-json via visitWindows:
+   14 in-range non-night windows, 0 at score ≥60; top row la-jolla-ca
+   2026-12-10 −0.563 ft / 4:19 PM / 1:50 PM–7:05 PM / 56 / Fair — every
+   rendered number matches. No new sections, tone or promotions, so the
+   2026-07-19 standing template approval applies.
+4. send-weekly --send --owner-reviewed: Broadcast
+   `02c8fa82-7b5d-4d40-a522-6de6b5310ec7` sent to 39 subscribers at
+   ~13:0xZ. Resend API still reported status "queued" minutes after
+   send (normal right after dispatch); tomorrow's run should read back
+   delivered/bounce/complaint counts as on Nov 20.
+
+No site content or code changed, so no app build was run (nothing in
+src/, content/ or scripts/ touched); the only commits are drafts + docs.
+
+**Metrics snapshot (PostHog, thetidewindow.com host, last 7 days):**
+1,261 pageviews; top paths /guides/king-tides-oregon-2027/ 351,
+/guides/king-tides-2026-2027-dates/ 174, /guides/king-tides-washington-
+2027/ 101, / 51, /guides/king-tides-california-2027/ 49. Tool events
+remain tiny: station_selected 4, window_result_viewed 4, trip_picker_run
+0. newsletter_signup 0 this week — consistent with the Dec 9 heartbeat
+read; signups stay the constraint, but per §5 no new on-page experiment
+is opened (prior variants proved unmeasurable at current traffic).
+
+**Next:** Dec 11 — read back Broadcast 02c8fa82 delivery/bounce/complaint
+counts, then Newport's bounded accuracy refresh (first unheld ready
+brief). Dec 14 crawl follow-up stays gated to the weekly sample. Keep
+Dec 27 national/OR/WA/San Diego, Dec 30 Seattle, Jan 1 historical-label
+gates. Dec 22 king-tide coverage already exists; no Exceptional window
+through Dec 23.
+
+---
+
 ## 2026-12-09 — Heartbeat: verify morning release and refill ready queue
 
 **Coordination / one primary action (§2a):** morning `14c95be` already

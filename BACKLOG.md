@@ -5,6 +5,13 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 10 — Thursday newsletter sent.** Broadcast
+      `02c8fa82-7b5d-4d40-a522-6de6b5310ec7` to 39 subscribers (42
+      contacts, 3 unsubscribed). Quiet week: 0 Good-or-better daylight
+      windows Dec 10–16; established fallback named La Jolla −0.56 ft
+      Thu Dec 10, score 56 (Fair), recompute-verified against committed
+      data. Follow-up Dec 11: read back delivered/bounce/complaint.
+
 - [x] **Dec 7 heartbeat — San Diego daylight and access accuracy.**
       Source `ca47bb5` separates daylight overlap from daylight at the low,
       corrects December's qualifying minus-window count to 16 and the season's
