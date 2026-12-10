@@ -29,6 +29,20 @@ without ever publishing a wrong number, a fake claim, or spam-pattern content.
    all by your session, counts as red. If red, fixing/recovering it is today's
    ONLY task (recover via `gh workflow run daily-refresh.yml`). Do not
    normalize lateness: log confirmed slot delays past ~3h as an incident.
+   **Live availability is a separate gate:** after the repository refresh
+   check, GET the production homepage, sitemap, one station JSON file and
+   its ICS feed; require HTTP 200 and the expected body type/content. Repeat
+   this gate immediately before any broadcast. A successful build,
+   deployment status or IndexNow response does not prove
+   the site is serving. If Vercel returns `402 DEPLOYMENT_DISABLED` or
+   another hosting error, diagnose the provider notice/account state with
+   configured read-only access and make restoration today's primary task.
+   Hold public content releases and newsletter sends while their live
+   destinations are unavailable. Do not dispatch another NOAA refresh when
+   today's data already landed. Plan upgrades, spending and hosting/domain
+   migrations require the owner's authorization; record the exact blocker
+   and recovery checks in BACKLOG/JOURNAL. This gate follows the Dec 10,
+   2026 team-quota outage, when green CI coexisted with an unavailable site.
 4. Check open GitHub issues (`gh issue list`) — a reader-reported error outranks
    everything except a broken build.
 5. Do ONE primary action from the priority queue (§2). Small side-fixes are fine.

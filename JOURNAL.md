@@ -5,6 +5,79 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-10 — Heartbeat: production outage confirmed; hosting decision needed
+
+**Primary action / blocker:** production is unavailable. At 18:16–18:20Z,
+independent HTTP and browser checks returned **402 / `DEPLOYMENT_DISABLED`**
+on the homepage, an OR guide, Finder, station JSON, ICS, sitemap and the
+exact Vercel deployment URL. Live freshness/feed comparison and application
+interaction checks are blocked by the hosting response, not data mismatch.
+Vercel's authenticated notification, sent **11:08:04Z Dec 10**, confirms
+the free `vessareys-projects` team reached **103% of its 1,000,000 CDN-request
+allowance** and was paused. It specifies a Pro upgrade or automatic unpause
+**Jan 9, 2027**. The notice timestamp is not an independently measured outage
+start. Quota is team-wide, not a count of Tidewindow visitors; the responsible
+projects/request types remain unknown. No spending, upgrade, DNS change,
+alternate-host deployment, support message or duplicate refresh attempted.
+
+**One safe operational improvement:** added an explicit live HTTP/body
+availability gate to AGENT_PLAYBOOK before releases/newsletter sends.
+Green CI and a successful historical deployment are insufficient. Recorded
+the P0 incident and exact recovery checks in BACKLOG; public releases and
+sends wait for restoration. Newport's correction and the five-item ready
+queue remain intact. No content or application code changed. The owner
+must choose a hosting remedy if service is to resume before the stated
+reset; the current no-spend instruction prevents an autonomous upgrade.
+
+**Refresh is healthy in the repository:** scheduled run **48444097202**
+started **00:56:15Z**, created `0462cd7` **00:59:34Z**, and completed its
+push **00:59:36Z**. Build verified **12 stations × seven months / 165 URLs**,
+with **123 tests / zero failures**; IndexNow **165 / HTTP 200**. All 12
+committed station files have the **00:57:15Z Dec 10** data stamp. Production
+deployment **8427716592** reported success at **01:00:38Z**, before the
+provider's pause notification. Later scheduled runs skipped successfully;
+no originating cron expression or slot-delay inference, no recovery dispatch,
+and no open GitHub issues. This does not establish current public serving.
+
+**Newsletter readback completed:** morning broadcast
+`02c8fa82-7b5d-4d40-a522-6de6b5310ec7` is **sent**, timestamp
+**13:06:13.756Z**. Resend's complete recipient-event lists at 18:17Z show
+**38 sent, 38 delivered, one suppressed, zero recorded bounces and zero
+complaints**. The morning's 39 subscribed contacts were the intended segment,
+not confirmed delivery. All five lists have `has_more=false`. Delivery
+does not imply links work: this issue's site destinations currently return
+the hosting error. No resend or audience change. Keep tomorrow's late-event
+check; today's successful email transport is separate from site availability.
+
+**Pre-outage search snapshot:** GSC configured read-only fallback,
+Web/final **Dec 2–8: 272 clicks / 11,229 impressions / position 6.92**,
+versus Nov 25–Dec 1 **401 / 18,146 / 6.44**. **Nov 11–Dec 8: 1,137 clicks**,
+versus **432** Oct 14–Nov 10. These windows predate the incident and cannot
+measure its traffic impact or the Dec 9 sneaker change. No experiment
+verdict; retain affected-surface sample floors and closed conversion holds.
+
+**Pre-outage product snapshot:** PostHog configured read-only fallback,
+project **495836**, exact host `thetidewindow.com`, `Regular`, UTC
+**Dec 3–9: 1,241 pageviews / 1,164 distinct pageview IDs / zero observed
+signup events**; UTC **Nov 12–Dec 9: 7,880 / 7,504 / 9**. Eight Bot pageviews
+excluded from seven-day totals. Calendar gate clicks **10 (9 IDs)**,
+station selections **4**, results **4**, ZIP uses **6**. p75 LCP **860ms
+(316 values)**, INP **32ms (81)**, CLS **0 (128)**. One exception event;
+capture flag absent on 1,115 pageviews and false on 126, so coverage remains
+incomplete. Regular traffic and IDs are not verified people/subscribers;
+these historical metrics do not establish that the site is healthy now.
+
+**Next:** owner hosting decision and live restoration checks first; Dec 11
+late newsletter events, Dec 14 crawl follow-up, and existing Dec 27/30/Jan 1
+content gates remain recorded. Committed data has no Exceptional window
+through Dec 24; this is a local-data finding while public access is blocked.
+All 132 held files preserved. Docs-only validation: diff review and
+`git diff --check`; no app build needed. Evidence: heartbeat workspace
+`artifacts/tidewindow-health-2026-12-10/` (HTTP probes, browser captures,
+provider-notice summary, refresh log, delivery counts and dated metrics).
+
+---
+
 ## 2026-12-10 (Thursday) — Newsletter #22 sent (quiet week)
 
 **Health (§2a, green):** today's refresh landed unaided before the session —

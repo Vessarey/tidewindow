@@ -5,12 +5,39 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [ ] **Dec 10 incident — production disabled by Vercel team quota.**
+      First independently observed at 18:16Z: homepage, guide, Finder,
+      station JSON, ICS, sitemap and the exact deployment URL all return
+      **HTTP 402 / `DEPLOYMENT_DISABLED`**. Vercel's 11:08Z notification
+      confirms the free `vessareys-projects` team used **103% of the
+      1,000,000 CDN-request allowance** and is paused. Its stated remedies
+      are a Pro upgrade or waiting until **Jan 9, 2027**. This is a team
+      request quota, not a Tidewindow visitor count; contributing projects
+      and request types have not been established. Today's NOAA data landed
+      and deployment 8427716592 previously succeeded, so rebuilding NOAA
+      or another content push is not the remedy. Owner hosting/spend
+      decision required; no plan, payment, DNS or hosting change authorized
+      by this incident. Keep public content releases and newsletter sends
+      on hold until live availability is restored. Operating documentation
+      may still be recorded. After restoration, check HTTP 200 + expected
+      bodies on the homepage, sitemap, all 12 datasets and ICS feeds, then
+      browser-test Finder and newsletter links. Investigate team usage by
+      project/request type before attributing the quota to this site.
+      AGENT_PLAYBOOK now requires live availability before sends/releases.
+      Newport remains first editorial task after this P0 is resolved.
+      Evidence: heartbeat workspace `artifacts/tidewindow-health-2026-12-10/`.
+
 - [x] **Dec 10 — Thursday newsletter sent.** Broadcast
       `02c8fa82-7b5d-4d40-a522-6de6b5310ec7` to 39 subscribers (42
       contacts, 3 unsubscribed). Quiet week: 0 Good-or-better daylight
       windows Dec 10–16; established fallback named La Jolla −0.56 ft
       Thu Dec 10, score 56 (Fair), recompute-verified against committed
-      data. Follow-up Dec 11: read back delivered/bounce/complaint.
+      data. Dec 10 18:17Z readback: status sent at 13:06:13Z;
+      **38 sent / 38 delivered / 1 suppressed / 0 recorded bounces or
+      complaints**, all recipient-event lists complete. The 39 subscribed
+      contacts were the intended segment, not 39 confirmed deliveries.
+      Site links are currently blocked by the hosting incident above.
+      No resend; retain Dec 11's late-event check.
 
 - [x] **Dec 7 heartbeat — San Diego daylight and access accuracy.**
       Source `ca47bb5` separates daylight overlap from daylight at the low,
