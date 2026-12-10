@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-09",
+ "generated_on": "2026-12-10",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -454,15 +454,15 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-12-09",
-   "weekday": "Wed",
-   "low_ft": -0.679,
-   "low_time_local": "3:45 PM",
-   "window_local": "1:15 PM–6:30 PM",
-   "arrive_by_local": "2:45 PM",
-   "daylight_min": 208,
-   "score": 60,
-   "band": "Good",
+   "date": "2026-12-10",
+   "weekday": "Thu",
+   "low_ft": -0.563,
+   "low_time_local": "4:19 PM",
+   "window_local": "1:50 PM–7:05 PM",
+   "arrive_by_local": "3:19 PM",
+   "daylight_min": 173,
+   "score": 56,
+   "band": "Fair",
    "weekend_or_holiday": false
   }
  ],
@@ -2024,20 +2024,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-09",
-   "weekday": "Wed",
-   "low_ft": -0.679,
-   "low_time_local": "3:45 PM",
-   "window_local": "1:15 PM–6:30 PM",
-   "arrive_by_local": "2:45 PM",
-   "daylight_min": 208,
-   "score": 60,
-   "band": "Good",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 235,
-   "min_to_sun_edge": 58
-  },
-  {
    "date": "2026-12-10",
    "weekday": "Thu",
    "low_ft": -0.563,
@@ -2106,13 +2092,27 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 233,
    "min_to_sun_edge": 61
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fri",
+   "low_ft": -1.715,
+   "low_time_local": "4:33 PM",
+   "window_local": "1:45 PM–7:40 PM",
+   "arrive_by_local": "3:33 PM",
+   "daylight_min": 184,
+   "score": 90,
+   "band": "Exceptional",
+   "weekend_or_holiday": true,
+   "sun_azimuth_at_low": 240,
+   "min_to_sun_edge": 16
   }
  ],
  "species_last60d_5km": [
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 52
+   "count": 55
   },
   {
    "commonName": "Hunchback Doris",
@@ -2140,9 +2140,9 @@
    "count": 17
   },
   {
-   "commonName": "California Aglaja",
-   "scientificName": "Navanax inermis",
-   "count": 15
+   "commonName": "Verrill's Two-spot Octopus",
+   "scientificName": "Octopus bimaculatus",
+   "count": 16
   },
   {
    "commonName": "Lesser Two-spot Octopus",
@@ -2150,14 +2150,14 @@
    "count": 15
   },
   {
-   "commonName": "Verrill's Two-spot Octopus",
-   "scientificName": "Octopus bimaculatus",
-   "count": 15
+   "commonName": "California Aglaja",
+   "scientificName": "Navanax inermis",
+   "count": 13
   },
   {
    "commonName": "Speckled Tegula",
    "scientificName": "Tegula gallina",
-   "count": 12
+   "count": 13
   }
  ]
 }

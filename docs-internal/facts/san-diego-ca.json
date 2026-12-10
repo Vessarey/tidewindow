@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-09",
+ "generated_on": "2026-12-10",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -454,14 +454,14 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-12-09",
-   "weekday": "Wed",
-   "low_ft": -0.583,
-   "low_time_local": "3:45 PM",
-   "window_local": "1:25 PM–6:20 PM",
-   "arrive_by_local": "2:45 PM",
-   "daylight_min": 198,
-   "score": 58,
+   "date": "2026-12-10",
+   "weekday": "Thu",
+   "low_ft": -0.456,
+   "low_time_local": "4:20 PM",
+   "window_local": "2:05 PM–6:50 PM",
+   "arrive_by_local": "3:20 PM",
+   "daylight_min": 158,
+   "score": 51,
    "band": "Fair",
    "weekend_or_holiday": false
   }
@@ -2024,20 +2024,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-09",
-   "weekday": "Wed",
-   "low_ft": -0.583,
-   "low_time_local": "3:45 PM",
-   "window_local": "1:25 PM–6:20 PM",
-   "arrive_by_local": "2:45 PM",
-   "daylight_min": 198,
-   "score": 58,
-   "band": "Fair",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 235,
-   "min_to_sun_edge": 58
-  },
-  {
    "date": "2026-12-10",
    "weekday": "Thu",
    "low_ft": -0.456,
@@ -2106,6 +2092,20 @@
    "weekend_or_holiday": true,
    "sun_azimuth_at_low": 241,
    "min_to_sun_edge": 13
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Sat",
+   "low_ft": -1.33,
+   "low_time_local": "5:22 PM",
+   "window_local": "2:50 PM–8:10 PM",
+   "arrive_by_local": "4:22 PM",
+   "daylight_min": 120,
+   "score": 73,
+   "band": "Good",
+   "weekend_or_holiday": true,
+   "sun_azimuth_at_low": 247,
+   "min_to_sun_edge": -32
   }
  ],
  "species_last60d_5km": [
@@ -2115,13 +2115,13 @@
    "count": 3
   },
   {
-   "commonName": "Hooded Nudibranch",
-   "scientificName": "Melibe leonina",
-   "count": 2
-  },
-  {
    "commonName": "Cloudy Bubble Snail",
    "scientificName": "Bulla gouldiana",
+   "count": 3
+  },
+  {
+   "commonName": "Hooded Nudibranch",
+   "scientificName": "Melibe leonina",
    "count": 2
   },
   {
@@ -2135,9 +2135,14 @@
    "count": 2
   },
   {
-   "commonName": "Pacific Oyster",
-   "scientificName": "Magallana gigas",
+   "commonName": "Bertsch's Aeolid",
+   "scientificName": "Edmundsella bertschi",
    "count": 2
+  },
+  {
+   "commonName": "Giant Keyhole Limpet",
+   "scientificName": "Megathura crenulata",
+   "count": 1
   },
   {
    "commonName": "California Aglaja",
@@ -2152,11 +2157,6 @@
   {
    "commonName": "Owl Limpet",
    "scientificName": "Lottia gigantea",
-   "count": 1
-  },
-  {
-   "commonName": "Purple-Ring Topsnail",
-   "scientificName": "Calliostoma annulatum",
    "count": 1
   }
  ]

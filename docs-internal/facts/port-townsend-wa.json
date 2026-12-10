@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-09",
+ "generated_on": "2026-12-10",
  "source": "NOAA CO-OPS station 9444900 (Port Townsend) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "port-townsend-wa",
@@ -1947,16 +1947,6 @@
  ],
  "species_last60d_5km": [
   {
-   "commonName": "Striped Dogwinkle",
-   "scientificName": "Nucella ostrina",
-   "count": 3
-  },
-  {
-   "commonName": "Mossy Chiton",
-   "scientificName": "Mopalia muscosa",
-   "count": 2
-  },
-  {
    "commonName": "Clown Dorid",
    "scientificName": "Triopha catalinae",
    "count": 1
@@ -1977,8 +1967,8 @@
    "count": 1
   },
   {
-   "commonName": "Fingered Limpet",
-   "scientificName": "Lottia digitalis",
+   "commonName": "Mossy Chiton",
+   "scientificName": "Mopalia muscosa",
    "count": 1
   },
   {
