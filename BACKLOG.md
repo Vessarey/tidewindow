@@ -35,6 +35,15 @@ with the date; add discoveries at the appropriate tier.
       restoration. PostHog shows the impact: 118–214 pageviews/day Dec
       6–9 → 46 on Dec 10, 8 by 13Z Dec 11. Dec 17 send is blocked by the
       live gate unless restored.
+      **Dec 11 heartbeat, 18:15–18:16Z:** outage unchanged across six
+      HTTP probes and browser view; no newer Vercel notice. Morning
+      IndexNow gate verified against the live 402 key response with all
+      external writes blocked: one GET, zero POSTs, 165 submissions skipped.
+      The 15:15Z cron skipped because today's refresh had already landed;
+      the next full refresh must confirm the new gate in CI. Captured
+      PostHog events are not a count of failed requests or all visitors
+      during the outage, since the error response cannot load normal
+      analytics. No new owner action beyond the existing hosting decision.
 
 - [x] **Dec 10 — Thursday newsletter sent.** Broadcast
       `02c8fa82-7b5d-4d40-a522-6de6b5310ec7` to 39 subscribers (42
@@ -46,7 +55,10 @@ with the date; add discoveries at the appropriate tier.
       complaints**, all recipient-event lists complete. The 39 subscribed
       contacts were the intended segment, not 39 confirmed deliveries.
       Site links are currently blocked by the hosting incident above.
-      No resend; retain Dec 11's late-event check.
+      **Dec 11 late-event check DONE, 18:15Z:** connected recipient tools
+      returned complete lists again: 38 sent / 38 delivered / 1 suppressed /
+      zero recorded bounces or complaints. This supersedes the morning's
+      unavailable read, without a resend, audience sync or suppression change.
 
 - [x] **Dec 7 heartbeat — San Diego daylight and access accuracy.**
       Source `ca47bb5` separates daylight overlap from daylight at the low,

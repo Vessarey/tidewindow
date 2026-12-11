@@ -5,6 +5,78 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-11 — Heartbeat: unchanged outage; late delivery check completed
+
+**Coordination / decision:** morning `bdd88c8` already implemented the
+IndexNow availability gate. No duplicate mitigation, public content edit,
+send, recovery dispatch or hosting change. Completed the morning's missing
+newsletter recipient-event read and independently checked the new gate;
+only this journal and handoff completion changed. The previously reported
+owner hosting decision remains outstanding, with no new action to request.
+
+**Live / release boundary:** at 18:15–18:16Z, homepage, sitemap, Newport
+JSON/ICS, Finder and the IndexNow key file all returned **402 /
+`DEPLOYMENT_DISABLED`**. Browser screenshot confirms the paused-deployment
+page. Public freshness and interactive health cannot be verified through
+that error response. Gmail returned no newer Vercel notice than Dec 10's
+11:08Z pause. The notice's Jan 9 reset/upgrade alternatives remain the
+last provider guidance; no plan change or dashboard access inferred.
+
+**Refresh / morning mitigation:** unaided scheduled run **48679970897**
+started **00:15:40Z**, created `ac21727` **00:19:18Z** and completed its
+push **00:19:21Z**. CI verified **12 stations × seven months / 165 URLs**,
+**123 tests / zero failures**. All 12 committed files have the Dec 11
+**00:16:44Z** data stamp. IndexNow submitted **165 / HTTP 200** in that
+run, BEFORE the morning gate; API acceptance does not prove crawl/indexing
+or public availability. The 15:15Z scheduled run skipped with today's
+refresh present and therefore did not exercise the new gate. Read-only
+heartbeat execution of the current script, with external writes disabled,
+made one GET to the live key file (402), skipped all 165 submissions and
+exited successfully; zero POSTs. Verify the first full scheduled run after
+the change next. No originating cron expression or slot-delay inference.
+No open GitHub issues and no repeat app build for these documentation edits.
+
+**Newsletter follow-up now complete:** broadcast
+`02c8fa82-7b5d-4d40-a522-6de6b5310ec7` remains sent at **13:06:13Z Dec 10**.
+Connected recipient-event tools at **18:15Z Dec 11** return **38 sent /
+38 delivered / one suppressed / zero recorded bounces or complaints**,
+all five lists complete (`has_more=false`). This replaces the morning's
+unavailable check and confirms unchanged counts, not restored site links.
+No recipient data saved in repository records; no resend or audience change.
+
+**Search:** GSC read-only fallback, Web/final **Dec 3–9: 290 clicks /
+11,634 impressions / position 6.91**, versus Nov 26–Dec 2 **350 /
+15,526 / 6.71**. **Nov 12–Dec 9: 1,157 clicks**, versus **450**
+Oct 15–Nov 11. These periods end before the hosting outage. No outage
+effect or Dec 9 sneaker-edit verdict; keep sample floors and closed
+conversion experiments intact.
+
+**Product analytics:** PostHog read-only fallback, project **495836**,
+exact host `thetidewindow.com`, `Regular`, UTC **Dec 4–10: 1,158 pageviews /
+1,089 distinct pageview IDs / zero observed signup events**; UTC
+**Nov 13–Dec 10: 7,796 / 7,432 / 8**. Ten Bot pageviews excluded from
+seven-day counts. Calendar-gate clicks **8 (7 IDs)**; station selections,
+results and ZIP uses **2 each**. p75 LCP **800ms (282 values)**, INP
+**32ms (75)**, CLS **0 (111)** reflect captured sessions, not current site
+availability. One exception event; capture flags missing on 1,040 pageviews
+and false on 118. Captured events during the outage cannot establish all
+visitors, failed requests or a zero-traffic conclusion: the 402 page does
+not load normal site analytics. Regular classification and IDs are not
+verified people/subscribers. Full dated results retained in the evidence.
+
+**Time gates / next:** the Dec 17 send remains blocked unless live
+availability returns; Dec 14 crawl follow-up waits for restoration. The
+14-day local-data horizon now includes La Jolla's **Dec 25 score-90**
+window, already documented in its guide (NOAA 9410230, not Cabrillo's
+9410170). This is a prediction ranking, not holiday access confirmation;
+Cabrillo's separate Christmas closure still applies. Existing Dec 27/30
+and Jan 1 maintenance gates and Newport-first editorial queue retained.
+Recheck hosting and the first full refresh's IndexNow gate next run.
+All 132 held files preserved. Evidence: heartbeat workspace
+`artifacts/tidewindow-health-2026-12-11/`.
+
+---
+
 ## 2026-12-11 — Outage persists; IndexNow gated on live availability
 
 **Health (§2a, green in-repo):** today's refresh landed unaided — scheduled
