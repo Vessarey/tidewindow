@@ -15,6 +15,16 @@ const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 const sitemap = fs.readFileSync(path.join(ROOT, "out", "sitemap.xml"), "utf8");
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 
+// Live-availability gate (added 2026-12-11, during the Vercel quota pause):
+// submitting URLs while the site serves errors invites crawlers to fetch
+// pages that cannot return 200, and IndexNow cannot validate a key file it
+// cannot fetch. Skip (exit 0) unless the live key file serves our key.
+const liveCheck = await fetch(KEY_LOCATION).catch((err) => ({ ok: false, status: `fetch error: ${err.message}` }));
+if (!liveCheck.ok || (await liveCheck.text().catch(() => "")).trim() !== KEY) {
+  console.log(`IndexNow: site unavailable (key file ${KEY_LOCATION} HTTP ${liveCheck.status}) — skipping submission of ${urls.length} URLs.`);
+  process.exit(0);
+}
+
 const res = await fetch("https://api.indexnow.org/indexnow", {
   method: "POST",
   headers: { "Content-Type": "application/json; charset=utf-8" },

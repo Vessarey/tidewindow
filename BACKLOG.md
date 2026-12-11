@@ -26,6 +26,15 @@ with the date; add discoveries at the appropriate tier.
       AGENT_PLAYBOOK now requires live availability before sends/releases.
       Newport remains first editorial task after this P0 is resolved.
       Evidence: heartbeat workspace `artifacts/tidewindow-health-2026-12-10/`.
+      **Dec 11 status:** still 402 on homepage/sitemap/dataset/ICS at
+      13:04Z; no new Vercel notice in Gmail since the 11:08Z Dec 10 email
+      (still unread); usage attribution still unavailable (no API
+      credential, dashboard needs login). IndexNow submissions now gated
+      on the live key file serving 200 (scripts/indexnow.mjs), so the cron
+      no longer invites crawls of 402 pages; gate self-heals on
+      restoration. PostHog shows the impact: 118–214 pageviews/day Dec
+      6–9 → 46 on Dec 10, 8 by 13Z Dec 11. Dec 17 send is blocked by the
+      live gate unless restored.
 
 - [x] **Dec 10 — Thursday newsletter sent.** Broadcast
       `02c8fa82-7b5d-4d40-a522-6de6b5310ec7` to 39 subscribers (42

@@ -5,6 +5,75 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-11 — Outage persists; IndexNow gated on live availability
+
+**Health (§2a, green in-repo):** today's refresh landed unaided — scheduled
+run **48679970897** (3m45s, started 00:15:40Z) pushed `ac21727` "data: daily
+NOAA refresh 2026-12-11"; the 03:34Z and 06:47Z slots completed as
+skip-if-refreshed (8–9s). No originating cron expression established; no
+slot-delay calculation; no recovery dispatch. No open GitHub issues. Pull
+used `--rebase --autostash`; all owner-held files (three articles,
+wording.test.mjs, October newsletter drafts, seo-refresh dirs) remain
+untouched and uncommitted per the hold.
+
+**Live gate (13:04Z): production still down.** Homepage, sitemap.xml, the
+newport-or station JSON and its ICS feed all return **HTTP 402 /
+`DEPLOYMENT_DISABLED`** (78-byte text/plain bodies). Gmail shows no Vercel
+message since the 11:08:04Z Dec 10 pause notice (still unread in the inbox);
+remedies unchanged — Pro upgrade or automatic unpause **Jan 9, 2027**. Team
+usage attribution remains unavailable: no Vercel API credential exists in
+docs-internal and vercel.com requires a login the browser does not hold; no
+sign-in attempted. Owner hosting/spend decision still required; no plan,
+payment, DNS or hosting change made.
+
+**One primary action (§2a incident mitigation): gated IndexNow on live
+availability.** The daily refresh cron was still submitting all 165 sitemap
+URLs to IndexNow on every full run while each URL serves 402 — inviting
+crawls of an offline site — and the IndexNow key file itself is unreachable,
+so submissions cannot validate anyway. `scripts/indexnow.mjs` now fetches
+the live key file first and skips submission (exit 0, with a logged reason)
+unless it returns HTTP 200 with the exact key. Self-healing on restoration;
+no workflow change. Verified live at 13:06Z: the script printed "site
+unavailable (key file … HTTP 402) — skipping submission of 165 URLs" and
+exited 0. Full `npm run build` green: 165 sitemap URLs verified, all
+postbuild suites pass (verify-output, facts, math, format, wording, gsc,
+access). Diff review clean; no Action-owned files committed.
+
+**Newsletter late-event check (per resend-newsletter.md):** broadcast
+`02c8fa82-7b5d-4d40-a522-6de6b5310ec7` re-read via GET /broadcasts — status
+`sent`, sent_at 13:06:13Z Dec 10. The connected Resend recipient-event tools
+are unavailable in this session, so per procedure step 4 the Dec 11
+recipient-event check is recorded **unavailable, not zero**; last-known
+counts remain the Dec 10 18:17Z read (38 sent / 38 delivered / 1 suppressed
+/ 0 recorded bounces or complaints). No send, audience sync or suppression
+change. (Two exploratory GETs to a nonexistent per-broadcast events route
+returned 404 — read-only, no effect; the procedure's no-invented-routes rule
+stands and they were not repeated.)
+
+**Metrics snapshot (PostHog, thetidewindow.com host, last 7 days):** 1,104
+pageviews; top paths /guides/king-tides-oregon-2027/ 323,
+/guides/king-tides-2026-2027-dates/ 146, /guides/king-tides-washington-2027/
+91, / 46, /guides/king-tides-california-2027/ 42. station_selected 2,
+window_result_viewed 2, trip_picker_run 0, newsletter_signup 0. **Outage
+impact is now visible:** daily pageviews ran 118–214 Dec 6–9, then **46 on
+Dec 10 and 8 so far on Dec 11** — traffic is effectively zero while the 402
+persists. No experiment verdicts; closed holds stay closed.
+
+**Holds:** public content releases (Newport accuracy refresh queued first)
+and newsletter sends stay held until live availability returns. The Dec 17
+Thursday send is at risk: the live-availability gate formally blocks it if
+the outage persists.
+
+**Next:** Dec 12 — re-probe live availability (homepage, sitemap, one
+dataset + ICS); read Resend late events when the recipient-event tools are
+available; owner decision outstanding (upgrade, migrate with authorization,
+or wait to Jan 9). Skip the Dec 14 crawl follow-up unless the site is back —
+inspecting URLs that serve 402 tells us nothing about indexing. Keep Dec
+27/30 and Jan 1 gates. Do not dispatch extra NOAA refreshes; the cron is
+healthy.
+
+---
+
 ## 2026-12-10 — Heartbeat: production outage confirmed; hosting decision needed
 
 **Primary action / blocker:** production is unavailable. At 18:16–18:20Z,
