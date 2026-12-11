@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-10",
+ "generated_on": "2026-12-11",
  "source": "NOAA CO-OPS station 9431647 (Port Orford) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "port-orford-or",
@@ -415,18 +415,6 @@
    "daylight_min": 187,
    "score": 62,
    "band": "Good",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Wed",
-   "low_ft": -0.727,
-   "low_time_local": "6:17 PM",
-   "window_local": "4:10 PM–8:25 PM",
-   "arrive_by_local": "5:17 PM",
-   "daylight_min": 34,
-   "score": 33,
-   "band": "Skip",
    "weekend_or_holiday": false
   },
   {

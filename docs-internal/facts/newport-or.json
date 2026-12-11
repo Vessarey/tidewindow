@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-10",
+ "generated_on": "2026-12-11",
  "source": "NOAA CO-OPS station 9435380 (South Beach) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "newport-or",
@@ -2058,33 +2058,28 @@
  ],
  "species_last60d_5km": [
   {
-   "commonName": "Northern Leopard Dorid",
-   "scientificName": "Diaulula odonoghuei",
-   "count": 108
-  },
-  {
    "commonName": "Horned Nudibranch",
    "scientificName": "Hermissenda crassicornis",
+   "count": 107
+  },
+  {
+   "commonName": "Northern Leopard Dorid",
+   "scientificName": "Diaulula odonoghuei",
    "count": 105
   },
   {
    "commonName": "White-and-orange-tipped Nudibranch",
    "scientificName": "Antiopella fusca",
-   "count": 72
+   "count": 68
   },
   {
    "commonName": "Steinberg's Corambe",
    "scientificName": "Corambe steinbergae",
-   "count": 59
+   "count": 58
   },
   {
    "commonName": "White-lined Dirona",
    "scientificName": "Dirona albolineata",
-   "count": 53
-  },
-  {
-   "commonName": "Branched Dendronotid",
-   "scientificName": "Dendronotus venustus",
    "count": 53
   },
   {
@@ -2093,9 +2088,14 @@
    "count": 51
   },
   {
+   "commonName": "Branched Dendronotid",
+   "scientificName": "Dendronotus venustus",
+   "count": 48
+  },
+  {
    "commonName": null,
    "scientificName": "Coryphella longicaudata",
-   "count": 50
+   "count": 48
   },
   {
    "commonName": "Fuzzy Onchidoris",

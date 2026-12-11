@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-10",
+ "generated_on": "2026-12-11",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -442,18 +442,6 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-09",
-   "weekday": "Wed",
-   "low_ft": -0.645,
-   "low_time_local": "5:11 PM",
-   "window_local": "2:40 PM–7:55 PM",
-   "arrive_by_local": "4:11 PM",
-   "daylight_min": 132,
-   "score": 50,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2026-12-10",
    "weekday": "Thu",
    "low_ft": -0.576,
@@ -463,6 +451,18 @@
    "daylight_min": 97,
    "score": 43,
    "band": "Fair",
+   "weekend_or_holiday": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fri",
+   "low_ft": -0.458,
+   "low_time_local": "6:24 PM",
+   "window_local": "3:55 PM–9:05 PM",
+   "arrive_by_local": "5:24 PM",
+   "daylight_min": 57,
+   "score": 39,
+   "band": "Skip",
    "weekend_or_holiday": false
   }
  ],
@@ -2024,20 +2024,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-09",
-   "weekday": "Wed",
-   "low_ft": -0.645,
-   "low_time_local": "5:11 PM",
-   "window_local": "2:40 PM–7:55 PM",
-   "arrive_by_local": "4:11 PM",
-   "daylight_min": 132,
-   "score": 50,
-   "band": "Fair",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 245,
-   "min_to_sun_edge": -19
-  },
-  {
    "date": "2026-12-10",
    "weekday": "Thu",
    "low_ft": -0.576,
@@ -2106,6 +2092,20 @@
    "weekend_or_holiday": true,
    "sun_azimuth_at_low": 249,
    "min_to_sun_edge": -55
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tue",
+   "low_ft": -0.604,
+   "low_time_local": "3:45 PM",
+   "window_local": "1:15 PM–6:30 PM",
+   "arrive_by_local": "2:45 PM",
+   "daylight_min": 231,
+   "score": 57,
+   "band": "Fair",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 229,
+   "min_to_sun_edge": 81
   }
  ],
  "species_last60d_5km": [
@@ -2140,13 +2140,13 @@
    "count": 25
   },
   {
-   "commonName": "Black Tegula",
-   "scientificName": "Tegula funebralis",
-   "count": 21
-  },
-  {
    "commonName": "Leafy Hornmouth",
    "scientificName": "Ceratostoma foliatum",
+   "count": 20
+  },
+  {
+   "commonName": "Black Tegula",
+   "scientificName": "Tegula funebralis",
    "count": 20
   },
   {
@@ -2155,9 +2155,9 @@
    "count": 20
   },
   {
-   "commonName": "Opalescent Nudibranch",
-   "scientificName": "Hermissenda opalescens",
-   "count": 20
+   "commonName": "Mossy Chiton",
+   "scientificName": "Mopalia muscosa",
+   "count": 19
   }
  ]
 }

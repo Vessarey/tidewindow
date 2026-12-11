@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-10",
+ "generated_on": "2026-12-11",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -442,18 +442,6 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-09",
-   "weekday": "Wed",
-   "low_ft": -0.753,
-   "low_time_local": "5:15 PM",
-   "window_local": "2:40 PM–8:10 PM",
-   "arrive_by_local": "4:15 PM",
-   "daylight_min": 132,
-   "score": 52,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2026-12-10",
    "weekday": "Thu",
    "low_ft": -0.64,
@@ -463,6 +451,18 @@
    "daylight_min": 92,
    "score": 43,
    "band": "Fair",
+   "weekend_or_holiday": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fri",
+   "low_ft": -0.472,
+   "low_time_local": "6:28 PM",
+   "window_local": "4:00 PM–9:15 PM",
+   "arrive_by_local": "5:28 PM",
+   "daylight_min": 52,
+   "score": 38,
+   "band": "Skip",
    "weekend_or_holiday": false
   }
  ],
@@ -2024,20 +2024,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-09",
-   "weekday": "Wed",
-   "low_ft": -0.753,
-   "low_time_local": "5:15 PM",
-   "window_local": "2:40 PM–8:10 PM",
-   "arrive_by_local": "4:15 PM",
-   "daylight_min": 132,
-   "score": 52,
-   "band": "Fair",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 245,
-   "min_to_sun_edge": -23
-  },
-  {
    "date": "2026-12-10",
    "weekday": "Thu",
    "low_ft": -0.64,
@@ -2106,6 +2092,20 @@
    "weekend_or_holiday": true,
    "sun_azimuth_at_low": 249,
    "min_to_sun_edge": -60
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tue",
+   "low_ft": -0.582,
+   "low_time_local": "3:46 PM",
+   "window_local": "1:20 PM–6:30 PM",
+   "arrive_by_local": "2:46 PM",
+   "daylight_min": 226,
+   "score": 57,
+   "band": "Fair",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 229,
+   "min_to_sun_edge": 80
   }
  ],
  "species_last60d_5km": [
@@ -2117,22 +2117,22 @@
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 115
+   "count": 117
   },
   {
    "commonName": "Spotted Dorid",
    "scientificName": "Triopha maculata",
-   "count": 97
+   "count": 96
   },
   {
    "commonName": "Monterey Dorid",
    "scientificName": "Doris montereyensis",
-   "count": 85
+   "count": 84
   },
   {
    "commonName": "Opalescent Nudibranch",
    "scientificName": "Hermissenda opalescens",
-   "count": 66
+   "count": 59
   },
   {
    "commonName": "Hilton's Aeolid",
