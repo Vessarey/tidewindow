@@ -44,6 +44,12 @@ with the date; add discoveries at the appropriate tier.
       PostHog events are not a count of failed requests or all visitors
       during the outage, since the error response cannot load normal
       analytics. No new owner action beyond the existing hosting decision.
+      **Dec 12 heartbeat:** first full scheduled refresh after the gate
+      (`48906645132`, `a1235b1`) confirmed the key-file HTTP 402 and skipped
+      all 165 IndexNow submissions in CI; this follow-up is complete.
+      Six HTTP probes and the browser still show the hosting pause at
+      18:15Z, with no newer provider notice. Continue the existing release
+      and send holds; no additional owner decision or mitigation needed.
 
 - [x] **Dec 10 — Thursday newsletter sent.** Broadcast
       `02c8fa82-7b5d-4d40-a522-6de6b5310ec7` to 39 subscribers (42

@@ -5,6 +5,69 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-12 — Heartbeat: IndexNow gate confirmed in scheduled CI; outage unchanged
+
+**Coordination / action:** pulled `a1235b1`, today's only new commit;
+the last operator changes were yesterday's IndexNow gate and delivery
+follow-up. Closed the outstanding check of the first full scheduled
+refresh after that gate. No additional code/content change justified
+while the known hosting incident blocks public serving. Updated only
+this journal and the backlog handoff; all 132 held files preserved.
+
+**Refresh verified:** scheduled run **48906645132** started
+**00:33:36Z**, created `a1235b1` at **00:37:03Z** and completed its push
+at **00:37:05Z**. CI verified **12 stations × seven months / 165 sitemap
+URLs**, **123 tests / zero failures**. All 12 committed station datasets
+carry **2026-12-12T00:34:34Z**. At **00:37:03Z**, the new gate observed
+the live key file's **HTTP 402** and skipped all **165** IndexNow URLs.
+This is the requested scheduled-CI confirmation, not merely a successful
+skip-if-refreshed run. The latest run **49003553659**, started 17:24Z,
+correctly skipped because today's refresh was already on main. No
+originating cron expression established, no inferred slot delay, no
+recovery dispatch; no open GitHub issues.
+
+**Live blocker unchanged:** six independent GETs at **18:15Z** returned
+**402 / `DEPLOYMENT_DISABLED`** for homepage, sitemap, Newport JSON/ICS,
+Finder and the IndexNow key. Browser HTTP status and screenshot agree:
+the paused-deployment page blocks freshness comparison and interaction
+testing. Gmail has no newer Vercel message than the Dec 10 11:08Z notice.
+The previously reported owner hosting decision remains outstanding;
+Jan 9 reset/upgrade is the last provider guidance, not a new account
+verification. No new action to request or repeat notification warranted.
+
+**Search:** configured read-only GSC, Web/final **Dec 4–10: 324 clicks /
+12,300 impressions / position 6.86**, versus Nov 27–Dec 3 **309 /
+13,354 / 6.81**. **Nov 13–Dec 10: 1,197 clicks**, versus **457**
+Oct 16–Nov 12. The newest date, Dec 10, has **55 clicks / 1,957
+impressions**; these lagged aggregates do not establish current serving
+or isolate outage effects. No causal verdict on the Dec 9 content edit.
+
+**Product analytics:** configured read-only PostHog, project **495836**,
+exact host `thetidewindow.com`, `Regular`, UTC **Dec 5–11: 1,014
+pageviews / 950 distinct pageview IDs / zero observed signup events**;
+UTC **Nov 14–Dec 11: 7,601 / 7,255 / eight**. Ten Bot pageviews excluded
+from seven-day totals. Calendar-gate clicks **8 (7 IDs)**; station
+selections, results and ZIP uses **2 each**. Seven-day p75 LCP **756ms
+(234 values)**, INP **40ms (61)**, CLS **0 (80)** describe captured
+sessions, not today's availability. One exception event; capture flag
+missing on **904** pageviews and false on **110**. The hosting error
+cannot load normal site analytics, so captured events cannot count all
+outage visitors or failed requests. IDs and Regular are not verified
+people; closed conversion experiments and sample floors remain intact.
+
+**Next / time gates:** restore hosting and pass the documented HTTP/body
+and browser recovery checks first. The Dec 14 crawl follow-up waits for
+restoration; Dec 17 sending remains blocked. Dec 11's completed late
+newsletter check needs no duplicate send or audience action. The local
+14-day horizon through Dec 26 still has one Exceptional window, La Jolla
+Dec 25 score 90, already covered; this ranking does not confirm access.
+Retain Newport-first editorial work and Dec 27/30/Jan 1 maintenance gates.
+Documentation validation: diff review and `git diff --check`; no repeat
+app build. Evidence: heartbeat workspace
+`artifacts/tidewindow-health-2026-12-12/`.
+
+---
+
 ## 2026-12-11 — Heartbeat: unchanged outage; late delivery check completed
 
 **Coordination / decision:** morning `bdd88c8` already implemented the
