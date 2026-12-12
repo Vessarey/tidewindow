@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-11",
+ "generated_on": "2026-12-12",
  "source": "NOAA CO-OPS station 9442396 (La Push, Quillayute River) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-push-wa",
@@ -2059,11 +2059,6 @@
   {
    "commonName": "California Mussel",
    "scientificName": "Mytilus californianus",
-   "count": 1
-  },
-  {
-   "commonName": "Northwest Ugly Clam",
-   "scientificName": "Entodesma navicula",
    "count": 1
   }
  ]

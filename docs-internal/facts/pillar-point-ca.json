@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-11",
+ "generated_on": "2026-12-12",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -442,18 +442,6 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-10",
-   "weekday": "Thu",
-   "low_ft": -0.64,
-   "low_time_local": "5:52 PM",
-   "window_local": "3:20 PM–8:40 PM",
-   "arrive_by_local": "4:52 PM",
-   "daylight_min": 92,
-   "score": 43,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2026-12-11",
    "weekday": "Fri",
    "low_ft": -0.472,
@@ -464,6 +452,18 @@
    "score": 38,
    "band": "Skip",
    "weekend_or_holiday": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sun",
+   "low_ft": -0.336,
+   "low_time_local": "1:59 PM",
+   "window_local": "11:45 AM–4:30 PM",
+   "arrive_by_local": "12:59 PM",
+   "daylight_min": 285,
+   "score": 62,
+   "band": "Good",
+   "weekend_or_holiday": true
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [
@@ -2024,20 +2024,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-10",
-   "weekday": "Thu",
-   "low_ft": -0.64,
-   "low_time_local": "5:52 PM",
-   "window_local": "3:20 PM–8:40 PM",
-   "arrive_by_local": "4:52 PM",
-   "daylight_min": 92,
-   "score": 43,
-   "band": "Fair",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 250,
-   "min_to_sun_edge": -60
-  },
-  {
    "date": "2026-12-22",
    "weekday": "Tue",
    "low_ft": -1.562,
@@ -2106,13 +2092,27 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 229,
    "min_to_sun_edge": 80
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Wed",
+   "low_ft": -0.646,
+   "low_time_local": "4:22 PM",
+   "window_local": "1:55 PM–7:05 PM",
+   "arrive_by_local": "3:22 PM",
+   "daylight_min": 192,
+   "score": 58,
+   "band": "Fair",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 235,
+   "min_to_sun_edge": 45
   }
  ],
  "species_last60d_5km": [
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 157
+   "count": 158
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
@@ -2137,7 +2137,7 @@
   {
    "commonName": "Hilton's Aeolid",
    "scientificName": "Phidiana hiltoni",
-   "count": 54
+   "count": 56
   },
   {
    "commonName": "San Diego Dorid",
@@ -2147,7 +2147,7 @@
   {
    "commonName": "Mossy Chiton",
    "scientificName": "Mopalia muscosa",
-   "count": 31
+   "count": 29
   },
   {
    "commonName": "Noble Dorid",
