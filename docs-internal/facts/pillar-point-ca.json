@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-12",
+ "generated_on": "2026-12-13",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -442,18 +442,6 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fri",
-   "low_ft": -0.472,
-   "low_time_local": "6:28 PM",
-   "window_local": "4:00 PM–9:15 PM",
-   "arrive_by_local": "5:28 PM",
-   "daylight_min": 52,
-   "score": 38,
-   "band": "Skip",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2026-12-20",
    "weekday": "Sun",
    "low_ft": -0.336,
@@ -463,6 +451,18 @@
    "daylight_min": 285,
    "score": 62,
    "band": "Good",
+   "weekend_or_holiday": true
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Sat",
+   "low_ft": 0.471,
+   "low_time_local": "1:08 PM",
+   "window_local": "11:40 AM–2:50 PM",
+   "arrive_by_local": "12:08 PM",
+   "daylight_min": 190,
+   "score": 46,
+   "band": "Fair",
    "weekend_or_holiday": true
   }
  ],
@@ -2112,17 +2112,17 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 158
+   "count": 161
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 117
+   "count": 119
   },
   {
    "commonName": "Spotted Dorid",
    "scientificName": "Triopha maculata",
-   "count": 96
+   "count": 98
   },
   {
    "commonName": "Monterey Dorid",
@@ -2137,7 +2137,7 @@
   {
    "commonName": "Hilton's Aeolid",
    "scientificName": "Phidiana hiltoni",
-   "count": 56
+   "count": 57
   },
   {
    "commonName": "San Diego Dorid",
@@ -2147,7 +2147,7 @@
   {
    "commonName": "Mossy Chiton",
    "scientificName": "Mopalia muscosa",
-   "count": 29
+   "count": 30
   },
   {
    "commonName": "Noble Dorid",

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-12",
+ "generated_on": "2026-12-13",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -454,16 +454,16 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fri",
-   "low_ft": -0.388,
-   "low_time_local": "4:55 PM",
-   "window_local": "2:30 PM–7:35 PM",
-   "arrive_by_local": "3:55 PM",
-   "daylight_min": 133,
-   "score": 51,
-   "band": "Fair",
-   "weekend_or_holiday": false
+   "date": "2026-12-20",
+   "weekday": "Sun",
+   "low_ft": -0.225,
+   "low_time_local": "12:48 PM",
+   "window_local": "10:35 AM–3:15 PM",
+   "arrive_by_local": "11:48 AM",
+   "daylight_min": 280,
+   "score": 61,
+   "band": "Good",
+   "weekend_or_holiday": true
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [
@@ -2024,34 +2024,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-11",
-   "weekday": "Fri",
-   "low_ft": -0.388,
-   "low_time_local": "4:55 PM",
-   "window_local": "2:30 PM–7:35 PM",
-   "arrive_by_local": "3:55 PM",
-   "daylight_min": 133,
-   "score": 51,
-   "band": "Fair",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 244,
-   "min_to_sun_edge": -12
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Sat",
-   "low_ft": -0.166,
-   "low_time_local": "5:32 PM",
-   "window_local": "3:15 PM–8:05 PM",
-   "arrive_by_local": "4:32 PM",
-   "daylight_min": 88,
-   "score": 44,
-   "band": "Fair",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 249,
-   "min_to_sun_edge": -49
-  },
-  {
    "date": "2026-12-13",
    "weekday": "Sun",
    "low_ft": 0.092,
@@ -2106,13 +2078,41 @@
    "weekend_or_holiday": true,
    "sun_azimuth_at_low": 246,
    "min_to_sun_edge": -28
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Sun",
+   "low_ft": -0.818,
+   "low_time_local": "6:04 PM",
+   "window_local": "3:35 PM–8:45 PM",
+   "arrive_by_local": "5:04 PM",
+   "daylight_min": 75,
+   "score": 55,
+   "band": "Fair",
+   "weekend_or_holiday": true,
+   "sun_azimuth_at_low": 252,
+   "min_to_sun_edge": -74
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Thu",
+   "low_ft": -0.782,
+   "low_time_local": "3:29 PM",
+   "window_local": "12:55 PM–6:15 PM",
+   "arrive_by_local": "2:29 PM",
+   "daylight_min": 243,
+   "score": 62,
+   "band": "Good",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 230,
+   "min_to_sun_edge": 89
   }
  ],
  "species_last60d_5km": [
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 60
+   "count": 62
   },
   {
    "commonName": "Yellow Umbrella Slug",
@@ -2140,14 +2140,14 @@
    "count": 18
   },
   {
-   "commonName": "Verrill's Two-spot Octopus",
-   "scientificName": "Octopus bimaculatus",
+   "commonName": "Lesser Two-spot Octopus",
+   "scientificName": "Octopus bimaculoides",
    "count": 16
   },
   {
-   "commonName": "Lesser Two-spot Octopus",
-   "scientificName": "Octopus bimaculoides",
-   "count": 15
+   "commonName": "Verrill's Two-spot Octopus",
+   "scientificName": "Octopus bimaculatus",
+   "count": 16
   },
   {
    "commonName": "California Aglaja",

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-12",
+ "generated_on": "2026-12-13",
  "source": "NOAA CO-OPS station 9437540 (Garibaldi) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "garibaldi-or",
@@ -2045,6 +2045,11 @@
   }
  ],
  "species_last60d_5km": [
+  {
+   "commonName": "Northern Leopard Dorid",
+   "scientificName": "Diaulula odonoghuei",
+   "count": 2
+  },
   {
    "commonName": "Horned Nudibranch",
    "scientificName": "Hermissenda crassicornis",

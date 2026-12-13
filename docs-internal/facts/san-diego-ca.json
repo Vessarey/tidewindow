@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-12",
+ "generated_on": "2026-12-13",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -454,16 +454,16 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fri",
-   "low_ft": -0.275,
-   "low_time_local": "4:57 PM",
-   "window_local": "2:45 PM–7:20 PM",
-   "arrive_by_local": "3:57 PM",
-   "daylight_min": 118,
-   "score": 46,
-   "band": "Fair",
-   "weekend_or_holiday": false
+   "date": "2026-12-20",
+   "weekday": "Sun",
+   "low_ft": -0.194,
+   "low_time_local": "12:49 PM",
+   "window_local": "10:45 AM–3:05 PM",
+   "arrive_by_local": "11:49 AM",
+   "daylight_min": 260,
+   "score": 60,
+   "band": "Good",
+   "weekend_or_holiday": true
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [
@@ -2024,34 +2024,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-11",
-   "weekday": "Fri",
-   "low_ft": -0.275,
-   "low_time_local": "4:57 PM",
-   "window_local": "2:45 PM–7:20 PM",
-   "arrive_by_local": "3:57 PM",
-   "daylight_min": 118,
-   "score": 46,
-   "band": "Fair",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 245,
-   "min_to_sun_edge": -14
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Sat",
-   "low_ft": -0.05,
-   "low_time_local": "5:34 PM",
-   "window_local": "3:30 PM–7:45 PM",
-   "arrive_by_local": "4:34 PM",
-   "daylight_min": 73,
-   "score": 39,
-   "band": "Skip",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 249,
-   "min_to_sun_edge": -51
-  },
-  {
    "date": "2026-12-24",
    "weekday": "Thu",
    "low_ft": -1.878,
@@ -2106,6 +2078,34 @@
    "weekend_or_holiday": true,
    "sun_azimuth_at_low": 252,
    "min_to_sun_edge": -77
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Thu",
+   "low_ft": -0.74,
+   "low_time_local": "3:30 PM",
+   "window_local": "1:10 PM–6:05 PM",
+   "arrive_by_local": "2:30 PM",
+   "daylight_min": 228,
+   "score": 61,
+   "band": "Good",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 230,
+   "min_to_sun_edge": 88
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fri",
+   "low_ft": -0.678,
+   "low_time_local": "3:59 PM",
+   "window_local": "1:40 PM–6:30 PM",
+   "arrive_by_local": "2:59 PM",
+   "daylight_min": 199,
+   "score": 65,
+   "band": "Good",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 235,
+   "min_to_sun_edge": 60
   }
  ],
  "species_last60d_5km": [

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-12",
+ "generated_on": "2026-12-13",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -442,18 +442,6 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fri",
-   "low_ft": -0.458,
-   "low_time_local": "6:24 PM",
-   "window_local": "3:55 PM–9:05 PM",
-   "arrive_by_local": "5:24 PM",
-   "daylight_min": 57,
-   "score": 39,
-   "band": "Skip",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2026-12-20",
    "weekday": "Sun",
    "low_ft": -0.209,
@@ -462,6 +450,18 @@
    "arrive_by_local": "12:58 PM",
    "daylight_min": 280,
    "score": 59,
+   "band": "Fair",
+   "weekend_or_holiday": true
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Sat",
+   "low_ft": 0.562,
+   "low_time_local": "1:11 PM",
+   "window_local": "11:45 AM–2:40 PM",
+   "arrive_by_local": "12:11 PM",
+   "daylight_min": 175,
+   "score": 44,
    "band": "Fair",
    "weekend_or_holiday": true
   }
@@ -2112,7 +2112,7 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 44
+   "count": 49
   },
   {
    "commonName": "California Seahare",
@@ -2127,17 +2127,22 @@
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 31
+   "count": 32
   },
   {
    "commonName": "Noble Dorid",
    "scientificName": "Peltodoris nobilis",
-   "count": 29
+   "count": 30
   },
   {
    "commonName": "East Pacific Red Octopus",
    "scientificName": "Octopus rubescens",
    "count": 25
+  },
+  {
+   "commonName": "Mossy Chiton",
+   "scientificName": "Mopalia muscosa",
+   "count": 21
   },
   {
    "commonName": "Leafy Hornmouth",
@@ -2153,11 +2158,6 @@
    "commonName": "Opalescent Nudibranch",
    "scientificName": "Hermissenda opalescens",
    "count": 20
-  },
-  {
-   "commonName": "Mossy Chiton",
-   "scientificName": "Mopalia muscosa",
-   "count": 19
   }
  ]
 }
