@@ -75,6 +75,11 @@ with the date; add discoveries at the appropriate tier.
       build: 123 tests / 165 URLs; see journal for release/browser evidence.
 
 - [ ] **Dec 14 crawl follow-up — targeted gaps outside the weekly sample.**
+      **Dec 13 readiness check:** keep crawl-path changes deferred while
+      production serves 402. After the live HTTP/body and browser recovery
+      gates pass, take a fresh weekly sample and reinspect the targets below
+      before choosing a crawl-path or conversion change. The date alone
+      does not override the hosting incident hold.
       Dec 7 morning sample: 36/40 indexed. Targeted heartbeat inspection:
       Seattle and San Diego city guides indexed; January month pages 7/12
       indexed, Charleston/Monterey/Pillar Point/Port Orford discovered-not-
