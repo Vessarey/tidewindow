@@ -80,6 +80,10 @@ with the date; add discoveries at the appropriate tier.
       gates pass, take a fresh weekly sample and reinspect the targets below
       before choosing a crawl-path or conversion change. The date alone
       does not override the hosting incident hold.
+      **Dec 14 outcome:** deferred under the existing restoration gate;
+      six production probes and browser still returned the hosting pause
+      at 18:14Z. No fresh indexing sample or crawl-path change performed.
+      Resume this open task after recovery; do not mark it complete.
       Dec 7 morning sample: 36/40 indexed. Targeted heartbeat inspection:
       Seattle and San Diego city guides indexed; January month pages 7/12
       indexed, Charleston/Monterey/Pillar Point/Port Orford discovered-not-
