@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-13",
+ "generated_on": "2026-12-14",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -2130,6 +2130,11 @@
    "count": 25
   },
   {
+   "commonName": "Lesser Two-spot Octopus",
+   "scientificName": "Octopus bimaculoides",
+   "count": 20
+  },
+  {
    "commonName": "Spanish Shawl",
    "scientificName": "Flabellinopsis iodinea",
    "count": 19
@@ -2140,14 +2145,9 @@
    "count": 18
   },
   {
-   "commonName": "Lesser Two-spot Octopus",
-   "scientificName": "Octopus bimaculoides",
-   "count": 16
-  },
-  {
    "commonName": "Verrill's Two-spot Octopus",
    "scientificName": "Octopus bimaculatus",
-   "count": 16
+   "count": 17
   },
   {
    "commonName": "California Aglaja",
