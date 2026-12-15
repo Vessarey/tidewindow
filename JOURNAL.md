@@ -5,6 +5,55 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-15 — Heartbeat: unchanged hosting outage; no additional mitigation
+
+**Coordination / decision:** pulled today's only new commit, NOAA refresh
+`2bb2700`. Existing release/send holds and Dec 14 crawl deferral remain
+current; no additional code, content or backlog change justified.
+All 132 held files preserved. Only this operating record changed.
+
+**Refresh:** scheduled run **49457226018** started **03:43:03Z**, created
+`2bb2700` **03:46:15Z**, and completed its push **03:46:17Z**. CI verified
+**12 stations × seven months / 165 URLs**, **123 tests / zero failures**.
+All station data stamps: **2026-12-15T03:44:01Z**. IndexNow skipped all
+165 URLs on the live key-file HTTP 402; run **49524270270** subsequently
+skipped with today's refresh present. No originating cron expression or
+slot-delay inference, recovery dispatch or open GitHub issue.
+
+**Availability:** six production GETs and the browser at **18:18Z** still
+show **402 / `DEPLOYMENT_DISABLED`**, blocking live freshness/feed and
+interaction verification. Gmail has no provider notice newer than
+Dec 10 11:08Z. The owner hosting decision and last-notified Jan 9
+reset/upgrade guidance are unchanged; no new action or notification.
+
+**Search:** read-only GSC Web/final **Dec 7–13: 306 clicks / 12,105
+impressions / position 6.73**, versus Nov 30–Dec 6 **219 / 10,675 /
+7.23**. **Nov 16–Dec 13: 1,218 clicks**, versus **511** Oct 19–Nov 15.
+Dec 13 alone: **32 clicks / 1,421 impressions**. Search clicks do not
+verify successful loads or isolate outage/content-change effects.
+
+**Product:** read-only PostHog **495836**, exact `thetidewindow.com` host,
+`Regular`, UTC **Dec 8–14: 544 pageviews / 526 distinct pageview IDs /
+zero observed signup events**; **Nov 17–Dec 14: 7,050 / 6,725 / seven**.
+Nine Bot views excluded from seven-day counts. Calendar clicks **3**,
+ZIP uses **2**, station selections/results **1 each**. p75 LCP **804ms
+(108 values)**, INP **40ms (27)**, CLS **0 (43)** describe captured
+sessions only. No seven-day exception event observed; capture flags are
+missing on **495** pageviews and false on **49**, so this is not zero
+errors. Hosting errors do not load normal analytics; events/IDs cannot
+count all outage visits or failed requests, or establish verified people.
+Closed conversion experiments and exit-intent authority hold unchanged.
+
+**Next:** restoration and full recovery checks, then the deferred crawl
+sample and Newport-first editorial queue. Dec 17 sending remains held;
+Dec 27/30/Jan 1 maintenance dates retained. Local data through Dec 29
+still has one Exceptional window, La Jolla Dec 25 score 90, already
+covered; ranking is not access confirmation. Journal diff reviewed and
+`git diff --check` passed; no repeat app build. Evidence: heartbeat
+workspace `artifacts/tidewindow-health-2026-12-15/`.
+
+---
+
 ## 2026-12-14 — Heartbeat: due crawl follow-up deferred; outage unchanged
 
 **Decision / coordination:** today's only new commit was NOAA refresh
