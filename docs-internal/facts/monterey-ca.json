@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-14",
+ "generated_on": "2026-12-15",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2112,17 +2112,17 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 49
+   "count": 50
   },
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 33
+   "count": 34
   },
   {
    "commonName": "Blue Top Snail",
    "scientificName": "Calliostoma ligatum",
-   "count": 33
+   "count": 34
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
@@ -2150,13 +2150,13 @@
    "count": 22
   },
   {
-   "commonName": "Leafy Hornmouth",
-   "scientificName": "Ceratostoma foliatum",
-   "count": 20
+   "commonName": "Scaled Worm Snail",
+   "scientificName": "Thylacodes squamigerus",
+   "count": 21
   },
   {
-   "commonName": "Black Tegula",
-   "scientificName": "Tegula funebralis",
+   "commonName": "Leafy Hornmouth",
+   "scientificName": "Ceratostoma foliatum",
    "count": 20
   }
  ]

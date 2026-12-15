@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-14",
+ "generated_on": "2026-12-15",
  "source": "NOAA CO-OPS station 9442396 (La Push, Quillayute River) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-push-wa",
@@ -2055,11 +2055,5 @@
    "min_to_sun_edge": -47
   }
  ],
- "species_last60d_5km": [
-  {
-   "commonName": "California Mussel",
-   "scientificName": "Mytilus californianus",
-   "count": 1
-  }
- ]
+ "species_last60d_5km": []
 }
