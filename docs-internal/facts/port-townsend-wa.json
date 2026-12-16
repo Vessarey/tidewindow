@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-15",
+ "generated_on": "2026-12-16",
  "source": "NOAA CO-OPS station 9444900 (Port Townsend) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "port-townsend-wa",
@@ -38,6 +38,18 @@
    "daylight_min": 63,
    "score": 43,
    "band": "Fair",
+   "weekend_or_holiday": true
+  },
+  {
+   "date": "2027-02-13",
+   "weekday": "Sat",
+   "low_ft": 0.451,
+   "low_time_local": "3:02 PM",
+   "window_local": "1:55 PM–4:20 PM",
+   "arrive_by_local": "2:02 PM",
+   "daylight_min": 145,
+   "score": 38,
+   "band": "Skip",
    "weekend_or_holiday": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-15",
+ "generated_on": "2026-12-16",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2112,7 +2112,7 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 50
+   "count": 51
   },
   {
    "commonName": "California Seahare",
@@ -2127,17 +2127,22 @@
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 32
+   "count": 30
   },
   {
    "commonName": "Noble Dorid",
    "scientificName": "Peltodoris nobilis",
-   "count": 30
+   "count": 29
   },
   {
    "commonName": "East Pacific Red Octopus",
    "scientificName": "Octopus rubescens",
-   "count": 25
+   "count": 28
+  },
+  {
+   "commonName": "White-speckled Dorid",
+   "scientificName": "Doriopsilla fulva",
+   "count": 24
   },
   {
    "commonName": "Opalescent Nudibranch",
@@ -2145,19 +2150,14 @@
    "count": 24
   },
   {
-   "commonName": "White-speckled Dorid",
-   "scientificName": "Doriopsilla fulva",
+   "commonName": "Leafy Hornmouth",
+   "scientificName": "Ceratostoma foliatum",
    "count": 22
   },
   {
    "commonName": "Scaled Worm Snail",
    "scientificName": "Thylacodes squamigerus",
    "count": 21
-  },
-  {
-   "commonName": "Leafy Hornmouth",
-   "scientificName": "Ceratostoma foliatum",
-   "count": 20
   }
  ]
 }

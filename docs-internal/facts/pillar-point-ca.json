@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-15",
+ "generated_on": "2026-12-16",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -2112,7 +2112,7 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 161
+   "count": 165
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
@@ -2155,8 +2155,8 @@
    "count": 23
   },
   {
-   "commonName": "Olive's Aeolid",
-   "scientificName": "Anteaeolidiella oliviae",
+   "commonName": "Black Tegula",
+   "scientificName": "Tegula funebralis",
    "count": 20
   }
  ]
