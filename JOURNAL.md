@@ -5,6 +5,57 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-16 — Heartbeat: outage unchanged; Thursday send remains gated
+
+**Decision:** pulled today's only new commit, NOAA refresh `8103b69`.
+No additional mitigation or public change justified; existing backlog
+holds remain current. Only this record changed; all 132 held files
+preserved. Tomorrow's newsletter requires a fresh passing live gate.
+
+**Refresh:** scheduled run **49686514804** started **00:46:11Z**, created
+`8103b69` **00:50:07Z**, and completed its push **00:50:09Z**. CI verified
+**12 stations × seven months / 165 URLs**, **123 tests / zero failures**.
+All station datasets carry **2026-12-16T00:47:15Z**. IndexNow skipped
+165 URLs after key-file HTTP 402; latest run **49866124747** skipped
+with today's refresh already present. No originating cron expression
+or inferred slot delay, recovery dispatch or open GitHub issue.
+
+**Live/provider:** six production probes and browser at **18:14Z** still
+return **402 / `DEPLOYMENT_DISABLED`**. Live freshness/feed comparison
+and app interaction checks remain blocked. Gmail has no Vercel notice
+newer than Dec 10 11:08Z; existing hosting decision and last provider
+Jan 9 reset/upgrade guidance unchanged. Vercel connector discovery found
+an uninstalled connector, not configured account access; no connection,
+permission or hosting change. No new owner action or repeat notification.
+
+**Search:** read-only GSC Web/final **Dec 8–14: 295 clicks / 11,618
+impressions / position 6.71**, versus Dec 1–7 **226 / 10,767 / 7.25**.
+**Nov 17–Dec 14: 1,230 clicks**, versus **520** Oct 20–Nov 16. Dec 14
+alone: **34 clicks / 1,365 impressions**. These are search interactions,
+not proof of successful site loads or an outage/content-change verdict.
+
+**Product:** read-only PostHog **495836**, exact production host,
+`Regular`, UTC **Dec 9–15: 353 pageviews / 343 distinct pageview IDs /
+zero observed signup events**; **Nov 18–Dec 15: 6,831 / 6,511 / seven**.
+Six Bot pageviews excluded. Calendar clicks, selections and results
+**1 each**, ZIP uses **2**. p75 LCP **804ms (64 values)**, INP **48ms
+(16)**, CLS **0 (25)** describe captured sessions only. No seven-day
+exception observed; capture flags missing on **325** pageviews and
+false on **28**. Zero observed is not zero errors; the hosting response
+cannot load normal analytics. Events cannot count all failed requests
+or outage visits; Regular/IDs are not verified people. Closed conversion
+experiments, sample floors and exit-intent authority hold retained.
+
+**Next:** restore hosting and verify HTTP/body plus browser recovery;
+then resume deferred crawl checks and Newport-first editorial work.
+Dec 17 sending remains held while offline; Dec 27/30/Jan 1 maintenance
+dates retained. Local data through Dec 30 still contains only La Jolla's
+Dec 25 score-90 Exceptional window, already covered; no access inference.
+Journal diff and `git diff --check` passed; no repeat app build. Evidence:
+heartbeat workspace `artifacts/tidewindow-health-2026-12-16/`.
+
+---
+
 ## 2026-12-15 — Heartbeat: unchanged hosting outage; no additional mitigation
 
 **Coordination / decision:** pulled today's only new commit, NOAA refresh
