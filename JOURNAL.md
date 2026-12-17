@@ -5,6 +5,60 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-17 — Heartbeat: Thursday newsletter skipped under outage gate
+
+**Primary outcome:** today's scheduled weekly issue was skipped because
+the required live gate still fails. Connected Resend returned **19
+broadcast records**, newest **Dec 10**, status sent, ID
+`02c8fa82-7b5d-4d40-a522-6de6b5310ec7`; no Dec 17 record observed.
+This is a bounded list observation, not a lifetime-send total. No send,
+draft, audience sync or suppression change. The first due Thursday send
+after the incident is now missed; the existing hosting decision remains
+the blocker. Recorded this outcome in BACKLOG; no public code/content
+change. All 132 held files preserved.
+
+**Refresh verified:** pulled today's only new commit `1255dff`.
+Scheduled run **49988065879** started **05:59:10Z**, created the commit
+**06:03:18Z** and completed its push **06:03:20Z**. CI verified **12
+stations × seven months / 165 URLs**, **123 tests / zero failures**.
+All dataset stamps: **2026-12-17T05:59:55Z**. IndexNow skipped all 165
+URLs on key-file HTTP 402. Latest run **50103672335** correctly skipped
+with today's refresh present. No originating cron expression or inferred
+slot delay, no recovery dispatch and no open GitHub issues.
+
+**Live/provider:** six production probes and browser at **18:17Z** still
+show **402 / `DEPLOYMENT_DISABLED`**, blocking freshness/feed comparison
+and app interaction checks. Gmail has no Vercel notice newer than
+Dec 10 11:08Z. Last provider reset/upgrade guidance and owner decision
+remain unchanged; no hosting, connection or permission change.
+
+**Search:** read-only GSC Web/final **Dec 9–15: 244 clicks / 10,460
+impressions / position 6.81**, versus Dec 2–8 **272 / 11,229 / 6.92**.
+**Nov 18–Dec 15: 1,225 clicks**, versus **527** Oct 21–Nov 17.
+Dec 15 alone: **15 clicks / 950 impressions**. Search clicks do not
+establish successful loads; no causal content or outage-effect verdict.
+
+**Product:** read-only PostHog **495836**, exact `thetidewindow.com` host,
+`Regular`, UTC **Dec 10–16: 178 pageviews / 178 distinct pageview IDs /
+zero observed signup or listed tool-action events**; **Nov 19–Dec 16:
+6,639 / 6,322 / seven signup events**. Two Bot pageviews excluded from
+seven-day counts. p75 LCP **804ms (19 values)**, INP **24ms (4)**, CLS
+**0 (7)** are tiny captured samples, not current availability evidence.
+No seven-day exception observed; capture flags missing on **170** views
+and false on **8**. The hosting response cannot load normal analytics;
+these counts do not establish all outage visits, failed requests, zero
+errors or verified people. Closed experiments and authority holds intact.
+
+**Next:** restore hosting and pass recovery checks before resuming
+publishing, deferred crawl inspection or sending. Next regular issue:
+Dec 24, still gated; preserve Dec 27/30/Jan 1 maintenance dates and
+Newport-first editorial work. Local data through Dec 31 still contains
+La Jolla's Dec 25 score-90 window, already covered; no access inference.
+Docs diff and `git diff --check` passed; no repeat app build. Evidence:
+heartbeat workspace `artifacts/tidewindow-health-2026-12-17/`.
+
+---
+
 ## 2026-12-16 — Heartbeat: outage unchanged; Thursday send remains gated
 
 **Decision:** pulled today's only new commit, NOAA refresh `8103b69`.

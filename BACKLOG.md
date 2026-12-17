@@ -50,6 +50,12 @@ with the date; add discoveries at the appropriate tier.
       Six HTTP probes and the browser still show the hosting pause at
       18:15Z, with no newer provider notice. Continue the existing release
       and send holds; no additional owner decision or mitigation needed.
+      **Dec 17 Thursday outcome:** this week's send was skipped under
+      the live-availability gate. Six production probes and the browser
+      still returned 402 at 18:17Z. Connected Resend returned 19 broadcast
+      records, newest Dec 10; no Dec 17 record observed. No broadcast or
+      audience mutation. The next regular Thursday slot is Dec 24 and
+      remains subject to restoration and a fresh live check.
 
 - [x] **Dec 10 — Thursday newsletter sent.** Broadcast
       `02c8fa82-7b5d-4d40-a522-6de6b5310ec7` to 39 subscribers (42
