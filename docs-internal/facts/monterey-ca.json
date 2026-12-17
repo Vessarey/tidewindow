@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-16",
+ "generated_on": "2026-12-17",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2112,17 +2112,27 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 51
+   "count": 55
   },
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 34
+   "count": 38
   },
   {
    "commonName": "Blue Top Snail",
    "scientificName": "Calliostoma ligatum",
-   "count": 34
+   "count": 37
+  },
+  {
+   "commonName": "East Pacific Red Octopus",
+   "scientificName": "Octopus rubescens",
+   "count": 32
+  },
+  {
+   "commonName": "Noble Dorid",
+   "scientificName": "Peltodoris nobilis",
+   "count": 30
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
@@ -2130,14 +2140,14 @@
    "count": 30
   },
   {
-   "commonName": "Noble Dorid",
-   "scientificName": "Peltodoris nobilis",
-   "count": 29
+   "commonName": "Leafy Hornmouth",
+   "scientificName": "Ceratostoma foliatum",
+   "count": 26
   },
   {
-   "commonName": "East Pacific Red Octopus",
-   "scientificName": "Octopus rubescens",
-   "count": 28
+   "commonName": "Opalescent Nudibranch",
+   "scientificName": "Hermissenda opalescens",
+   "count": 25
   },
   {
    "commonName": "White-speckled Dorid",
@@ -2145,19 +2155,9 @@
    "count": 24
   },
   {
-   "commonName": "Opalescent Nudibranch",
-   "scientificName": "Hermissenda opalescens",
-   "count": 24
-  },
-  {
-   "commonName": "Leafy Hornmouth",
-   "scientificName": "Ceratostoma foliatum",
+   "commonName": "Veiled Chiton",
+   "scientificName": "Placiphorella velata",
    "count": 22
-  },
-  {
-   "commonName": "Scaled Worm Snail",
-   "scientificName": "Thylacodes squamigerus",
-   "count": 21
   }
  ]
 }

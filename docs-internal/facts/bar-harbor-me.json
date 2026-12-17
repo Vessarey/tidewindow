@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-16",
+ "generated_on": "2026-12-17",
  "source": "NOAA CO-OPS station 8413320 (Bar Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "bar-harbor-me",
@@ -2111,11 +2111,6 @@
    "count": 7
   },
   {
-   "commonName": "Fuzzy Onchidoris",
-   "scientificName": "Onchidoris muricata",
-   "count": 4
-  },
-  {
    "commonName": "Northern Lacuna",
    "scientificName": "Lacuna vincta",
    "count": 4
@@ -2129,6 +2124,11 @@
    "commonName": "Pearly Topshell",
    "scientificName": "Margarites helicinus",
    "count": 4
+  },
+  {
+   "commonName": "Fuzzy Onchidoris",
+   "scientificName": "Onchidoris muricata",
+   "count": 3
   },
   {
    "commonName": "Sea Lemon",
