@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-17",
+ "generated_on": "2026-12-18",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -2112,7 +2112,7 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 177
+   "count": 180
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
@@ -2122,12 +2122,12 @@
   {
    "commonName": "Spotted Dorid",
    "scientificName": "Triopha maculata",
-   "count": 96
+   "count": 95
   },
   {
    "commonName": "Monterey Dorid",
    "scientificName": "Doris montereyensis",
-   "count": 86
+   "count": 87
   },
   {
    "commonName": "Opalescent Nudibranch",
@@ -2147,7 +2147,7 @@
   {
    "commonName": "Mossy Chiton",
    "scientificName": "Mopalia muscosa",
-   "count": 32
+   "count": 33
   },
   {
    "commonName": "Noble Dorid",

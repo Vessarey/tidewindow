@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-17",
+ "generated_on": "2026-12-18",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -2132,7 +2132,7 @@
   {
    "commonName": null,
    "scientificName": "Samla telja",
-   "count": 23
+   "count": 24
   },
   {
    "commonName": "Lesser Two-spot Octopus",

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-17",
+ "generated_on": "2026-12-18",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2122,7 +2122,7 @@
   {
    "commonName": "Blue Top Snail",
    "scientificName": "Calliostoma ligatum",
-   "count": 37
+   "count": 38
   },
   {
    "commonName": "East Pacific Red Octopus",
