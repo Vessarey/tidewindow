@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-18",
+ "generated_on": "2026-12-19",
  "source": "NOAA CO-OPS station 9447130 (Seattle) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "seattle-wa",
@@ -1928,7 +1928,7 @@
    "count": 2
   },
   {
-   "commonName": "barnacle-eating dorid",
+   "commonName": "Barnacle-eating Dorid",
    "scientificName": "Onchidoris bilamellata",
    "count": 1
   },

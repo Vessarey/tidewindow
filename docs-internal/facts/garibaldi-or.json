@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-18",
+ "generated_on": "2026-12-19",
  "source": "NOAA CO-OPS station 9437540 (Garibaldi) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "garibaldi-or",
@@ -101,16 +101,16 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2027-01-03",
-   "weekday": "Sun",
-   "low_ft": 0.592,
-   "low_time_local": "4:03 PM",
-   "window_local": "3:05 PM–5:10 PM",
-   "arrive_by_local": "3:03 PM",
-   "daylight_min": 100,
-   "score": 30,
+   "date": "2027-02-16",
+   "weekday": "Tue",
+   "low_ft": 0.208,
+   "low_time_local": "2:58 PM",
+   "window_local": "1:45 PM–4:25 PM",
+   "arrive_by_local": "1:58 PM",
+   "daylight_min": 160,
+   "score": 36,
    "band": "Skip",
-   "weekend_or_holiday": true
+   "weekend_or_holiday": false
   }
  ],
  "months_2026": {

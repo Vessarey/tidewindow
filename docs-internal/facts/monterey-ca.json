@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-18",
+ "generated_on": "2026-12-19",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2132,7 +2132,12 @@
   {
    "commonName": "Noble Dorid",
    "scientificName": "Peltodoris nobilis",
-   "count": 30
+   "count": 31
+  },
+  {
+   "commonName": "Leafy Hornmouth",
+   "scientificName": "Ceratostoma foliatum",
+   "count": 31
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
@@ -2140,24 +2145,19 @@
    "count": 30
   },
   {
-   "commonName": "Leafy Hornmouth",
-   "scientificName": "Ceratostoma foliatum",
-   "count": 26
+   "commonName": "White-speckled Dorid",
+   "scientificName": "Doriopsilla fulva",
+   "count": 25
   },
   {
    "commonName": "Opalescent Nudibranch",
    "scientificName": "Hermissenda opalescens",
-   "count": 25
-  },
-  {
-   "commonName": "White-speckled Dorid",
-   "scientificName": "Doriopsilla fulva",
    "count": 24
   },
   {
-   "commonName": "Veiled Chiton",
-   "scientificName": "Placiphorella velata",
-   "count": 22
+   "commonName": "Kellet's Whelk",
+   "scientificName": "Kelletia kelletii",
+   "count": 23
   }
  ]
 }
