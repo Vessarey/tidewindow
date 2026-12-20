@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-19",
+ "generated_on": "2026-12-20",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -451,18 +451,6 @@
    "daylight_min": 285,
    "score": 62,
    "band": "Good",
-   "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-19",
-   "weekday": "Sat",
-   "low_ft": 0.471,
-   "low_time_local": "1:08 PM",
-   "window_local": "11:40 AM–2:50 PM",
-   "arrive_by_local": "12:08 PM",
-   "daylight_min": 190,
-   "score": 46,
-   "band": "Fair",
    "weekend_or_holiday": true
   }
  ],
@@ -2112,7 +2100,7 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 180
+   "count": 181
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",

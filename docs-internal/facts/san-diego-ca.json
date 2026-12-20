@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-19",
+ "generated_on": "2026-12-20",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -2125,11 +2125,6 @@
    "count": 2
   },
   {
-   "commonName": "Hooded Nudibranch",
-   "scientificName": "Melibe leonina",
-   "count": 1
-  },
-  {
    "commonName": "Giant Keyhole Limpet",
    "scientificName": "Megathura crenulata",
    "count": 1
@@ -2157,6 +2152,11 @@
   {
    "commonName": "Pacific Calico Scallop",
    "scientificName": "Argopecten ventricosus",
+   "count": 1
+  },
+  {
+   "commonName": "Kelp Scallop",
+   "scientificName": "Leptopecten latiauratus",
    "count": 1
   }
  ]

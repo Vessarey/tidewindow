@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-19",
+ "generated_on": "2026-12-20",
  "source": "NOAA CO-OPS station 9442396 (La Push, Quillayute River) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-push-wa",
@@ -88,6 +88,18 @@
    "weekend_or_holiday": false
   },
   {
+   "date": "2027-02-17",
+   "weekday": "Wed",
+   "low_ft": -0.496,
+   "low_time_local": "3:55 PM",
+   "window_local": "2:05 PM–5:45 PM",
+   "arrive_by_local": "2:55 PM",
+   "daylight_min": 219,
+   "score": 53,
+   "band": "Fair",
+   "weekend_or_holiday": false
+  },
+  {
    "date": "2027-01-18",
    "weekday": "Mon",
    "low_ft": 0.189,
@@ -98,18 +110,6 @@
    "score": 48,
    "band": "Fair",
    "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "Mon",
-   "low_ft": -0.659,
-   "low_time_local": "4:26 PM",
-   "window_local": "2:35 PM–6:20 PM",
-   "arrive_by_local": "3:26 PM",
-   "daylight_min": 113,
-   "score": 45,
-   "band": "Fair",
-   "weekend_or_holiday": false
   }
  ],
  "months_2026": {

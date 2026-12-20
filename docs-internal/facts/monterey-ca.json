@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-19",
+ "generated_on": "2026-12-20",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -450,18 +450,6 @@
    "arrive_by_local": "12:58 PM",
    "daylight_min": 280,
    "score": 59,
-   "band": "Fair",
-   "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-19",
-   "weekday": "Sat",
-   "low_ft": 0.562,
-   "low_time_local": "1:11 PM",
-   "window_local": "11:45 AM–2:40 PM",
-   "arrive_by_local": "12:11 PM",
-   "daylight_min": 175,
-   "score": 44,
    "band": "Fair",
    "weekend_or_holiday": true
   }
@@ -2112,7 +2100,7 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 55
+   "count": 54
   },
   {
    "commonName": "California Seahare",

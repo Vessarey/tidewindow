@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-19",
+ "generated_on": "2026-12-20",
  "source": "NOAA CO-OPS station 9435380 (South Beach) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "newport-or",
@@ -89,6 +89,18 @@
    "weekend_or_holiday": false
   },
   {
+   "date": "2027-02-17",
+   "weekday": "Wed",
+   "low_ft": -0.463,
+   "low_time_local": "3:42 PM",
+   "window_local": "1:55 PM–5:40 PM",
+   "arrive_by_local": "2:42 PM",
+   "daylight_min": 225,
+   "score": 52,
+   "band": "Fair",
+   "weekend_or_holiday": false
+  },
+  {
    "date": "2026-12-21",
    "weekday": "Mon",
    "low_ft": -0.686,
@@ -99,18 +111,6 @@
    "score": 48,
    "band": "Fair",
    "weekend_or_holiday": false
-  },
-  {
-   "date": "2027-01-18",
-   "weekday": "Mon",
-   "low_ft": 0.182,
-   "low_time_local": "3:02 PM",
-   "window_local": "1:40 PM–4:30 PM",
-   "arrive_by_local": "2:02 PM",
-   "daylight_min": 170,
-   "score": 48,
-   "band": "Fair",
-   "weekend_or_holiday": true
   }
  ],
  "months_2026": {
@@ -2058,19 +2058,19 @@
  ],
  "species_last60d_5km": [
   {
-   "commonName": "Horned Nudibranch",
-   "scientificName": "Hermissenda crassicornis",
-   "count": 107
-  },
-  {
    "commonName": "Northern Leopard Dorid",
    "scientificName": "Diaulula odonoghuei",
    "count": 105
   },
   {
+   "commonName": "Horned Nudibranch",
+   "scientificName": "Hermissenda crassicornis",
+   "count": 103
+  },
+  {
    "commonName": "White-and-orange-tipped Nudibranch",
    "scientificName": "Antiopella fusca",
-   "count": 70
+   "count": 68
   },
   {
    "commonName": "Steinberg's Corambe",
