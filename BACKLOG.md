@@ -90,6 +90,9 @@ with the date; add discoveries at the appropriate tier.
       six production probes and browser still returned the hosting pause
       at 18:14Z. No fresh indexing sample or crawl-path change performed.
       Resume this open task after recovery; do not mark it complete.
+      **Dec 21 weekly outcome:** still deferred; six production probes
+      and Chrome returned 402 at 18:18Z. No fresh indexing sample or
+      crawl-path change; retain the same recovery prerequisite.
       Dec 7 morning sample: 36/40 indexed. Targeted heartbeat inspection:
       Seattle and San Diego city guides indexed; January month pages 7/12
       indexed, Charleston/Monterey/Pillar Point/Port Orford discovered-not-
