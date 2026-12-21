@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -451,18 +451,6 @@
    "daylight_min": 65,
    "score": 53,
    "band": "Fair",
-   "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Sun",
-   "low_ft": -0.194,
-   "low_time_local": "12:49 PM",
-   "window_local": "10:45 AM–3:05 PM",
-   "arrive_by_local": "11:49 AM",
-   "daylight_min": 260,
-   "score": 60,
-   "band": "Good",
    "weekend_or_holiday": true
   }
  ],
@@ -2120,11 +2108,6 @@
    "count": 2
   },
   {
-   "commonName": "Lesser Two-spot Octopus",
-   "scientificName": "Octopus bimaculoides",
-   "count": 2
-  },
-  {
    "commonName": "Giant Keyhole Limpet",
    "scientificName": "Megathura crenulata",
    "count": 1
@@ -2145,6 +2128,11 @@
    "count": 1
   },
   {
+   "commonName": "Lesser Two-spot Octopus",
+   "scientificName": "Octopus bimaculoides",
+   "count": 1
+  },
+  {
    "commonName": "Purple-Ring Topsnail",
    "scientificName": "Calliostoma annulatum",
    "count": 1
@@ -2155,8 +2143,8 @@
    "count": 1
   },
   {
-   "commonName": "Kelp Scallop",
-   "scientificName": "Leptopecten latiauratus",
+   "commonName": "File Limpet",
+   "scientificName": "Lottia limatula",
    "count": 1
   }
  ]

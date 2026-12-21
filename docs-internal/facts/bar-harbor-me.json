@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "source": "NOAA CO-OPS station 8413320 (Bar Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "bar-harbor-me",
@@ -101,14 +101,14 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-21",
-   "weekday": "Mon",
-   "low_ft": -0.342,
-   "low_time_local": "1:59 PM",
-   "window_local": "12:35 PM–3:20 PM",
-   "arrive_by_local": "12:59 PM",
-   "daylight_min": 165,
-   "score": 45,
+   "date": "2027-02-18",
+   "weekday": "Thu",
+   "low_ft": -0.624,
+   "low_time_local": "2:24 PM",
+   "window_local": "12:50 PM–3:55 PM",
+   "arrive_by_local": "1:24 PM",
+   "daylight_min": 185,
+   "score": 53,
    "band": "Fair",
    "weekend_or_holiday": false
   }
@@ -454,16 +454,16 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-20",
-   "weekday": "Sun",
-   "low_ft": 0.287,
-   "low_time_local": "1:02 PM",
-   "window_local": "11:55 AM–2:05 PM",
-   "arrive_by_local": "12:02 PM",
-   "daylight_min": 130,
-   "score": 37,
+   "date": "2026-12-30",
+   "weekday": "Wed",
+   "low_ft": 0.525,
+   "low_time_local": "9:44 AM",
+   "window_local": "8:55 AM–10:25 AM",
+   "arrive_by_local": "8:44 AM",
+   "daylight_min": 90,
+   "score": 16,
    "band": "Skip",
-   "weekend_or_holiday": true
+   "weekend_or_holiday": false
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [

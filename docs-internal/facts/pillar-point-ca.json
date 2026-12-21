@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -440,18 +440,6 @@
    "score": 66,
    "band": "Good",
    "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Sun",
-   "low_ft": -0.336,
-   "low_time_local": "1:59 PM",
-   "window_local": "11:45 AM–4:30 PM",
-   "arrive_by_local": "12:59 PM",
-   "daylight_min": 285,
-   "score": 62,
-   "band": "Good",
-   "weekend_or_holiday": true
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [

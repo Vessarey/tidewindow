@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -451,18 +451,6 @@
    "daylight_min": 75,
    "score": 55,
    "band": "Fair",
-   "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Sun",
-   "low_ft": -0.225,
-   "low_time_local": "12:48 PM",
-   "window_local": "10:35 AM–3:15 PM",
-   "arrive_by_local": "11:48 AM",
-   "daylight_min": 280,
-   "score": 61,
-   "band": "Good",
    "weekend_or_holiday": true
   }
  ],
@@ -2112,7 +2100,7 @@
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 62
+   "count": 63
   },
   {
    "commonName": "Yellow Umbrella Slug",
@@ -2140,14 +2128,14 @@
    "count": 20
   },
   {
-   "commonName": "Spanish Shawl",
-   "scientificName": "Flabellinopsis iodinea",
+   "commonName": "Verrill's Two-spot Octopus",
+   "scientificName": "Octopus bimaculatus",
    "count": 20
   },
   {
-   "commonName": "Verrill's Two-spot Octopus",
-   "scientificName": "Octopus bimaculatus",
-   "count": 19
+   "commonName": "Spanish Shawl",
+   "scientificName": "Flabellinopsis iodinea",
+   "count": 20
   },
   {
    "commonName": "Salt-and-pepper Doris",

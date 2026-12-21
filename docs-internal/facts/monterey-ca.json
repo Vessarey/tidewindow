@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -440,18 +440,6 @@
    "score": 63,
    "band": "Good",
    "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Sun",
-   "low_ft": -0.209,
-   "low_time_local": "1:58 PM",
-   "window_local": "11:45 AM–4:25 PM",
-   "arrive_by_local": "12:58 PM",
-   "daylight_min": 280,
-   "score": 59,
-   "band": "Fair",
-   "weekend_or_holiday": true
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [
@@ -2103,13 +2091,13 @@
    "count": 54
   },
   {
-   "commonName": "California Seahare",
-   "scientificName": "Aplysia californica",
-   "count": 38
-  },
-  {
    "commonName": "Blue Top Snail",
    "scientificName": "Calliostoma ligatum",
+   "count": 39
+  },
+  {
+   "commonName": "California Seahare",
+   "scientificName": "Aplysia californica",
    "count": 38
   },
   {
@@ -2130,12 +2118,12 @@
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 30
+   "count": 31
   },
   {
    "commonName": "White-speckled Dorid",
    "scientificName": "Doriopsilla fulva",
-   "count": 25
+   "count": 26
   },
   {
    "commonName": "Opalescent Nudibranch",
