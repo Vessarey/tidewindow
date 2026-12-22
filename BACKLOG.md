@@ -5,6 +5,14 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [ ] **Dependency audit follow-up after Dec 22 Next patch.** Next and its
+      lint package are now 16.5.2 (source `3a2eea0`, verified production).
+      `npm audit --omit=dev` still reports the pre-existing DOMPurify 3.4.17
+      high finding via PostHog 1.422.5 and semver 7.8.5 moderate finding via
+      direct Sharp 0.35.5. Assess compatible upstream/transitive patches in
+      a separate isolated change; do not infer deployed exploitability from
+      package presence. Preserve the newsletter delivery hold.
+
 - [ ] **Dec 24 newsletter — enforced delivery hold remains.** Dec 22
       follow-up corrects the HTML/plain interval/daylight/sunset/access copy,
       quiet-week fallback and missing species label. The Dec 24–30 local

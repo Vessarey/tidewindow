@@ -5,6 +5,64 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-22 — Next 16.5.2 security release verified in production
+
+**Separate dependency release:** `3a2eea07ecb74ea473f70d5497075aa8dc114389`
+updates only package.json/package-lock.json: Next and eslint-config-next
+16.4.6 → 16.5.2, following the official December 15 release
+(https://nextjs.org/blog/december-2026-security-release). Required Next/SWC
+and image-helper dependencies changed; React/React DOM, PostHog and direct
+Sharp pins are unchanged. Preserved the unrelated fastq lock entry. Clean
+locked installs succeed in isolation and in the main operator checkout,
+which now also resolves Next/eslint-config-next 16.5.2. No config, permissions,
+credentials, hosting settings or paid changes.
+
+**Release evidence:** Vercel Production **8775400438**, exact source **3a2eea0**,
+succeeded **23:43:12Z**. At **23:43:48Z**, all **36 live probes passed** with
+expected HTML/XML/robots bodies; all 12 station datasets exactly match the
+committed Dec 22 06:49:05.758Z data, and all 12 calendar feeds match the
+corrected exporter. Local comparisons also proved unchanged event bounds.
+No generated NOAA data, feed files or held drafts were published here.
+
+**Validation:** fresh-pipeline build and final build from committed data both
+pass TypeScript, **130 tests / zero failures**, **12 stations × seven months /
+165 URLs**. Full lint passes. Visible local Chrome tested Finder station/depth,
+ZIP 92037, dummy calendar reveal with HTTPS blocked, Dec 24–26 Trip Picker,
+reversed dates, 21-day cap, Cabrillo Christmas exclusion, heatmap and Golden
+Hour. Final signup confirmation/calendar hold copy also checked locally.
+Visible production Chrome confirmed those critical tool paths and the pause
+notice at desktop/390px mobile widths, without page overflow or console error.
+No production email submitted. Direct PostHog event endpoints returned HTTP
+200; receipt queries through 23:47Z were empty, so network acknowledgement
+alone is not recorded as ingestion or organic recovery. Earlier restoration
+capture evidence and settled analytics snapshots remain separately dated.
+
+**Newsletter:** source **8c85327** enforces the send hold and corrects the
+HTML/plain renderer; **a6a6a9a** and **c074269** align the landing and shared
+signup messages. All three are ancestors of this release. The actual Dec 24–30
+preview preserves 12 intervals/five stations, with independently checked bounds,
+daylight and sunset; full desktop/mobile and quiet-week previews pass, and 11
+linked destinations return 200. Read-only Resend still lists 19 sent broadcasts,
+latest Dec 10; no new/queued issue. The scheduler UI remains unavailable, but
+current-main `--send` is tested to reject before credentials/network. No send,
+test, correction mail, backfill, recipient or schedule change. Activation still
+requires separate authorization and the actual issue's full gates.
+
+**Remaining / rollback:** production dependency audit still reports the same
+pre-existing high DOMPurify 3.4.17 finding (via PostHog) and moderate semver
+7.8.5 finding (via direct Sharp). These were not mixed into the minimal Next
+patch; deployed exploitability was not established. Review separately next.
+The dependency-only inverse patch passes `git apply --reverse --check`;
+reverting **3a2eea0** preserves all newsletter safeguards. No rollback performed.
+All **132 held files remain byte-identical**. Root owns the 32-entry crawl
+validation; no duplicate request. Next operator: remaining dependency review,
+first full scheduled NOAA/IndexNow recovery check, then existing maintenance
+and editorial gates. Evidence: heartbeat workspace
+`artifacts/tidewindow-next-security-2026-12-22/` and
+`artifacts/tidewindow-newsletter-2026-12-22/`.
+
+---
+
 ## 2026-12-22 — Shared signup messages honor the same delivery hold
 
 The local dependency smoke check found the calendar opt-in still promising
