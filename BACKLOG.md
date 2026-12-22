@@ -58,10 +58,13 @@ with the date; add discoveries at the appropriate tier.
       remains subject to restoration and a fresh live check.
       **Dec 22 status:** six production probes still 402 at 15:38Z; no
       new Vercel operational notice (only a Dec 19 product promotion).
-      PostHog has recorded zero events of any kind since Dec 15 — the
-      `/ingest` proxy rides the paused deployment, so capture is fully
-      dark, not merely reduced. After restoration, verify `/ingest`
-      capture resumes alongside the existing HTTP/body/browser checks.
+      **Dec 22 follow-up correction:** PostHog returns zero events with
+      the exact production host since Dec 15, but current source sends
+      directly to `https://us.i.posthog.com` (`site-config.ts:27`,
+      `analytics.tsx:14`), not the retained `/ingest` rewrite. The zero
+      count does not establish a proxy failure or zero visitors. After
+      restoration, verify the loaded SDK's configured destination and
+      production event receipt alongside HTTP/body/browser checks.
 
 - [x] **Dec 10 — Thursday newsletter sent.** Broadcast
       `02c8fa82-7b5d-4d40-a522-6de6b5310ec7` to 39 subscribers (42

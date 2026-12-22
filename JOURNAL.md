@@ -5,6 +5,55 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-22 — Follow-up: correct analytics recovery destination
+
+**Primary action:** corrected the backlog's analytics recovery instruction.
+The earlier Dec 22 entry's `/ingest` explanation is superseded: current
+`src/lib/site-config.ts:27` sets `posthogHost` to
+`https://us.i.posthog.com`, and `src/components/analytics.tsx:14` passes
+that value to `posthog.init`. Commit `2159b6e` changed this on July 5;
+the remaining Vercel rewrite entries do not establish their use by the
+SDK. The 402 page does not load the application. Event silence alone
+does not establish failure of a proxy or of PostHog Cloud, nor prove
+that cached-page visitors cannot report. After restoration, check the
+actual loaded SDK destination and production event receipt. No runtime
+or configuration change; all 132 held files preserved.
+
+**Coordination / health:** did not duplicate the earlier operator's
+refresh or public work. Source `f005459` landed through scheduled run
+**50993770872**, started **06:48:08Z**, commit **06:51:29Z**, push
+**06:51:31Z**. CI independently verified **12 stations × seven months /
+165 URLs**, **123 tests / zero failures**, and the HTTP-402 IndexNow
+skip. Latest run **51124614422** correctly skipped. All station stamps
+are **2026-12-22T06:49:05Z**; no inferred cron-slot delay, recovery
+dispatch or open issue. Six GETs and Chrome still return **402 /
+`DEPLOYMENT_DISABLED` at 18:16Z**. No newer operational Vercel notice;
+the existing hosting decision, release/send holds and deferred crawl
+sample remain unchanged.
+
+**Product verification:** read-only PostHog **495836**, exact
+`thetidewindow.com` host and all returned traffic classes: **zero events
+since Dec 15**, last timestamp **Dec 14 18:48:16Z**, checked **18:16Z**.
+The standard `Regular` snapshot, UTC **Dec 15–21**, has **zero observed
+pageviews, signup/tool events and vitals values**; **Nov 24–Dec 21** has
+**5,033 pageviews / 4,812 distinct pageview IDs / seven signup events**.
+Missing captured activity cannot measure failed requests, all outage
+visits, zero errors or verified people. Closed experiments and the
+exit-intent authority hold remain intact.
+
+**Search / next:** reused today's earlier read-only GSC Web/final
+snapshot, **Dec 14–20: 197 clicks / 7,066 impressions**, versus
+Dec 7–13 **306 / 12,105**; **Nov 23–Dec 20: 1,197 clicks**, versus
+**639** Oct 26–Nov 22. No redundant search query or new causal verdict.
+Restore hosting and verify HTTP/body, browser behavior and direct SDK
+capture, then resume deferred crawl/Newport work. Dec 24 sending and
+Dec 27/30/Jan 1 maintenance retain their gates. Local Dec 22–Jan 4 data
+still contains only La Jolla's covered Dec 25 score-90 window. Docs diff
+and `git diff --check` passed; no app build. Evidence: heartbeat workspace
+`artifacts/tidewindow-health-2026-12-22-followup/`.
+
+---
+
 ## 2026-12-22 — Heartbeat: outage unchanged; analytics ingestion dark since Dec 15
 
 **Decision:** pulled today's only new commit, NOAA refresh `f005459`.
