@@ -5,6 +5,24 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-22 — Newsletter landing reflects the delivery hold
+
+The dependency compatibility lint check exposed an existing unescaped JSX
+apostrophe and prompted a readback of the signup page. It still promised the
+next Thursday issue and called tide hours worth the drive while delivery is
+held. Corrected that public promise in a separate newsletter-only change:
+the page now states delivery is paused for accuracy review, keeps opt-in
+available without a send-date promise, and describes modeled intervals,
+daylight and coastal/access limits with the verified NWS forecast link.
+Removed unsourced return-margin advice. No form handling, recipients, sender
+or schedule changed. The enforced sender guard remains in place.
+
+Validation: ordinary build, existing tests and changed-file lint; the dedicated
+Next dependency release follows separately. No new analytics or experiment
+claim. Current metrics and outstanding operational gates are unchanged.
+
+---
+
 ## 2026-12-22 — Newsletter correction and enforced delivery hold
 
 **Primary follow-up:** corrected the actual weekly HTML/plain renderer while

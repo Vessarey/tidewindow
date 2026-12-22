@@ -3,9 +3,9 @@ import { getIndex, fmtDate, fmtStamp } from "@/lib/windows";
 import EmailSignup from "@/components/email-signup";
 
 export const metadata: Metadata = {
-  title: "The Minus Tide Alert — one useful email a week",
+  title: "The Minus Tide Alert — newsletter updates",
   description:
-    "One weekly email: the week's Good-or-better daylight tide windows across our covered coasts, plus recent sightings logged near the week's best station.",
+    "Modeled tide intervals, daylight overlap and recent sightings across our covered coasts. Newsletter delivery is currently paused for review.",
   alternates: { canonical: "./" },
 };
 
@@ -18,14 +18,14 @@ export default function Newsletter() {
     <div>
       <h1 className="text-3xl sm:text-4xl">The Minus Tide Alert</h1>
       <p className="mt-3 max-w-2xl text-lg text-ink-soft">
-        One email a week: the exact hours your coast is worth the drive — computed from NOAA data, never padded.
-        Issues go out every Thursday; join now and the next one is yours.
+        Ranked tide intervals, daylight overlap and recent sightings across our covered coasts.
+        Delivery is paused for an accuracy review. You can still join the list.
       </p>
 
       <EmailSignup
         source="landing"
         headline="Join the list"
-        blurb="Weekly ranked windows across our covered coasts · recent sightings logged near the week's best station · a quiet-week note when nothing reaches Good. No spam, unsubscribe anytime."
+        blurb="Join for updates when delivery resumes. No spam, unsubscribe anytime."
         cta="Subscribe"
       />
 
@@ -44,13 +44,14 @@ export default function Newsletter() {
           </p>
         ))}
         <p className="mt-4 text-[0.9rem] text-ink-soft">
-          Tide intervals can extend after dark; they are not safe-access hours. Plan visits within daylight and current
-          site hours, allowing enough time to be back off the tidal rocks before sunset or closing, whichever is earlier.
-          Skip a visit without a safe return margin, and check current access, weather, surf and tides before setting out.
+          Modeled tide intervals can extend after dark. Scores do not assess waves, coastal hazards or official access;
+          the interval is not an opening schedule or a walkable period. See the{" "}
+          <a href="https://www.weather.gov/safety/ripcurrent-forecasts">NWS beach forecasts</a>{" "}
+          and the destination&apos;s official hours and closure notices.
         </p>
         <p className="mt-4 text-[0.9rem] text-ink-soft">
           Each issue covers the seven days ahead, grouped by region — plus research-grade iNaturalist observations
-          logged near the week's best station, and nothing else. Reading time: about two minutes.
+          logged near the week&apos;s highest-scoring station. Reading time: about two minutes.
         </p>
       </div>
     </div>
