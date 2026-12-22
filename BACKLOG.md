@@ -5,7 +5,37 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
-- [ ] **Dec 10 incident — production disabled by Vercel team quota.**
+- [ ] **Dec 24 newsletter — independent accuracy hold remains.** Site recovery
+      does not clear the Dec 17 gate. The Dec 24–30 local preview still labels
+      full intervals as daylight/walkable and gives arrival advice: all 12
+      qualifying intervals extend after sunset, nine lows are after sunset,
+      and Cabrillo Dec 24 runs past the NPS 4:30 PM tidepool closure. The
+      Christmas exclusion works. A missing species common name also renders
+      as `null`. Resolve the wording under existing template-approval rules,
+      independently recompute and review the actual HTML/plain-text issue,
+      and pass every existing live/consent/suppression/adverse-event gate.
+      No activation, send, backfill or test email from the restoration work.
+      See `docs-internal/resend-newsletter.md` Dec 22 record.
+
+- [ ] **First full scheduled refresh after Dec 22 recovery.** Verify a new
+      NOAA commit actually lands, its production deployment is current,
+      all calendar feeds retain the corrected interval/daylight wording,
+      and IndexNow now submits successfully. The key file serves HTTP 200;
+      the last full run skipped submissions during the outage. A later
+      skip-if-refreshed run does not complete this check. Do not dispatch
+      duplicate refreshes when the day's commit has already landed.
+
+- [x] **Dec 10 hosting incident — production restored Dec 22.**
+      **Dec 22 recovery verified, 22:44Z:** source `c05545a`, Production
+      deployment **8774160436**; 36 GETs return 200 with expected bodies.
+      All 12 datasets match Dec 22 committed data and all 12 feeds match
+      the corrected exporter. Desktop/mobile Finder, ZIP, date guards,
+      Christmas exclusion and form-opening checks passed. Visible Chrome's
+      direct Cloud capture and QA-marked PostHog receipt are confirmed.
+      Public restoration gate is resolved; newsletter's independent gate
+      above remains blocking. No hosting/spend/DNS change made here.
+      Historical incident record follows.
+
       First independently observed at 18:16Z: homepage, guide, Finder,
       station JSON, ICS, sitemap and the exact deployment URL all return
       **HTTP 402 / `DEPLOYMENT_DISABLED`**. Vercel's 11:08Z notification
@@ -90,6 +120,9 @@ with the date; add discoveries at the appropriate tier.
       build: 123 tests / 165 URLs; see journal for release/browser evidence.
 
 - [ ] **Dec 14 crawl follow-up — targeted gaps outside the weekly sample.**
+      **Dec 22 recovery:** HTTP/body and browser prerequisites now pass.
+      The fresh weekly sample and targeted reinspections remain undone;
+      take them next before choosing a crawl-path or conversion change.
       **Dec 13 readiness check:** keep crawl-path changes deferred while
       production serves 402. After the live HTTP/body and browser recovery
       gates pass, take a fresh weekly sample and reinspect the targets below

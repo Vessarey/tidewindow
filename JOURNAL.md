@@ -5,6 +5,76 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-22 — Recovery: current production, explicit daylight/access limits
+
+**Primary action:** verified the restored host and corrected the presentation
+of modeled tide intervals across Finder, Trip Picker, station/month/state
+pages, shared cards/tables/curves and calendar feeds. Intervals, daylight
+overlap and the low's relation to sunrise/sunset are now separate; a computed
+interval is not labeled walkable or given an arrival instruction. Added the
+linked NWS beach-forecast guidance, verified Dec 22. Tide math, rankings,
+calendar event bounds and closure rules are unchanged. No editorial batch or
+new experiment. All **132 pre-existing held files** remained byte-identical.
+
+**Restoration / release:** the initial 33 GETs returned 200, but all 12 live
+datasets still matched Dec 10 deployment **8427716592 / `0462cd7`** exactly.
+The normal main pushes published `0be2cb4`, `68d7059` and `c05545a`. Final
+source **`c05545ab4ecc8c384c4bcdd415aaba24d64f9aa0`**, Production deployment
+**8774160436**, succeeded at **22:44:13Z**. At **22:44:29Z**, **36 production
+GETs passed**: expected HTML/robots/XML, all 12 station datasets matching
+committed **2026-12-22T06:49:05.758Z** data, all 12 ICS feeds byte-matching
+the corrected exporter, and the IndexNow key file. No old arrival instruction
+remained in the feeds; Cabrillo Christmas stayed excluded. The initial feed
+readback caught ordinary builds regenerating only Cabrillo's feed; the final
+pipeline now regenerates all 12 from unchanged committed predictions.
+
+**Validation:** final `PIPELINE_REFRESH=1 npm run build` passed TypeScript,
+**126 tests / zero failures**, **12 stations × seven months / 165 sitemap
+URLs**. Changed-file lint and diff checks passed. New regressions cover a
+post-sunset low with daylight overlap, unchanged calendar event bounds, and
+the actual ordinary-build path for all 12 feeds with network access blocked
+and prediction files unchanged. Local desktop/390px mobile tests and visible
+production Chrome verified selection, depth filtering, ZIP 92037, calendar
+form opening, Dec 24–26 trip ranking, reversed-date validation, the 21-day
+cap, Cabrillo Dec 25 exclusion and newsletter landing. No horizontal page
+overflow or browser error observed. Calendar reveal used a local dummy address
+with all external requests blocked; no production email was submitted.
+
+**Capture / performance:** visible Chrome POSTed to
+`https://us.i.posthog.com/i/v0/e/` with HTTP 200. Read-only PostHog **495836**,
+exact production host, returned pageview/pageleave/vitals rows carrying the
+exact QA URL; capture recovery is confirmed. Those QA events do not establish
+organic recovery, conversion improvement or a representative vitals sample.
+Reused today's earlier settled snapshots: Regular **Dec 15–21: zero observed
+pageviews and signup/tool events**; **Nov 24–Dec 21: 5,033 pageviews / 4,812
+distinct pageview IDs / seven signup events**. GSC Web/final **Dec 14–20:
+197 clicks / 7,066 impressions**, versus **306 / 12,105** Dec 7–13; the
+28-day count was **1,197 clicks** versus **639** previously. These are dated
+observations, not people counts or causal outage estimates. Existing sample
+floors, closed experiments and exit-intent authority hold remain intact.
+
+**Newsletter still blocked:** the Dec 17 independent accuracy gate is now
+explicit in the playbook and newsletter runbook. A local Dec 24–30 preview
+has 12 qualifying windows across five stations; all intervals extend after
+sunset and nine lows occur after sunset. It still calls La Jolla Dec 25
+walkable through 7:40 PM despite 4:48 PM sunset / 184 daylight minutes, and
+San Diego Dec 24 through 6:50 PM despite the current NPS 4:30 PM tidepool
+closure. It also renders a missing species common name as `null`. No template,
+audience, sending-path, broadcast, backfill or test-email change. Site recovery
+does not clear this separate gate.
+
+**Operations / next:** today's scheduled NOAA run **50993770872** already
+landed `f005459`; later slots correctly skipped, with no recovery dispatch or
+open reader issue. Verify the next full scheduled refresh, deployment and
+IndexNow submission now that the key serves 200; today's earlier 402 skip is
+not a post-recovery submission. Take the deferred weekly/targeted crawl sample
+before Newport editorial work. Resolve and independently review the actual
+newsletter before Dec 24 sending; preserve Dec 27/30/Jan 1 maintenance gates.
+No hosting-plan, payment or DNS change. Evidence: heartbeat workspace
+`artifacts/tidewindow-restoration-2026-12-22/`.
+
+---
+
 ## 2026-12-22 — Follow-up: correct analytics recovery destination
 
 **Primary action:** corrected the backlog's analytics recovery instruction.
