@@ -91,6 +91,44 @@ test("calendar preserves a real after-dark interval while separating daylight an
   assert.doesNotMatch(ics, /arrive by|walkable/i);
 });
 
+test("ordinary builds regenerate every calendar from committed predictions without network access", () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), "tide-committed-calendars-"));
+  try {
+    for (const dir of ["scripts/pipeline", "src/lib", "public/data-json/stations", "public/ics", "public/embed-badge"]) {
+      fs.mkdirSync(path.join(temp, dir), { recursive: true });
+    }
+    for (const name of ["run.mjs", "visit-exports.mjs", "stations.mjs", "holidays.mjs", "tide-math.mjs", "species.mjs"]) {
+      fs.writeFileSync(path.join(temp, "scripts/pipeline", name), read(`scripts/pipeline/${name}`));
+    }
+    for (const name of ["access.mjs", "published-months.json"]) fs.writeFileSync(path.join(temp, "src/lib", name), read(`src/lib/${name}`));
+    fs.symlinkSync(path.resolve(import.meta.dirname, "../node_modules"), path.join(temp, "node_modules"), "dir");
+    const indexText = read("public/data-json/index.json"), index = JSON.parse(indexText);
+    fs.writeFileSync(path.join(temp, "public/data-json/index.json"), indexText);
+    const originals = new Map();
+    for (const { slug } of index.stations) {
+      const text = read(`public/data-json/stations/${slug}.json`);
+      originals.set(slug, text);
+      fs.writeFileSync(path.join(temp, `public/data-json/stations/${slug}.json`), text);
+      fs.writeFileSync(path.join(temp, `public/ics/${slug}.ics`), "old template");
+    }
+    const guard = path.join(temp, "no-network.cjs");
+    fs.writeFileSync(guard, 'globalThis.fetch = () => { throw Error("Ordinary builds must use committed predictions"); };');
+    const run = spawnSync(process.execPath, ["--require", guard, "scripts/pipeline/run.mjs"], {
+      cwd: temp, encoding: "utf8", env: { ...process.env, PIPELINE_REFRESH: "", NODE_OPTIONS: "" },
+    });
+    assert.equal(run.status, 0, run.stdout + run.stderr);
+    assert.match(run.stdout, /using committed data-json/);
+    assert.equal(fs.readFileSync(path.join(temp, "public/data-json/index.json"), "utf8"), indexText);
+    for (const [slug, text] of originals) {
+      const station = JSON.parse(text);
+      assert.equal(fs.readFileSync(path.join(temp, `public/data-json/stations/${slug}.json`), "utf8"), text);
+      assert.equal(fs.readFileSync(path.join(temp, `public/ics/${slug}.ics`), "utf8"), buildIcs(station.station, station.windows, station.generatedAt), slug);
+    }
+  } finally {
+    fs.rmSync(temp, { recursive: true, force: true });
+  }
+});
+
 for (const date of closed) {
   test(`actual newsletter dry-run excludes closed ${date} and still renders an open alternative`, () => {
     const temp = fs.mkdtempSync(path.join(os.tmpdir(), "cabrillo-newsletter-"));

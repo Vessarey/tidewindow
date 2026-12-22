@@ -354,10 +354,15 @@ async function processStation(station, holidays, generatedAt) {
 async function main() {
   if (!process.env.PIPELINE_REFRESH && fs.existsSync(path.join(OUT_DATA, "index.json"))) {
     console.log("pipeline: using committed data-json (PIPELINE_REFRESH=1 to fetch fresh NOAA data)");
-    // Rebuild Cabrillo's recommendation assets from unchanged committed predictions.
+    // Apply calendar-template corrections on ordinary deployments as well as
+    // refresh runs, without fetching or changing the committed predictions.
+    for (const station of STATIONS) {
+      const data = JSON.parse(fs.readFileSync(path.join(OUT_DATA, "stations", `${station.slug}.json`), "utf8"));
+      fs.writeFileSync(path.join(OUT_ICS, `${station.slug}.ics`), buildIcs(data.station, data.windows, data.generatedAt));
+    }
+    // Rebuild Cabrillo's badge so known holiday closures stay excluded.
     const data = JSON.parse(fs.readFileSync(path.join(OUT_DATA, "stations", "san-diego-ca.json"), "utf8"));
     const next30 = visitWindows(data.station.slug, data.windows).filter((w) => w.lowTime > data.generatedAt && w.lowTime < data.generatedAt + 30 * 86400_000);
-    fs.writeFileSync(path.join(OUT_ICS, `${data.station.slug}.ics`), buildIcs(data.station, data.windows, data.generatedAt));
     fs.writeFileSync(path.join(OUT_BADGE, `${data.station.slug}.html`), buildBadgeHtml(data.station, [...next30].sort((a,b) => b.score - a.score)[0] ?? null, posthogKey));
     return;
   }
