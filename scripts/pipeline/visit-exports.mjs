@@ -30,13 +30,16 @@ export function buildIcs(station, windows, generatedAt) {
       `DTEND:${icsDate(w.windowEnd)}`,
       `SUMMARY:${icsEscape(`${w.band} low tide: ${w.lowHeight.toFixed(1)} ft at ${w.lowTimeLocal} (${station.name})`)}`,
       `DESCRIPTION:${icsEscape(
-        `Score ${w.score}/100. Arrive by ${w.arriveByLocal}. Low of ${w.lowHeight.toFixed(1)} ft MLLW at ${w.lowTimeLocal}. ` +
-          `Computed from NOAA station ${station.noaaId} predictions. Predictions are not observations — check conditions. ` +
+        `Score ${w.score}/100. Low of ${w.lowHeight.toFixed(1)} ft MLLW at ${w.lowTimeLocal}. ` +
+          `This event spans the predicted tide interval, not daylight or access hours. Daylight overlap: ${w.daylightMin} minutes. ` +
+          `Sunrise: ${w.sunriseLocal ?? "unavailable"}. Sunset: ${w.sunsetLocal ?? "unavailable"}. ` +
+          `Scores do not assess waves, coastal hazards or opening hours. ` +
+          `Computed from NOAA station ${station.noaaId} predictions. Predictions are not observations. ` +
           `https://thetidewindow.com/beaches/${station.stateSlug}/${station.slug}/`
       )}`,
       "BEGIN:VALARM",
       "ACTION:DISPLAY",
-      "DESCRIPTION:Tide window opens soon",
+      "DESCRIPTION:Predicted tide interval begins soon",
       "TRIGGER:-PT45M",
       "END:VALARM",
       "END:VEVENT"

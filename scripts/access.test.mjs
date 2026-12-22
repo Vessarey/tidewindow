@@ -78,6 +78,19 @@ test("calendar feed drops both closed dates and preserves nearby eligible open d
   }
 });
 
+test("calendar preserves a real after-dark interval while separating daylight and access limits", () => {
+  const w = data.windows.find((w) => w.date === "2026-12-24" && w.score >= 60);
+  assert.ok(w && w.windowEnd > w.sunset);
+  const ics = buildIcs(data.station, [w], w.windowStart - 1);
+  const stamp = (ms) => new Date(ms).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  assert.ok(ics.includes(`DTSTART:${stamp(w.windowStart)}`));
+  assert.ok(ics.includes(`DTEND:${stamp(w.windowEnd)}`));
+  assert.ok(ics.includes(`Daylight overlap: ${w.daylightMin} minutes.`));
+  assert.ok(ics.includes(`Sunset: ${w.sunsetLocal}.`));
+  assert.match(ics, /not daylight or access hours/);
+  assert.doesNotMatch(ics, /arrive by|walkable/i);
+});
+
 for (const date of closed) {
   test(`actual newsletter dry-run excludes closed ${date} and still renders an open alternative`, () => {
     const temp = fs.mkdtempSync(path.join(os.tmpdir(), "cabrillo-newsletter-"));

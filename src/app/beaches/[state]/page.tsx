@@ -6,6 +6,8 @@ import { getActiveRoundup } from "@/lib/content";
 import { WindowCard } from "@/components/window-bits";
 import { BreadcrumbJsonLd } from "@/components/json-ld";
 import EmailSignup from "@/components/email-signup";
+import PredictionNotice from "@/components/prediction-notice";
+import { fmtPredictionTiming, fmtSunEdge } from "@/lib/format";
 
 export function generateStaticParams() {
   const { stations } = getIndex();
@@ -19,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   if (!group.length) return {};
   return {
     title: `${group[0].stateName} minus tide windows`,
-    description: `The best upcoming daylight low-tide windows across ${group[0].stateName} — tidepooling and beachcombing hours computed from NOAA predictions, updated daily.`,
+    description: `Ranked NOAA tide intervals across ${group[0].stateName}, with daylight overlap shown separately. Predictions do not establish beach access. Updated daily.`,
     alternates: { canonical: "./" },
   };
 }
@@ -54,22 +56,23 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
       </nav>
       <h1 className="mt-2 text-3xl sm:text-4xl">{stateName}: the hours worth driving for</h1>
 
+      <PredictionNotice />
       <div className="answer-box">
         <span className="stamp">Computed {fmtStamp(generatedAt)} · next 30 days · NOAA CO-OPS predictions</span>
         <p>
           {upcoming[0] ? (
             <>
-              The best daylight window in {stateName} in the next 30 days is{" "}
+              The highest-scoring modeled interval in {stateName} in the next 30 days is{" "}
               <strong>
                 {fmtDate(upcoming[0].w.date)} ({upcoming[0].w.weekday})
               </strong>{" "}
               at <strong>{upcoming[0].s.name}</strong>: a{" "}
               <strong className="num">{upcoming[0].w.lowHeight.toFixed(1)} ft</strong> low at{" "}
-              <strong className="num">{upcoming[0].w.lowTimeLocal}</strong>, walkable{" "}
-              {upcoming[0].w.windowStartLocal}–{upcoming[0].w.windowEndLocal}, scoring {upcoming[0].w.score}/100.
+              <strong className="num">{upcoming[0].w.lowTimeLocal}</strong> ({fmtSunEdge(upcoming[0].w)}).{" "}
+              {fmtPredictionTiming(upcoming[0].w)} Score: {upcoming[0].w.score}/100.
             </>
           ) : (
-            <>No standout daylight windows in the next 30 days — the ranked list below shows the next dates that qualify.</>
+            <>No modeled intervals in the next 30 days — check the station calendars for later dates.</>
           )}
         </p>
       </div>
