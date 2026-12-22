@@ -96,7 +96,7 @@ export default function ExitIntentSignup() {
         <EmailSignup
           source="exit-intent"
           headline="Before you go — the Minus Tide Alert"
-          blurb="One email a week with your coast's ranked daylight windows — computed from NOAA data, never padded. Sent every Thursday."
+          blurb="Modeled tide intervals, daylight overlap and recent sightings across our covered coasts. Delivery is paused for an accuracy review."
           cta="Join the list"
         />
       </div>

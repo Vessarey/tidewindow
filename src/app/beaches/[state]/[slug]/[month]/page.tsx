@@ -238,7 +238,7 @@ export default async function MonthPage({ params }: { params: Promise<{ state: s
         <EmailSignup
           source="month_page"
           headline={`Never miss a ${s.name} window`}
-          blurb="One email a week with your coast's ranked windows — computed from NOAA data, never padded. Sent every Thursday."
+          blurb="Modeled tide intervals, daylight overlap and recent sightings across our covered coasts. Delivery is paused for an accuracy review."
           cta="Join the list"
         />
       </div>

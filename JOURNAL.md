@@ -5,6 +5,24 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-22 — Shared signup messages honor the same delivery hold
+
+The local dependency smoke check found the calendar opt-in still promising
+Thursday delivery; a focused source search found the same promise in shared
+signup confirmation and six caller blurbs. Aligned all of those messages with
+the established pause. Calendar copy now distinguishes daylight overlap from
+full event bounds/access hours and still discloses newsletter consent. Only
+copy changed: capture handlers, form validation, sources, list handling and
+exit-intent frequency/eligibility remain unchanged. This is an accuracy fix,
+not an experiment restart or the separately held exit-intent removal.
+
+Validation: ordinary build and existing tests; changed-file lint. Current
+source has no Thursday-send promise in these React surfaces. Next dependency
+changes remain isolated. No email, production form submission or recipient
+change. The local calendar reveal used a dummy address with HTTPS blocked.
+
+---
+
 ## 2026-12-22 — Newsletter landing reflects the delivery hold
 
 The dependency compatibility lint check exposed an existing unescaped JSX

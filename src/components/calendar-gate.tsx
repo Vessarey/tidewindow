@@ -43,8 +43,9 @@ export default function CalendarGate({
       <div className="signup-box !my-4">
         <p className="signup-headline">Your {stationName} tide calendar</p>
         <p className="signup-blurb">
-          Every Good-or-better daylight window for the next 12 months — as a calendar feed you can subscribe to, plus
-          a printable year view. We&apos;ll also send the weekly Minus Tide Alert for your coast, every Thursday.
+          Get calendar entries for Good-or-better tide intervals with at least 30 minutes of daylight overlap,
+          plus a printable view. Intervals can extend after dark and are not access hours.
+          This also joins the Minus Tide Alert list; email delivery is paused for an accuracy review.
           No spam, unsubscribe anytime.
         </p>
         <form
