@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "source": "NOAA CO-OPS station 9432780 (Charleston) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "charleston-or",
@@ -16,6 +16,18 @@
   "method": "hourly-interpolation"
  },
  "next_60d_best_8": [
+  {
+   "date": "2027-02-19",
+   "weekday": "Fri",
+   "low_ft": -1.13,
+   "low_time_local": "5:09 PM",
+   "window_local": "3:05 PM–7:15 PM",
+   "arrive_by_local": "4:09 PM",
+   "daylight_min": 168,
+   "score": 69,
+   "band": "Good",
+   "weekend_or_holiday": false
+  },
   {
    "date": "2027-01-20",
    "weekday": "Wed",
@@ -96,18 +108,6 @@
    "window_local": "4:10 PM–9:05 PM",
    "arrive_by_local": "5:30 PM",
    "daylight_min": 36,
-   "score": 59,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2027-01-19",
-   "weekday": "Tue",
-   "low_ft": -0.775,
-   "low_time_local": "3:49 PM",
-   "window_local": "1:45 PM–6:00 PM",
-   "arrive_by_local": "2:49 PM",
-   "daylight_min": 207,
    "score": 59,
    "band": "Fair",
    "weekend_or_holiday": false
@@ -403,18 +403,6 @@
    "daylight_min": 125,
    "score": 63,
    "band": "Good",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "Mon",
-   "low_ft": -0.776,
-   "low_time_local": "4:05 PM",
-   "window_local": "2:05 PM–6:15 PM",
-   "arrive_by_local": "3:05 PM",
-   "daylight_min": 159,
-   "score": 55,
-   "band": "Fair",
    "weekend_or_holiday": false
   }
  ],
@@ -1972,20 +1960,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-21",
-   "weekday": "Mon",
-   "low_ft": -0.776,
-   "low_time_local": "4:05 PM",
-   "window_local": "2:05 PM–6:15 PM",
-   "arrive_by_local": "3:05 PM",
-   "daylight_min": 159,
-   "score": 55,
-   "band": "Fair",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 231,
-   "min_to_sun_edge": 39
-  },
-  {
    "date": "2026-12-22",
    "weekday": "Tue",
    "low_ft": -1.459,
@@ -2054,33 +2028,32 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 240,
    "min_to_sun_edge": -8
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Wed",
+   "low_ft": -0.343,
+   "low_time_local": "5:40 PM",
+   "window_local": "3:50 PM–7:35 PM",
+   "arrive_by_local": "4:40 PM",
+   "daylight_min": 67,
+   "score": 31,
+   "band": "Skip",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 246,
+   "min_to_sun_edge": -43
   }
  ],
  "species_last60d_5km": [
   {
-   "commonName": "Horned Nudibranch",
-   "scientificName": "Hermissenda crassicornis",
-   "count": 11
+   "commonName": "Mossy Chiton",
+   "scientificName": "Mopalia muscosa",
+   "count": 6
   },
   {
    "commonName": "Black Tegula",
    "scientificName": "Tegula funebralis",
    "count": 4
-  },
-  {
-   "commonName": "Opalescent Nudibranch",
-   "scientificName": "Hermissenda opalescens",
-   "count": 4
-  },
-  {
-   "commonName": "Lined Chiton",
-   "scientificName": "Tonicella lineata",
-   "count": 3
-  },
-  {
-   "commonName": "Ridge-tailed Dorid",
-   "scientificName": "Diaphorodoris lirulatocauda",
-   "count": 3
   },
   {
    "commonName": "Gumboot Chiton",
@@ -2093,8 +2066,8 @@
    "count": 3
   },
   {
-   "commonName": "Brown-streaked Sapsucker",
-   "scientificName": "Stiliger fuscovittatus",
+   "commonName": "Lined Chiton",
+   "scientificName": "Tonicella lineata",
    "count": 2
   },
   {
@@ -2103,9 +2076,24 @@
    "count": 2
   },
   {
-   "commonName": "Mossy Chiton",
-   "scientificName": "Mopalia muscosa",
-   "count": 2
+   "commonName": "Woody Chiton",
+   "scientificName": "Mopalia lignosa",
+   "count": 1
+  },
+  {
+   "commonName": "Rough Keyhole Limpet",
+   "scientificName": "Diodora aspera",
+   "count": 1
+  },
+  {
+   "commonName": "Fingered Limpet",
+   "scientificName": "Lottia digitalis",
+   "count": 1
+  },
+  {
+   "commonName": "Gould's baby chiton",
+   "scientificName": "Cyanoplax dentiens",
+   "count": 1
   }
  ]
 }

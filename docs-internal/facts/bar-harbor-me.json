@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "source": "NOAA CO-OPS station 8413320 (Bar Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "bar-harbor-me",
@@ -27,6 +27,18 @@
    "score": 69,
    "band": "Good",
    "weekend_or_holiday": true
+  },
+  {
+   "date": "2027-02-19",
+   "weekday": "Fri",
+   "low_ft": -1.168,
+   "low_time_local": "3:20 PM",
+   "window_local": "1:40 PM–5:00 PM",
+   "arrive_by_local": "2:20 PM",
+   "daylight_min": 200,
+   "score": 69,
+   "band": "Good",
+   "weekend_or_holiday": false
   },
   {
    "date": "2027-01-22",
@@ -97,18 +109,6 @@
    "arrive_by_local": "3:41 PM",
    "daylight_min": 68,
    "score": 55,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2027-02-18",
-   "weekday": "Thu",
-   "low_ft": -0.624,
-   "low_time_local": "2:24 PM",
-   "window_local": "12:50 PM–3:55 PM",
-   "arrive_by_local": "1:24 PM",
-   "daylight_min": 185,
-   "score": 53,
    "band": "Fair",
    "weekend_or_holiday": false
   }
@@ -406,18 +406,6 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-21",
-   "weekday": "Mon",
-   "low_ft": -0.342,
-   "low_time_local": "1:59 PM",
-   "window_local": "12:35 PM–3:20 PM",
-   "arrive_by_local": "12:59 PM",
-   "daylight_min": 165,
-   "score": 45,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2026-12-27",
    "weekday": "Sun",
    "low_ft": -0.194,
@@ -462,6 +450,18 @@
    "arrive_by_local": "8:44 AM",
    "daylight_min": 90,
    "score": 16,
+   "band": "Skip",
+   "weekend_or_holiday": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Thu",
+   "low_ft": 0.696,
+   "low_time_local": "10:48 AM",
+   "window_local": "10:15 AM–11:20 AM",
+   "arrive_by_local": "9:48 AM",
+   "daylight_min": 65,
+   "score": 12,
    "band": "Skip",
    "weekend_or_holiday": false
   }
@@ -2108,7 +2108,7 @@
   {
    "commonName": "Common Periwinkle",
    "scientificName": "Littorina littorea",
-   "count": 7
+   "count": 6
   },
   {
    "commonName": "Fuzzy Onchidoris",

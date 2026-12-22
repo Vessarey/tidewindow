@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -428,18 +428,6 @@
    "score": 60,
    "band": "Good",
    "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "Mon",
-   "low_ft": -1.04,
-   "low_time_local": "2:47 PM",
-   "window_local": "12:10 PM–5:45 PM",
-   "arrive_by_local": "1:47 PM",
-   "daylight_min": 285,
-   "score": 66,
-   "band": "Good",
-   "weekend_or_holiday": false
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [
@@ -2088,12 +2076,12 @@
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 181
+   "count": 183
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 120
+   "count": 131
   },
   {
    "commonName": "Spotted Dorid",
@@ -2103,7 +2091,7 @@
   {
    "commonName": "Monterey Dorid",
    "scientificName": "Doris montereyensis",
-   "count": 87
+   "count": 89
   },
   {
    "commonName": "Opalescent Nudibranch",
@@ -2123,17 +2111,17 @@
   {
    "commonName": "Mossy Chiton",
    "scientificName": "Mopalia muscosa",
-   "count": 33
+   "count": 34
   },
   {
    "commonName": "Noble Dorid",
    "scientificName": "Peltodoris nobilis",
-   "count": 23
+   "count": 24
   },
   {
-   "commonName": "Black Tegula",
-   "scientificName": "Tegula funebralis",
-   "count": 20
+   "commonName": "Olive's Aeolid",
+   "scientificName": "Anteaeolidiella oliviae",
+   "count": 21
   }
  ]
 }

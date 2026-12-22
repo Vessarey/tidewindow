@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -101,15 +101,15 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-22",
-   "weekday": "Tue",
-   "low_ft": -1.405,
-   "low_time_local": "3:31 PM",
-   "window_local": "12:45 PM–6:35 PM",
-   "arrive_by_local": "2:31 PM",
-   "daylight_min": 251,
-   "score": 73,
-   "band": "Good",
+   "date": "2027-02-19",
+   "weekday": "Fri",
+   "low_ft": -1.305,
+   "low_time_local": "3:37 PM",
+   "window_local": "1:00 PM–6:25 PM",
+   "arrive_by_local": "2:37 PM",
+   "daylight_min": 292,
+   "score": 76,
+   "band": "Great",
    "weekend_or_holiday": false
   }
  ],
@@ -428,18 +428,6 @@
    "score": 63,
    "band": "Good",
    "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "Mon",
-   "low_ft": -0.884,
-   "low_time_local": "2:45 PM",
-   "window_local": "12:10 PM–5:35 PM",
-   "arrive_by_local": "1:45 PM",
-   "daylight_min": 286,
-   "score": 63,
-   "band": "Good",
-   "weekend_or_holiday": false
   }
  ],
  "king_season_oct26_mar27_lowest5_daylight": [
@@ -2098,7 +2086,7 @@
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 38
+   "count": 35
   },
   {
    "commonName": "East Pacific Red Octopus",
@@ -2108,16 +2096,16 @@
   {
    "commonName": "Noble Dorid",
    "scientificName": "Peltodoris nobilis",
-   "count": 31
-  },
-  {
-   "commonName": "Leafy Hornmouth",
-   "scientificName": "Ceratostoma foliatum",
-   "count": 31
+   "count": 32
   },
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
+   "count": 32
+  },
+  {
+   "commonName": "Leafy Hornmouth",
+   "scientificName": "Ceratostoma foliatum",
    "count": 31
   },
   {
