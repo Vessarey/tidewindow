@@ -11,7 +11,7 @@ export default function TideCurve({
   height = 140,
   showLabels = true,
   description,
-  thresholdLabel = "+1.0 ft walkable",
+  thresholdLabel = "+1.0 ft modeled threshold",
 }: {
   window: TideWindow;
   width?: number;
@@ -45,7 +45,7 @@ export default function TideCurve({
     <svg
       viewBox={`0 0 ${width} ${height}`}
       role="img"
-      aria-label={description ?? `Tide curve for ${w.date}: low of ${w.lowHeight.toFixed(1)} ft at ${w.lowTimeLocal}, walkable window ${w.windowStartLocal} to ${w.windowEndLocal}`}
+      aria-label={description ?? `Tide curve for ${w.date}: low of ${w.lowHeight.toFixed(1)} ft at ${w.lowTimeLocal}, predicted tide interval ${w.windowStartLocal} to ${w.windowEndLocal}; daylight overlap ${w.daylightMin} minutes`}
       className="w-full"
     >
       {/* walkable window shading */}

@@ -10,7 +10,7 @@ import { ScoreBadge } from "@/components/window-bits";
 import TideCurve from "@/components/tide-curve";
 import CalendarGate from "@/components/calendar-gate";
 import { capture } from "@/components/analytics";
-import { fmtDate, fmtStamp, liveNow, liveWindows, synthesis } from "@/lib/format";
+import { fmtDate, fmtStamp, fmtPredictionTiming, fmtSunEdge, liveNow, liveWindows, synthesis } from "@/lib/format";
 import { assetUrl } from "@/lib/site-config";
 import { ZIP_HANDOFF_KEY } from "@/components/zip-jump";
 
@@ -179,7 +179,7 @@ export default function Finder({ stations }: { stations: StationOption[] }) {
             value={depth}
             onChange={(e) => setDepth(e.target.value as Depth)}
           >
-            <option value="any">Any walkable low</option>
+            <option value="any">Any modeled low</option>
             <option value="minus">Minus tides only (&lt; 0 ft)</option>
             <option value="deep">−1.0 ft and lower</option>
           </select>
@@ -198,6 +198,7 @@ export default function Finder({ stations }: { stations: StationOption[] }) {
             <p>{synthesis(data, 30, now, results)}</p>
           </div>
 
+          <PredictionCaveat />
           {results[0] && <TideCurve window={results[0]} />}
 
           <div className="mt-4 grid gap-3">
@@ -209,10 +210,10 @@ export default function Finder({ stations }: { stations: StationOption[] }) {
                     <span className={w.isWeekend || w.isHoliday ? "text-kelp-deep" : "text-ink-soft"}>({w.weekday}{w.isHoliday ? " ✳" : ""})</span>
                   </p>
                   <p className="num mt-0.5 text-[0.92rem]">
-                    {w.lowHeight.toFixed(1)} ft at {w.lowTimeLocal} · walkable {w.windowStartLocal}–{w.windowEndLocal} · arrive {w.arriveByLocal}
+                    {w.lowHeight.toFixed(1)} ft at {w.lowTimeLocal} · {fmtSunEdge(w)}
                   </p>
                   <p className="text-[0.82rem] text-ink-soft">
-                    {w.night ? "Night low — scores 0" : `${Math.floor(w.daylightMin / 60)}h ${w.daylightMin % 60}m daylight`}
+                    {fmtPredictionTiming(w)}
                     {w.conditions ? ` · ${w.conditions.forecast}, ${w.conditions.tempF}°F` : ""}
                   </p>
                 </div>
@@ -222,12 +223,10 @@ export default function Finder({ stations }: { stations: StationOption[] }) {
           </div>
           {results.length === 0 && (
             <p className="mt-4 text-ink-soft">
-              Nothing matches that depth filter in the next 30 days. Try “any walkable low,” or check the station&apos;s
+              Nothing matches that depth filter in the next 30 days. Try “any modeled low,” or check the station&apos;s
               monthly calendars for the next qualifying dates.
             </p>
           )}
-
-          <PredictionCaveat />
 
           <div className="mt-6 flex flex-wrap items-center gap-4">
             <CalendarGate stationSlug={data.station.slug} stationName={data.station.name} />

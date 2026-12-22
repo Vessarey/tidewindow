@@ -1,3 +1,5 @@
+import PredictionNotice from "@/components/prediction-notice";
+import { fmtPredictionTiming, fmtSunEdge } from "@/lib/format";
 import Link from "next/link";
 import AccessNotice from "@/components/access-notice";
 import type { Metadata } from "next";
@@ -61,7 +63,7 @@ export default async function StationPage({ params }: { params: Promise<{ state:
     {
       q: `When is the next good low tide at ${s.name}?`,
       a: best
-        ? `${fmtDate(best.date)} (${best.weekday}): a ${best.lowHeight.toFixed(1)} ft low at ${best.lowTimeLocal}, walkable from ${best.windowStartLocal} to ${best.windowEndLocal} — score ${best.score}/100. Computed from NOAA station ${s.noaaId} predictions.`
+        ? `${fmtDate(best.date)} (${best.weekday}): a ${best.lowHeight.toFixed(1)} ft low at ${best.lowTimeLocal}, ${fmtPredictionTiming(best)} Low: ${fmtSunEdge(best)} — score ${best.score}/100. Computed from NOAA station ${s.noaaId} predictions.`
         : `No qualifying daylight window in the next 90 days of NOAA station ${s.noaaId} predictions — check the monthly calendars for the next dates.`,
     },
     {
@@ -69,8 +71,8 @@ export default async function StationPage({ params }: { params: Promise<{ state:
       a: `Tidewindow counts a window whenever the predicted height falls below +1.0 ft MLLW, and scores depth from +0.5 ft (0 points) to −2.0 ft (50 points). The lower the tide, the more of the intertidal zone is exposed — minus tides (below 0 ft) are when ${s.spots[0]} is at its best.`,
     },
     {
-      q: `How many daylight minus tides does ${s.name} get in the next 30 days?`,
-      a: `${daylightMinus} of the next 30 days' ${minusCount} ${s.slug === "san-diego-ca" ? "visit-eligible " : ""}minus tides overlap daylight by at least 30 minutes, as of ${fmtStamp(data.generatedAt)}. The full list is in the table above.`,
+      q: `How many minus-tide windows overlap daylight at ${s.name} in the next 30 days?`,
+      a: `${daylightMinus} of the next 30 days' ${minusCount} ${s.slug === "san-diego-ca" ? "visit-eligible " : ""}minus-tide windows overlap daylight by at least 30 minutes, as of ${fmtStamp(data.generatedAt)}. This does not mean the low itself occurs in daylight. The full list is in the table above.`,
     },
   ];
 
@@ -101,6 +103,7 @@ export default async function StationPage({ params }: { params: Promise<{ state:
       </p>
 
       <AccessNotice slug={s.slug} />
+      <PredictionNotice />
       <div className="answer-box">
         <span className="stamp">Next best window · computed {fmtStamp(data.generatedAt)}</span>
         {best ? (
@@ -109,8 +112,7 @@ export default async function StationPage({ params }: { params: Promise<{ state:
               {fmtDate(best.date)} ({best.weekday})
             </strong>
             : the tide bottoms at <strong className="num">{best.lowHeight.toFixed(1)} ft</strong> at{" "}
-            <strong className="num">{best.lowTimeLocal}</strong> — walkable {best.windowStartLocal}–
-            {best.windowEndLocal}, arrive by <span className="num">{best.arriveByLocal}</span>.{" "}
+            <strong className="num">{best.lowTimeLocal}</strong> ({fmtSunEdge(best)}). {fmtPredictionTiming(best)}{" "}
             <ScoreBadge w={best} />
             {best.conditions && (
               <span className="mt-1 block text-[0.9rem] text-ink-soft">

@@ -130,9 +130,9 @@ export function synthesis(data: StationData, days: number, now: number, selected
     : `No lows below +1.0 ft in the next ${days} days at this station.`;
   const bestStr = `${best.weekday} ${best.date.slice(5).replace("-", "/")} at ${best.lowTimeLocal} (${best.lowHeight.toFixed(1)} ft, score ${best.score})`;
   if (minusDaylight.length === 0) {
-    return `None of the next ${days} days' ${lows.length} qualifying lows is a daylight minus tide — the best available is ${bestStr}.`;
+    return `None of the next ${days} days' ${lows.length} qualifying lows has a minus-tide window with at least 30 minutes of daylight overlap. The highest-scoring low is ${bestStr}.`;
   }
-  return `Only ${minusDaylight.length} of the next ${days} days' ${lows.length} qualifying lows ${minusDaylight.length === 1 ? "is a" : "are"} daylight minus tide${minusDaylight.length === 1 ? "" : "s"}; the best is ${bestStr}.`;
+  return `${minusDaylight.length} of the next ${days} days' ${lows.length} qualifying lows ${minusDaylight.length === 1 ? "has a minus-tide window" : "have minus-tide windows"} with at least 30 minutes of daylight overlap. The highest-scoring low is ${bestStr}.`;
 }
 
 /** Describe the nearest solar event using the actual order of the timestamps. */

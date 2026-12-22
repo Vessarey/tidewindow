@@ -24,6 +24,33 @@ gitignored files listed in AGENT_PLAYBOOK.md section 1; nothing here is secret.
 
 ## Weekly send runbook (once real signups exist)
 
+### Dec 22 restoration: independent newsletter accuracy gate remains blocking
+
+The restoration request explicitly preserves the Dec 17 independent newsletter
+gate. Restoring HTTP 200 or deploying the site correction does not clear it.
+Do not enable or send the Dec 24 issue until its own review passes. No backfill,
+test email or audience mutation is authorized by the recovery work.
+
+A local Dec 24–30 dry-run, independently checked against Dec 22 committed
+predictions, contains 12 Good-or-better qualifying windows across five stations.
+All 12 modeled intervals extend after sunset, and nine lows themselves occur
+after sunset. The existing template labels these as daylight/walkable windows
+and supplies an arrival time. For example, La Jolla on Dec 25 is printed as
+walkable 1:45–7:40 PM, but the stored daylight overlap is 184 minutes and sunset
+is 4:48 PM. San Diego on Dec 24 is printed through 6:50 PM, while the
+[current NPS hours](https://www.nps.gov/cabr/planyourvisit/hours.htm), checked
+Dec 22, close the tidepools/coastal area at 4:30 PM. The Christmas closure
+filter correctly excludes San Diego Dec 25. Correct exclusion does not make
+the remaining full intervals access hours. The draft also prints a missing
+species common name as `null`; retain this as a separate preview defect.
+
+Before any later issue: resolve the interval/daylight/access wording under the
+existing template-approval rules, render both HTML and plain text for the actual
+week, independently recompute the complete selection, visually review the
+complete preview, and pass live destination, consent, suppression and adverse-
+event checks. No newsletter template, selection algorithm or send path was
+changed by the Dec 22 site correction.
+
 ### Nov 12 correction published; November 19 issue gates remain
 
 The owner approved the bounded Trip Picker wording correction on Nov 12.

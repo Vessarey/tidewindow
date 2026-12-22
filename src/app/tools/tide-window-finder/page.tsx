@@ -25,8 +25,8 @@ export default function Page() {
         <Link href="/guides/what-is-a-minus-tide/" className="underline decoration-kelp/50 hover:decoration-kelp">
           minus tide
         </Link>{" "}
-        — is at your beach? Pick the nearest of 12 NOAA stations below and get the next 30 days of walkable
-        windows, ranked. A window is any stretch when the predicted tide sits below +1.0 ft MLLW; the score folds
+        — is at your beach? Pick the nearest of 12 NOAA stations below and get the next 30 days of modeled tide
+        intervals, ranked. A window is any stretch when the predicted tide sits below +1.0 ft MLLW; the score folds
         in depth, daylight overlap, weekends, and season.
       </p>
       <div className="mt-6">

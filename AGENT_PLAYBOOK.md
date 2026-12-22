@@ -242,6 +242,12 @@ g. **Coverage expansion:** add a new NOAA station to
       presented as one. Any deviation (new sections, tone changes, promotions,
       anything beyond windows + article links) requires a fresh, explicit
       owner OK before sending; absent that, skip the send and journal why.
+      **Independent newsletter accuracy gate (retained Dec 22):** site
+      restoration does not clear the Dec 17 newsletter hold. The unresolved
+      daylight/full-interval and access claims in the actual digest must pass
+      the separate issue review documented in `docs-internal/resend-newsletter.md`
+      before any next send. The site correction grants no newsletter activation,
+      backfill or test-email authorization.
 - [x] **GSC property + API access**: verified 2026-07-03; API access LIVE since
       2026-07-04 via service account gsc-reader@tidewindow-agent (key gitignored
       at docs-internal/gsc-service-account.json). Use `node scripts/gsc-query.mjs

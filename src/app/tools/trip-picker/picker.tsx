@@ -9,7 +9,7 @@ import { ScoreBadge } from "@/components/window-bits";
 import TideCurve from "@/components/tide-curve";
 import CalendarGate from "@/components/calendar-gate";
 import { capture } from "@/components/analytics";
-import { fmtDate, fmtStamp, type TideWindow } from "@/lib/format";
+import { fmtDate, fmtStamp, fmtPredictionTiming, fmtSunEdge, type TideWindow } from "@/lib/format";
 
 export default function TripPicker({ stations }: { stations: StationOption[] }) {
   const [slug, setSlug] = useState<string | null>(null);
@@ -76,17 +76,16 @@ export default function TripPicker({ stations }: { stations: StationOption[] }) 
                 </span>
                 {best.score >= 40 ? (
                   <p className="text-lg">
-                    <strong>{fmtDate(best.date)} ({best.weekday})</strong>: be on the beach by{" "}
-                    <strong className="num">{best.arriveByLocal}</strong> — the tide bottoms at{" "}
+                    <strong>{fmtDate(best.date)} ({best.weekday})</strong>: the predicted low is{" "}
                     <strong className="num">{best.lowHeight.toFixed(1)} ft</strong> at{" "}
-                    <strong className="num">{best.lowTimeLocal}</strong>, walkable until {best.windowEndLocal}.{" "}
+                    <strong className="num">{best.lowTimeLocal}</strong> ({fmtSunEdge(best)}). {fmtPredictionTiming(best)}{" "}
                     <ScoreBadge w={best} />
                   </p>
                 ) : (
                   <p className="text-lg">
                     Honestly? <strong>Not a great stretch.</strong> The best your dates offer is {fmtDate(best.date)} at{" "}
-                    <span className="num">{best.lowTimeLocal}</span> ({best.lowHeight.toFixed(1)} ft, score {best.score}
-                    ).{" "}
+                    <span className="num">{best.lowTimeLocal}</span> ({best.lowHeight.toFixed(1)} ft, score {best.score}; {fmtSunEdge(best)}
+                    ). {fmtPredictionTiming(best)}{" "}
                     {nextGreat && (
                       <>
                         The next genuinely good window at {data.station.name} is{" "}
@@ -98,6 +97,7 @@ export default function TripPicker({ stations }: { stations: StationOption[] }) 
                 )}
                 {clampedNote && <p className="mt-1 text-[0.8rem] text-ink-soft">{clampedNote}</p>}
               </div>
+              <PredictionCaveat />
               <TideCurve window={best} />
               {ranked.length > 1 && (
                 <>
@@ -106,7 +106,7 @@ export default function TripPicker({ stations }: { stations: StationOption[] }) 
                     {ranked.slice(1, 4).map((w) => (
                       <div key={w.lowTime} className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-ink/15 bg-white/60 px-4 py-2.5">
                         <p className="num text-[0.95rem]">
-                          {fmtDate(w.date)} ({w.weekday}) · {w.lowHeight.toFixed(1)} ft at {w.lowTimeLocal} · {w.windowStartLocal}–{w.windowEndLocal}
+                          {fmtDate(w.date)} ({w.weekday}) · {w.lowHeight.toFixed(1)} ft at {w.lowTimeLocal} · {fmtSunEdge(w)}. {fmtPredictionTiming(w)}
                         </p>
                         <ScoreBadge w={w} />
                       </div>
@@ -114,7 +114,6 @@ export default function TripPicker({ stations }: { stations: StationOption[] }) 
                   </div>
                 </>
               )}
-              <PredictionCaveat />
               <div className="mt-6">
                 <CalendarGate stationSlug={data.station.slug} stationName={data.station.name} />
               </div>

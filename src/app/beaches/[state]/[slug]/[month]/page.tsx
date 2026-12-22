@@ -1,3 +1,5 @@
+import PredictionNotice from "@/components/prediction-notice";
+import { fmtPredictionTiming, fmtSunEdge } from "@/lib/format";
 import Link from "next/link";
 import AccessNotice from "@/components/access-notice";
 import { accessClosure, visitWindows } from "@/lib/access.mjs";
@@ -36,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     const lowest = [...monthWindows].sort((a, b) => a.lowHeight - b.lowHeight)[0];
     const daylightMinus = monthWindows.filter((w) => w.isMinusTide && w.daylightMin >= 30).length;
     if (lowest) {
-      description = `${fmtMonth(month)} high and low tide chart for ${s.name}, NOAA ${s.noaaId}: lowest qualifying tide ${lowest.lowHeight.toFixed(1)} ft on ${fmtDate(lowest.date)} at ${lowest.lowTimeLocal}; ${daylightMinus} daylight minus tide${daylightMinus === 1 ? "" : "s"}.`;
+      description = `${fmtMonth(month)} high and low tide chart for ${s.name}, NOAA ${s.noaaId}: lowest qualifying tide ${lowest.lowHeight.toFixed(1)} ft on ${fmtDate(lowest.date)} at ${lowest.lowTimeLocal}; ${daylightMinus} minus-tide windows with at least 30 minutes of daylight overlap.`;
     }
   } catch {
     // fall back to the generic description if station data is unavailable
@@ -136,19 +138,19 @@ export default async function MonthPage({ params }: { params: Promise<{ state: s
       )}
 
       <AccessNotice slug={s.slug} />
+      <PredictionNotice />
       <div className="answer-box">
         <span className="stamp">Computed {fmtStamp(data.generatedAt)} · NOAA station {s.noaaId}</span>
         <p>
           {fmtMonth(month)} {isPast ? "gave" : "gives"} {s.name} <strong className="num">{monthWindows.length}</strong>{" "}
           low tide{monthWindows.length === 1 ? "" : "s"} under +1.0
           ft, of which <strong className="num">{daylightMinus.length}</strong>{" "}
-          {daylightMinus.length === 1 ? (isPast ? "was a" : "is a") : isPast ? "were" : "are"} daylight minus tide
-          {daylightMinus.length === 1 ? "" : "s"}.
+          {daylightMinus.length === 1 ? (isPast ? "had a minus-tide window" : "has a minus-tide window") : isPast ? "had minus-tide windows" : "have minus-tide windows"} with at least 30 minutes of daylight overlap.
           {best && (
             <>
               {" "}The month&apos;s best window {isPast ? "was" : "is"} <strong>{fmtDate(best.date)} ({best.weekday})</strong> — a{" "}
               <strong className="num">{best.lowHeight.toFixed(1)} ft</strong> low at{" "}
-              <strong className="num">{best.lowTimeLocal}</strong>, walkable {best.windowStartLocal}–{best.windowEndLocal}.{" "}
+              <strong className="num">{best.lowTimeLocal}</strong> ({fmtSunEdge(best)}). {fmtPredictionTiming(best)}{" "}
               <ScoreBadge w={best} />
             </>
           )}
@@ -223,7 +225,7 @@ export default async function MonthPage({ params }: { params: Promise<{ state: s
           )}
           <li>
             The <Link href="/tools/tide-window-finder/" className="underline">Tide Window Finder</Link> turns any date
-            above into an arrive-by plan for {s.name}.
+            above into a comparison of modeled intervals for {s.name}.
           </li>
           <li>
             Fixed travel dates? The <Link href="/tools/trip-picker/" className="underline">Trip Picker</Link> finds the

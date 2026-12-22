@@ -153,3 +153,18 @@ test("empty depth results never recommend a low excluded by the filter", () => {
   assert.equal(synthesis(data, 30, shallow.windowStart - 1, []),
     "No lows match this depth filter in the next 30 days at this station.");
 });
+
+test("Finder summary describes a post-sunset minus low by its window overlap, without calling the low daylight", () => {
+  const afterSunset = makeWindow({
+    lowTime: sunset + 19 * 60_000,
+    windowStart: sunset - 69 * 60_000,
+    windowEnd: sunset + 90 * 60_000,
+    daylightMin: 69,
+    sunrise,
+    sunset,
+  });
+  const text = synthesis({ generatedAt, windows: [afterSunset] }, 30, afterSunset.windowStart - 1);
+  assert.match(text, /1 .*qualifying lows has a minus-tide window with at least 30 minutes of daylight overlap/);
+  assert.doesNotMatch(text, /is a daylight minus tide/);
+  assert.equal(fmtSunEdge(afterSunset), "19 min after sunset");
+});

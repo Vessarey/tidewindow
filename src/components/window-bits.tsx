@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { accessClosure } from "@/lib/access.mjs";
 import type { StationMeta, TideExtreme, TideWindow } from "@/lib/format";
-import { fmtDate } from "@/lib/format";
+import { fmtDate, fmtPredictionTiming, fmtSunEdge } from "@/lib/format";
 
 export function ScoreBadge({ w }: { w: Pick<TideWindow, "score" | "band"> }) {
   return <span className={`badge badge-${w.band.toLowerCase()}`}>{w.score} · {w.band}</span>;
@@ -38,8 +38,8 @@ export function WindowTable({
             <th>Date</th>
             <th>Low</th>
             <th>Height</th>
-            <th>Window</th>
-            {showDaylight && <th>Daylight</th>}
+            <th>Predicted interval</th>
+            {showDaylight && <th>Daylight overlap</th>}
             <th>Score</th>
           </tr>
         </thead>
@@ -54,7 +54,7 @@ export function WindowTable({
                   {w.isHoliday ? " ✳" : ""}
                 </span>
               </td>
-              <td className="num whitespace-nowrap">{w.lowTimeLocal}</td>
+              <td className="num whitespace-nowrap">{w.lowTimeLocal}<span className="block text-xs text-ink-soft">{fmtSunEdge(w)}</span></td>
               <td className={`num whitespace-nowrap ${w.isMinusTide ? "font-semibold" : ""}`}>
                 {w.lowHeight.toFixed(1)} ft
               </td>
@@ -124,7 +124,7 @@ export function WindowCard({ w, station, href, timingCopy }: { w: TideWindow; st
         <time dateTime={w.date}>{fmtDate(w.date)}</time> ({w.weekday}) · {w.lowHeight.toFixed(1)} ft at {w.lowTimeLocal}
       </p>
       <p className="mt-1 text-[0.88rem] text-ink-soft">
-        {timingCopy ?? `Walkable ${w.windowStartLocal}–${w.windowEndLocal} · arrive by ${w.arriveByLocal}`}
+        {timingCopy ?? fmtPredictionTiming(w)}
         {w.conditions ? ` · ${w.conditions.forecast}, ${w.conditions.tempF}°F` : ""}
       </p>
     </div>
