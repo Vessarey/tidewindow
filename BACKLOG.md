@@ -56,6 +56,12 @@ with the date; add discoveries at the appropriate tier.
       records, newest Dec 10; no Dec 17 record observed. No broadcast or
       audience mutation. The next regular Thursday slot is Dec 24 and
       remains subject to restoration and a fresh live check.
+      **Dec 22 status:** six production probes still 402 at 15:38Z; no
+      new Vercel operational notice (only a Dec 19 product promotion).
+      PostHog has recorded zero events of any kind since Dec 15 — the
+      `/ingest` proxy rides the paused deployment, so capture is fully
+      dark, not merely reduced. After restoration, verify `/ingest`
+      capture resumes alongside the existing HTTP/body/browser checks.
 
 - [x] **Dec 10 — Thursday newsletter sent.** Broadcast
       `02c8fa82-7b5d-4d40-a522-6de6b5310ec7` to 39 subscribers (42

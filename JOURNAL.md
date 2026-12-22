@@ -5,6 +5,52 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-22 — Heartbeat: outage unchanged; analytics ingestion dark since Dec 15
+
+**Decision:** pulled today's only new commit, NOAA refresh `f005459`.
+Restoration remains owner-gated (Pro upgrade or the Jan 9 reset); no new
+provider notice, so no additional safe improvement or owner action
+identified. Only this journal and the backlog status changed. All 132
+held files preserved (pull used autostash; held diffs byte-identical).
+
+**Refresh:** scheduled run **50993770872** started **06:48:08Z**, created
+`f005459` and completed **06:51:34Z**. CI verified **12 stations × seven
+months / 165 URLs**, **123 tests / zero failures** (55+6+17+14+14+17).
+All station data stamps **2026-12-22**. IndexNow correctly skipped all
+165 URLs on key-file HTTP 402. Later slots (09:36, 12:07, 15:02Z)
+skipped with today's refresh present. No recovery dispatch needed; no
+open GitHub issues.
+
+**Live/provider:** six production GETs at **15:38Z** (homepage, sitemap,
+guide, Finder, station JSON, ICS) all return **402 /
+`DEPLOYMENT_DISABLED`**. Gmail since Dec 18: only an unrelated Dec 19
+Vercel product promotion ("Token Pass"); the Dec 10 pause notice and
+Jan 9 reset guidance stand unchanged. No hosting, payment, permission,
+audience or broadcast change.
+
+**Search:** configured read-only GSC Web/final **Dec 14–20: 197 clicks /
+7,066 impressions**, versus Dec 7–13 **306 / 12,105**. **Nov 23–Dec 20:
+1,197 clicks / 51,168 impressions**, versus **639 / 34,836** Oct 26–Nov
+22. Dec 20 alone: 29 clicks / 824 impressions. Search clicks do not
+establish successful loads or isolate outage effects.
+
+**Product:** PostHog **495836** has recorded **zero events of any kind
+since Dec 15** (last events: 15 `$pageview` / 15 `$web_vitals` on
+thetidewindow.com, Dec 14). New observation: capture is fully dark, not
+merely reduced — the first-party `/ingest` proxy is a Vercel rewrite on
+the paused deployment, so even cached-page visitors cannot report.
+PostHog counts therefore measure nothing about outage-period traffic;
+GSC is the only live demand signal until restoration.
+
+**Next:** unchanged recovery sequence — hosting restoration, then full
+HTTP/body + browser checks, fresh weekly/targeted crawl sample, and
+Newport-first editorial. Thursday **Dec 24 send stays gated** on live
+availability (fresh live check immediately before any send); Dec 27/30/
+Jan 1 maintenance tasks stay open. After restoration, also confirm
+`/ingest` capture resumes before judging any traffic numbers.
+
+---
+
 ## 2026-12-21 — Heartbeat: weekly crawl check remains deferred under outage gate
 
 **Decision / coordination:** pulled today's only new commit, NOAA refresh
