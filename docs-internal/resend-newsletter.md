@@ -24,6 +24,48 @@ gitignored files listed in AGENT_PLAYBOOK.md section 1; nothing here is secret.
 
 ## Weekly send runbook (once real signups exist)
 
+### Dec 22 follow-up: corrected preview; delivery remains disabled
+
+The actual `scripts/newsletter/send-weekly.mjs` command now rejects every
+`--send` invocation, including `--owner-reviewed`, before reading predictions,
+credentials or making network requests. There is no CLI/environment override.
+This enforces the existing Dec 17 hold; it does not activate sending. Clearing
+it requires a separate authorized source change after the applicable issue,
+template, live-link, consent, suppression and adverse-event gates pass.
+
+Both HTML and plain text now show unchanged modeled bounds, daylight minutes,
+sunset and whether the low is after sunset. They give no arrival instruction
+or positive walkability claim. The same presentation covers quiet-week fallback
+and additional qualifying dates. Cabrillo's official 4:30 PM tidepool/coastal
+closure is explicit, with the NPS hours link checked Dec 22; the existing
+Christmas exclusion is unchanged. NWS beach forecasts are linked without a
+claim that current conditions or route access are safe. Missing common names
+fall back to scientific names instead of `null`.
+
+The actual Dec 24–30 preview from committed Dec 22 data retains all 12
+qualifying intervals across five stations; all 12 daylight overlaps were
+independently recomputed and checked in both outputs. Nine lows occur after
+sunset; all intervals extend after it. Desktop and 390px mobile views of the
+complete issue and a historical quiet-week example were inspected; no
+horizontal overflow or page error. Eleven distinct preview destinations
+returned expected HTML and HTTP 200. These checks establish a corrected local
+preview, not Dec 24 dispatch approval. Source publication does not clear the
+hold, and a later issue still needs current data and a new review.
+
+Dispatch inventory: GitHub lists only active `daily-refresh.yml` and
+`deploy.yml`; neither calls the newsletter sender. The existing local daily
+operator instructions pull main and defer to AGENT_PLAYBOOK's Thursday ritual
+and independent gate. The scheduler UI was blank, so its next-run state could
+not be verified. Connected Resend returned 19 broadcasts, all sent, latest
+Dec 10; no queued/scheduled issue was observed. No schedule, recipient,
+audience, suppression or delivery mutation was made. Current-source command
+regressions verify the hold before data/credential/network access.
+
+Rollback of the preview must retain the fail-closed send guard. Do not revert
+this correction wholesale in a way that removes the hold.
+
+Evidence: heartbeat workspace `artifacts/tidewindow-newsletter-2026-12-22/`.
+
 ### Dec 22 restoration: independent newsletter accuracy gate remains blocking
 
 The restoration request explicitly preserves the Dec 17 independent newsletter

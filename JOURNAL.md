@@ -5,6 +5,53 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-22 — Newsletter correction and enforced delivery hold
+
+**Primary follow-up:** corrected the actual weekly HTML/plain renderer while
+preserving the independent Dec 17 hold. Modeled bounds, scores, selection and
+Cabrillo holiday exclusions are unchanged. All listed dates now separate the
+full predicted interval, daylight minutes and sunset; the low's solar relation
+is explicit. Removed arrival/walkability claims, corrected quiet-week fallback,
+added sourced NPS 4:30 PM coastal-area closure context, linked NWS forecasts
+and replaced `null` common names with scientific names. Source attribution now
+applies to tide predictions rather than every number, including park hours.
+
+**Delivery is disabled in code:** `--send`, including `--owner-reviewed`, exits
+before data, credentials or network. No CLI/environment override. Current
+GitHub workflow inventory contains only daily refresh and redirect stubs,
+neither a sender. The local operator instructions pull main and read the
+playbook; its scheduler UI was blank, so next-run timing remains unverified.
+Read-only Resend returned 19 broadcasts, all sent, latest Dec 10 at
+13:06:13Z; no queued issue observed. No delivery, test email, audience,
+recipient, suppression or schedule change. The corrected preview does not
+clear the hold; later activation requires separate authorization and all
+actual-issue/template and live/consent/suppression/adverse-event gates.
+
+**Validation:** actual Dec 24–30 preview retains 12 qualifying intervals/five
+stations; both outputs match independently recomputed daylight overlaps and
+original bounds. All intervals extend after sunset and nine lows are after it.
+Complete desktop/390px mobile issue and quiet-week previews reviewed without
+overflow or page error. All 11 distinct links return HTTP 200/expected HTML.
+Fresh NOAA pipeline succeeded in isolation; a linked-dependency build failed
+Turbopack's root check, then a clean locked install and ordinary build passed
+TypeScript, **130 tests / zero failures**, **12 stations × seven months /
+165 sitemap URLs**. Existing isolated test fixtures were updated to copy the
+new presentation helper and keep score assertions case-insensitive. New tests
+cover enforced hold, daylight floor/Christmas exclusion, quiet fallback and
+missing names. Changed-file lint and diff checks pass. Generated predictions,
+feeds and historical drafts are excluded from the source change; all 132 held
+main-worktree files remain byte-identical.
+
+**Performance / next:** no new growth inference or experiment. Reuse today's
+settled snapshots (GSC Dec 14–20: 197 clicks; Regular production PostHog
+Dec 15–21: zero observed events; live QA capture later verified). Root owns the
+requested 32-entry sitemap validation; not duplicated here. Finish the separate
+minimal Next security patch, then verify the next full scheduled NOAA refresh
+and IndexNow submission. Newsletter stays held. Evidence: heartbeat workspace
+`artifacts/tidewindow-newsletter-2026-12-22/`.
+
+---
+
 ## 2026-12-22 — Recovery: current production, explicit daylight/access limits
 
 **Primary action:** verified the restored host and corrected the presentation

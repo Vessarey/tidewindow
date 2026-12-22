@@ -5,17 +5,18 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
-- [ ] **Dec 24 newsletter — independent accuracy hold remains.** Site recovery
-      does not clear the Dec 17 gate. The Dec 24–30 local preview still labels
-      full intervals as daylight/walkable and gives arrival advice: all 12
-      qualifying intervals extend after sunset, nine lows are after sunset,
-      and Cabrillo Dec 24 runs past the NPS 4:30 PM tidepool closure. The
-      Christmas exclusion works. A missing species common name also renders
-      as `null`. Resolve the wording under existing template-approval rules,
-      independently recompute and review the actual HTML/plain-text issue,
-      and pass every existing live/consent/suppression/adverse-event gate.
-      No activation, send, backfill or test email from the restoration work.
-      See `docs-internal/resend-newsletter.md` Dec 22 record.
+- [ ] **Dec 24 newsletter — enforced delivery hold remains.** Dec 22
+      follow-up corrects the HTML/plain interval/daylight/sunset/access copy,
+      quiet-week fallback and missing species label. The Dec 24–30 local
+      preview retains 12 intervals/five stations; recompute, complete visual
+      review and 11 live links pass. `send-weekly.mjs` now rejects all sends
+      before data, credentials or network, including `--owner-reviewed`.
+      No queued Resend issue observed; newest of 19 broadcasts remains Dec 10.
+      Scheduled-operator UI was unavailable; the current-source guard is
+      tested independently of the scheduler. Do not activate, send, backfill,
+      send test mail or change recipients. Clearing the hold needs a separate
+      authorized source change after template/actual-issue and all existing
+      live/consent/suppression/adverse-event gates pass. See the runbook.
 
 - [ ] **First full scheduled refresh after Dec 22 recovery.** Verify a new
       NOAA commit actually lands, its production deployment is current,

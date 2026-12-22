@@ -134,7 +134,7 @@ for (const date of closed) {
     const temp = fs.mkdtempSync(path.join(os.tmpdir(), "cabrillo-newsletter-"));
     try {
       for (const dir of ["scripts/newsletter", "src/lib", "public/data-json/stations"]) fs.mkdirSync(path.join(temp, dir), { recursive: true });
-      for (const name of ["scripts/newsletter/send-weekly.mjs", "scripts/newsletter/lib.mjs", "src/lib/access.mjs"]) fs.writeFileSync(path.join(temp,name), read(name));
+      for (const name of ["scripts/newsletter/send-weekly.mjs", "scripts/newsletter/lib.mjs", "scripts/newsletter/presentation.mjs", "src/lib/access.mjs"]) fs.writeFileSync(path.join(temp,name), read(name));
       const w = data.windows.find((w) => w.date === date);
       const next = new Date(Date.parse(date + "T12:00:00Z") + 86400000).toISOString().slice(0,10);
       const fixture = { ...data, species: [], windows: [{ ...w, date, score: 99, band: "Exceptional", night: false }, { ...w, date: next, weekday: "Open", score: 80, band: "Great", night: false }] };
@@ -144,7 +144,7 @@ for (const date of closed) {
       const run = spawnSync(process.execPath,["--require",path.join(temp,"no-network.cjs"),"scripts/newsletter/send-weekly.mjs","--dry-run",`--start=${date}`],{ cwd:temp,encoding:"utf8",env:{...process.env,NODE_OPTIONS:""} });
       assert.equal(run.status,0,run.stdout+run.stderr);
       const txt = fs.readFileSync(path.join(temp,`docs-internal/newsletter-drafts/${date}-minus-tide-alert.txt`),"utf8");
-      assert.ok(!txt.includes("score 99")); assert.ok(txt.includes("score 80"));
+      assert.doesNotMatch(txt, /score 99/i); assert.match(txt, /score 80/i);
     } finally { fs.rmSync(temp,{recursive:true,force:true}); }
   });
 }

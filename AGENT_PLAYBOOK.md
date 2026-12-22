@@ -247,7 +247,11 @@ g. **Coverage expansion:** add a new NOAA station to
       daylight/full-interval and access claims in the actual digest must pass
       the separate issue review documented in `docs-internal/resend-newsletter.md`
       before any next send. The site correction grants no newsletter activation,
-      backfill or test-email authorization.
+      backfill or test-email authorization. As of Dec 22, `send-weekly.mjs`
+      enforces that hold before credentials/network, even with
+      `--owner-reviewed`. A corrected preview does not clear the guard;
+      removing it requires a separate authorized source change after all
+      issue/template and delivery gates pass.
 - [x] **GSC property + API access**: verified 2026-07-03; API access LIVE since
       2026-07-04 via service account gsc-reader@tidewindow-agent (key gitignored
       at docs-internal/gsc-service-account.json). Use `node scripts/gsc-query.mjs

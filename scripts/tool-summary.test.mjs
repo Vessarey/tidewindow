@@ -57,7 +57,7 @@ test("newsletter dry-run renders the approved Trip Picker sentence without crede
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), "tide-newsletter-copy-"));
   try {
     for (const dir of ["scripts/newsletter", "src/lib", "public/data-json/stations"]) fs.mkdirSync(path.join(temp, dir), { recursive: true });
-    for (const file of ["send-weekly.mjs", "lib.mjs"]) {
+    for (const file of ["send-weekly.mjs", "lib.mjs", "presentation.mjs"]) {
       fs.copyFileSync(new URL(`scripts/newsletter/${file}`, root), path.join(temp, "scripts/newsletter", file));
     }
     fs.copyFileSync(new URL("src/lib/access.mjs", root), path.join(temp, "src/lib/access.mjs"));
