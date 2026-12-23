@@ -2,7 +2,7 @@
 title: "Storm Beachcombing: What Winter Swell Plus a Minus Tide Uncovers"
 description: "Winter swell strips sand and restocks the wrack line. The 2026-27 minus-tide daylight windows at La Push and Port Orford, plus NWS sneaker-wave rules."
 date: "2026-07-03"
-updated: "2026-12-04"
+updated: "2026-12-23"
 category: "beachcombing"
 tags: ["storm beachcombing", "winter swell", "wrack line", "La Push", "Port Orford"]
 faq:
@@ -44,7 +44,7 @@ Two elevations, two different searches.
 
 **Low on the beach: the gravel beds.** These need the storm *and* the tide, because the lowest of the newly exposed beds only go dry on a good low. This is where minus-tide arithmetic earns its keep. The spots tracked at [Port Orford](/beaches/or/port-orford-or/) include Battle Rock Beach and, helpfully explicit, Agate Beach; the [La Push station listing](/beaches/wa/la-push-wa/) lists Second Beach and Third Beach. A station listing is not confirmation that either route is open or passable.
 
-**Mora Road status, checked December 4:** the [NPS road-status page](https://www.nps.gov/olym/planyourvisit/current-road-conditions.htm), with its Mora row dated December 4, states “Closed to vehicles past Mora Campground.” The [general conditions page](https://www.nps.gov/olym/planyourvisit/conditions.htm), also updated December 4, reports the same vehicle closure. Neither road notice gives a reopening date. The [La Push guide](/guides/la-push-second-beach-tide-pools-2026/) links the NPS sources; this tide calendar establishes neither route access nor surf conditions.
+**Mora Road status, checked December 23:** the [NPS road-status page](https://www.nps.gov/olym/planyourvisit/current-road-conditions.htm), with its Mora row dated December 19, lists the road as closed past Mora Campground. The [general conditions page](https://www.nps.gov/olym/planyourvisit/conditions.htm), updated December 20, explicitly includes both vehicles and pedestrians in that closure. Neither notice gives a reopening date. The [La Push guide](/guides/la-push-second-beach-tide-pools-2026/) links the NPS sources; this tide calendar establishes neither route access nor surf conditions.
 
 ## What about glass floats?
 
