@@ -131,7 +131,19 @@ with the date; add discoveries at the appropriate tier.
       time. All 20 table rows preserved and independently matched. Isolated
       build: 123 tests / 165 URLs; see journal for release/browser evidence.
 
-- [ ] **Dec 14 crawl follow-up — targeted gaps outside the weekly sample.**
+- [ ] **Crawl recovery follow-up — Dec 23 reinspections complete; gaps remain.**
+      Fresh sample: 31/40 indexed, seven other-4xx, two discovered-not-indexed.
+      All seven 4xx-status URLs now serve 200/self-canonical HTML without
+      noindex. Targeted checks: Seattle/San Diego city guides and La Push
+      December indexed; January 6/12 indexed, Charleston/Monterey/Pillar
+      Point/Port Orford/San Diego discovered-not-indexed, Seattle old 4xx
+      (also live 200). Trip Picker still unknown/never crawled. The read is
+      complete, recovery is not. Examine current incoming links before new
+      crawl-path work; no conversion experiment on an uncrawled target.
+      Existing 32-entry Google validation request not duplicated. Recheck
+      crawl outcomes in the next weekly sample; active HTTP failures outrank
+      this wait. See Dec 23 heartbeat journal and evidence.
+
       **Dec 22 recovery:** HTTP/body and browser prerequisites now pass.
       The fresh weekly sample and targeted reinspections remain undone;
       take them next before choosing a crawl-path or conversion change.
@@ -277,6 +289,14 @@ with the date; add discoveries at the appropriate tier.
       8133686678 succeeded; both guides verified live. All 132 held files
       preserved. Today's unaided NOAA refresh is independently confirmed;
       Nov 30 indexing and Dec 1 staged-rollout gates remain next.
+
+- [ ] **Dec 24 — La Push / Acadia dated-lead maintenance.** Both guides
+      still name Dec 23 as the best remaining 2026 daylight-overlap window.
+      On the first run after that date, label the passed comparison as
+      historical and recompute any remaining/next-window claim over the
+      complete current range. Preserve tables, source dates, daylight
+      distinctions and the current Mora pedestrian-closure notice. Check
+      other November/December examples in these leads for passed-date framing.
 
 - [ ] **Dec 27 — roll national and OR/WA king-tide leads to January.**
       Both hub features expire `2026-12-26`; both guides now lead with
@@ -4499,6 +4519,13 @@ implementation; preserve historical evidence and the owner's Haystack hold.
       additional edit. Restore Rialto/Hole-in-the-Wall to shared recommendations
       only with sufficient current access evidence, never from an elapsed date,
       tide score or road-open label alone. No physical-route clearance claimed.
+      **Dec 23:** source `00f14a9` updates five notices, three FAQs and the
+      La Push lead. Road table Dec 19: closed past Mora Campground;
+      conditions Dec 20: explicitly closed to vehicles and pedestrians.
+      No reopening date. Rialto page now dated Nov 24 but still carries
+      the expired Oct 15 notice. Retain separate access/shoreline limits;
+      no shared Rialto restoration. Build 130 tests/165 URLs and all five
+      public guide checks pass; 163 table lines and all held files preserved.
       **Dec 4:** road table and general conditions now both report closure
       **to vehicles past Mora Campground**, both dated Dec 4. Five notices,
       three FAQ answers and La Push lead corrected in `310005c`; neither

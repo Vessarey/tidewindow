@@ -5,6 +5,85 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-23 — Heartbeat: current Mora pedestrian closure; recovery checks
+
+**Primary action:** source `00f14a9` updates five existing Mora/Rialto notices,
+three FAQ answers and the La Push lead from the old vehicle-only report. The
+NPS road row now says closed past Mora Campground (Dec 19); the general
+conditions page explicitly includes vehicles **and pedestrians** (Dec 20).
+Both were fetched again at write time, HTTP 200. Neither gives a reopening
+date. The Rialto page is now dated Nov 24 but still carries its expired Oct 15
+construction notice; that notice remains historical. No new destination,
+route-clearance claim, predicted tide number or table row. All **163 Markdown
+table lines** across the five articles are byte-identical; this count includes
+headers/separators, not 163 tide observations. Updated dates reflect the real
+access correction. No new editorial piece or experiment.
+
+**Validation / release:** clean locked install in a separate worktree; ordinary
+content build passes TypeScript, **130 tests / zero failures**, and output
+verification for **12 stations × seven months / 165 URLs**. Rendered notices,
+all three relevant FAQ JSON-LD answers and update dates checked. Local desktop
+and 390px Chrome review passed. Production deployment **8799728485**, exact
+source **00f14a9108f2ffe4552381229e9a077c32e4cd63**, succeeded **18:20:10Z**.
+All five public guides returned 200 with the new notices/FAQ text at 18:20:38Z;
+visible production Chrome confirmed the La Push correction at 390px without
+horizontal overflow or console error. All **132 held files** remained
+byte-identical. Only the five article edits were in the content release.
+
+**Independent health:** did not repeat the morning operator's dependency patch
+or refresh. `074e506` landed from scheduled run **51262766114**, started
+06:08:19Z, committed 06:12:07Z, pushed 06:12:10Z; logs confirm **165 IndexNow
+URLs submitted / HTTP 200**. No originating cron expression was established,
+so no slot-delay estimate. At 18:13:37Z, **36 live probes passed**, including
+all 12 datasets matching today's committed **06:09:30.891Z** data and all 12
+feeds matching the corrected exporter. Morning source `baaf79f` was verified
+as Production deployment 8791802754. Independent `npm audit --omit=dev`
+reports zero findings after `a7d934b`; no open GitHub issues. Production Chrome
+verified ZIP 92037 → La Jolla, current computed date, calendar hold notice,
+Cabrillo Dec 24–26 ranking with Christmas excluded, and mobile newsletter
+layout. No production form submission.
+
+**Search:** configured read-only GSC API used because GSC Wizard requires a
+subscription; no paid change. Web/final **Dec 15–21: 174 clicks / 6,485
+impressions**, versus **295 / 11,618** Dec 8–14 (clicks −41.0%). **Nov 24–Dec
+21: 1,154 clicks / 48,880 impressions**, versus **671 / 36,800** Oct 27–Nov 23.
+These windows end before restoration and cannot measure its recovery. Fresh
+weekly sample: **31/40 indexed, seven other-4xx, two discovered-not-indexed**.
+All seven reported-4xx URLs currently return 200, self-canonical HTML without
+noindex. Twelve additional inspections avoid resampling the weekly URLs:
+Seattle/San Diego city guides and La Push December indexed; January calendars
+**6/12 indexed, five discovered-not-indexed, Seattle one old 4xx** (also 200
+now); Trip Picker remains unknown/never crawled. Historical crawl status is
+not a present HTTP failure. Keep the crawl-recovery item open and examine
+existing links before a future change. The existing 32-entry Google validation
+request was not duplicated; no indexing submission made in this heartbeat.
+
+**Product analytics:** PostHog **495836**, exact production host, Regular,
+explicit UTC windows. **Dec 16–22: 19 pageviews / 19 distinct pageview IDs,
+zero observed newsletter-signup events**. **Nov 25–Dec 22: 4,540 pageviews /
+4,340 distinct pageview IDs / four signup events**. At 18:17Z, Dec 23 partial
+had **58 pageviews / 55 IDs**; excluding IDs seen on QA-marked URLs since
+Dec 22 leaves **55 / 54** (Dec 22 leaves **8 / 8**). These are events/IDs, not
+people or verified subscribers; excluding marked QA does not prove all
+remaining traffic is organic. The unqualified `toDate(timestamp)` query produced different daily buckets;
+these comparisons use explicit UTC boundaries instead. Tiny vitals sample: LCP n=5,
+INP absent, CLS n=1; not a health verdict. Exception-capture flags were null
+or false, so no captured recent exception is not proof of no errors; the
+28-day 22 recorded exceptions last occurred Dec 6. Closed experiments and
+the unresolved exit-intent authority conflict remain unchanged.
+
+**Holds / next:** existing newsletter regression proves send rejection before
+credentials/network even with owner-reviewed. Resend read-only still lists
+19 sent broadcasts, latest Dec 10, none queued. NPS still lists Cabrillo
+Christmas closure and 4:30 PM coastal/tidepool close. No mail, recipients,
+suppression, schedule, hosting, spending or permission changes. Tomorrow:
+verify the Dec 24 hold skip, update the expired Dec 23 La Push/Acadia lead
+references, then prioritize crawl recovery before conversion experiments.
+Retain Dec 27/30 and Jan 1 maintenance gates and the Newport editorial queue.
+Evidence: heartbeat workspace `artifacts/tidewindow-health-2026-12-23/`.
+
+---
+
 ## 2026-12-23 — Recovery refresh verified; remaining advisories patched
 
 **Health (P0 #3 closed):** the 06:08 UTC "Daily data refresh" run
