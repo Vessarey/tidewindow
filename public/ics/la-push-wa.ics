@@ -5,1015 +5,1015 @@ X-WR-CALNAME:Tidewindow — La Push (Olympic Coast)
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:la-push-wa-20270120-0103@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270120T225500Z
 DTEND:20270121T031500Z
 SUMMARY:Good low tide: -1.4 ft at 5:03 PM (La Push (Olympic Coast))
-DESCRIPTION:Score 61/100. Arrive by 4:03 PM. Low of -1.4 ft MLLW at 5:03 PM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 61/100. Low of -1.4 ft MLLW at 5:03 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 125 minutes. Sunrise: 7:59 AM. Sunset: 5:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270121-0150@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270121T234000Z
 DTEND:20270122T040500Z
 SUMMARY:Good low tide: -1.8 ft at 5:50 PM (La Push (Olympic Coast))
-DESCRIPTION:Score 63/100. Arrive by 4:50 PM. Low of -1.8 ft MLLW at 5:50 PM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 63/100. Low of -1.8 ft MLLW at 5:50 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 82 minutes. Sunrise: 7:58 AM. Sunset: 5:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270122-0235@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270123T002500Z
 DTEND:20270123T044500Z
 SUMMARY:Good low tide: -2.0 ft at 6:35 PM (La Push (Olympic Coast))
-DESCRIPTION:Score 63/100. Arrive by 5:35 PM. Low of -2.0 ft MLLW at 6:35 PM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 63/100. Low of -2.0 ft MLLW at 6:35 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 38 minutes. Sunrise: 7:57 AM. Sunset: 5:03 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270218-0046@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270218T225000Z
 DTEND:20270219T024500Z
 SUMMARY:Good low tide: -1.0 ft at 4:46 PM (La Push (Olympic Coast))
-DESCRIPTION:Score 63/100. Arrive by 3:46 PM. Low of -1.0 ft MLLW at 4:46 PM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 63/100. Low of -1.0 ft MLLW at 4:46 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 176 minutes. Sunrise: 7:19 AM. Sunset: 5:45 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270219-0131@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270219T233500Z
 DTEND:20270220T033000Z
 SUMMARY:Good low tide: -1.3 ft at 5:31 PM (La Push (Olympic Coast))
-DESCRIPTION:Score 66/100. Arrive by 4:31 PM. Low of -1.3 ft MLLW at 5:31 PM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 66/100. Low of -1.3 ft MLLW at 5:31 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 133 minutes. Sunrise: 7:17 AM. Sunset: 5:47 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270220-0213@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270221T002000Z
 DTEND:20270221T041000Z
 SUMMARY:Good low tide: -1.3 ft at 6:13 PM (La Push (Olympic Coast))
-DESCRIPTION:Score 63/100. Arrive by 5:13 PM. Low of -1.3 ft MLLW at 6:13 PM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 63/100. Low of -1.3 ft MLLW at 6:13 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 89 minutes. Sunrise: 7:16 AM. Sunset: 5:49 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270320-0104@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270320T233500Z
 DTEND:20270321T023500Z
 SUMMARY:Good low tide: -0.3 ft at 6:04 PM (La Push (Olympic Coast))
-DESCRIPTION:Score 61/100. Arrive by 5:04 PM. Low of -0.3 ft MLLW at 6:04 PM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 61/100. Low of -0.3 ft MLLW at 6:04 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 176 minutes. Sunrise: 7:21 AM. Sunset: 7:31 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270408-1513@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270408T132500Z
 DTEND:20270408T170500Z
 SUMMARY:Good low tide: -0.8 ft at 8:13 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 62/100. Arrive by 7:13 AM. Low of -0.8 ft MLLW at 8:13 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 62/100. Low of -0.8 ft MLLW at 8:13 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 202 minutes. Sunrise: 6:42 AM. Sunset: 7:58 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270409-1554@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270409T135500Z
 DTEND:20270409T175500Z
 SUMMARY:Good low tide: -1.0 ft at 8:54 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 71/100. Arrive by 7:54 AM. Low of -1.0 ft MLLW at 8:54 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 71/100. Low of -1.0 ft MLLW at 8:54 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 6:41 AM. Sunset: 8:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270410-1639@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270410T144000Z
 DTEND:20270410T184500Z
 SUMMARY:Great low tide: -1.0 ft at 9:39 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 76/100. Arrive by 8:39 AM. Low of -1.0 ft MLLW at 9:39 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 76/100. Low of -1.0 ft MLLW at 9:39 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 6:39 AM. Sunset: 8:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270411-1731@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270411T153500Z
 DTEND:20270411T193000Z
 SUMMARY:Good low tide: -0.7 ft at 10:31 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 71/100. Arrive by 9:31 AM. Low of -0.7 ft MLLW at 10:31 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 71/100. Low of -0.7 ft MLLW at 10:31 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:37 AM. Sunset: 8:02 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270421-1437@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270421T124000Z
 DTEND:20270421T164000Z
 SUMMARY:Good low tide: -1.2 ft at 7:37 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 70/100. Arrive by 6:37 AM. Low of -1.2 ft MLLW at 7:37 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 70/100. Low of -1.2 ft MLLW at 7:37 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 202 minutes. Sunrise: 6:18 AM. Sunset: 8:17 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270422-1516@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270422T131500Z
 DTEND:20270422T172500Z
 SUMMARY:Good low tide: -1.3 ft at 8:16 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 72/100. Arrive by 7:16 AM. Low of -1.3 ft MLLW at 8:16 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 72/100. Low of -1.3 ft MLLW at 8:16 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 249 minutes. Sunrise: 6:16 AM. Sunset: 8:18 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270423-1555@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270423T135500Z
 DTEND:20270423T180000Z
 SUMMARY:Good low tide: -1.1 ft at 8:55 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 73/100. Arrive by 7:55 AM. Low of -1.1 ft MLLW at 8:55 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 73/100. Low of -1.1 ft MLLW at 8:55 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 6:14 AM. Sunset: 8:20 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270424-1635@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270424T144000Z
 DTEND:20270424T183500Z
 SUMMARY:Good low tide: -0.7 ft at 9:35 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 70/100. Arrive by 8:35 AM. Low of -0.7 ft MLLW at 9:35 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 70/100. Low of -0.7 ft MLLW at 9:35 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:12 AM. Sunset: 8:21 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270425-1719@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270425T154000Z
 DTEND:20270425T190500Z
 SUMMARY:Good low tide: -0.2 ft at 10:19 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 60/100. Arrive by 9:19 AM. Low of -0.2 ft MLLW at 10:19 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 60/100. Low of -0.2 ft MLLW at 10:19 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 205 minutes. Sunrise: 6:10 AM. Sunset: 8:22 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270505-1334@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270505T114000Z
 DTEND:20270505T153000Z
 SUMMARY:Good low tide: -0.8 ft at 6:34 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 61/100. Arrive by 5:34 AM. Low of -0.8 ft MLLW at 6:34 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 61/100. Low of -0.8 ft MLLW at 6:34 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 156 minutes. Sunrise: 5:54 AM. Sunset: 8:37 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270506-1414@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270506T120000Z
 DTEND:20270506T162500Z
 SUMMARY:Great low tide: -1.5 ft at 7:14 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 78/100. Arrive by 6:14 AM. Low of -1.5 ft MLLW at 7:14 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 78/100. Low of -1.5 ft MLLW at 7:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 212 minutes. Sunrise: 5:52 AM. Sunset: 8:38 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270507-1456@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270507T123500Z
 DTEND:20270507T172000Z
 SUMMARY:Exceptional low tide: -1.9 ft at 7:56 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 92/100. Arrive by 6:56 AM. Low of -1.9 ft MLLW at 7:56 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 92/100. Low of -1.9 ft MLLW at 7:56 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 269 minutes. Sunrise: 5:51 AM. Sunset: 8:39 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270508-1541@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270508T132000Z
 DTEND:20270508T181000Z
 SUMMARY:Exceptional low tide: -2.1 ft at 8:41 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 98/100. Arrive by 7:41 AM. Low of -2.1 ft MLLW at 8:41 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 98/100. Low of -2.1 ft MLLW at 8:41 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 290 minutes. Sunrise: 5:49 AM. Sunset: 8:41 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270509-1629@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270509T140500Z
 DTEND:20270509T190000Z
 SUMMARY:Exceptional low tide: -2.0 ft at 9:29 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 98/100. Arrive by 8:29 AM. Low of -2.0 ft MLLW at 9:29 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 98/100. Low of -2.0 ft MLLW at 9:29 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 295 minutes. Sunrise: 5:48 AM. Sunset: 8:42 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270510-1720@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270510T150000Z
 DTEND:20270510T194500Z
 SUMMARY:Great low tide: -1.6 ft at 10:20 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 80/100. Arrive by 9:20 AM. Low of -1.6 ft MLLW at 10:20 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 80/100. Low of -1.6 ft MLLW at 10:20 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 285 minutes. Sunrise: 5:46 AM. Sunset: 8:43 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270511-1816@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270511T160500Z
 DTEND:20270511T203000Z
 SUMMARY:Good low tide: -1.1 ft at 11:16 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 70/100. Arrive by 10:16 AM. Low of -1.1 ft MLLW at 11:16 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 70/100. Low of -1.1 ft MLLW at 11:16 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 265 minutes. Sunrise: 5:45 AM. Sunset: 8:45 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270518-1300@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270518T110000Z
 DTEND:20270518T150500Z
 SUMMARY:Good low tide: -0.9 ft at 6:00 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 61/100. Arrive by 5:00 AM. Low of -0.9 ft MLLW at 6:00 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 61/100. Low of -0.9 ft MLLW at 6:00 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 148 minutes. Sunrise: 5:36 AM. Sunset: 8:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270519-1341@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270519T113000Z
 DTEND:20270519T155500Z
 SUMMARY:Great low tide: -1.4 ft at 6:41 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 75/100. Arrive by 5:41 AM. Low of -1.4 ft MLLW at 6:41 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 75/100. Low of -1.4 ft MLLW at 6:41 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 200 minutes. Sunrise: 5:35 AM. Sunset: 8:55 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270520-1421@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270520T120500Z
 DTEND:20270520T164000Z
 SUMMARY:Great low tide: -1.6 ft at 7:21 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 79/100. Arrive by 6:21 AM. Low of -1.6 ft MLLW at 7:21 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 79/100. Low of -1.6 ft MLLW at 7:21 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 246 minutes. Sunrise: 5:34 AM. Sunset: 8:56 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270521-1459@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270521T124000Z
 DTEND:20270521T172000Z
 SUMMARY:Great low tide: -1.5 ft at 7:59 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 84/100. Arrive by 6:59 AM. Low of -1.5 ft MLLW at 7:59 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 84/100. Low of -1.5 ft MLLW at 7:59 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 280 minutes. Sunrise: 5:33 AM. Sunset: 8:57 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270522-1537@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270522T132500Z
 DTEND:20270522T175500Z
 SUMMARY:Great low tide: -1.4 ft at 8:37 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 85/100. Arrive by 7:37 AM. Low of -1.4 ft MLLW at 8:37 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 85/100. Low of -1.4 ft MLLW at 8:37 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 270 minutes. Sunrise: 5:32 AM. Sunset: 8:59 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270523-1615@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270523T140500Z
 DTEND:20270523T182500Z
 SUMMARY:Great low tide: -1.0 ft at 9:15 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 79/100. Arrive by 8:15 AM. Low of -1.0 ft MLLW at 9:15 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 79/100. Low of -1.0 ft MLLW at 9:15 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 260 minutes. Sunrise: 5:31 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270524-1654@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270524T145500Z
 DTEND:20270524T190000Z
 SUMMARY:Good low tide: -0.6 ft at 9:54 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 61/100. Arrive by 8:54 AM. Low of -0.6 ft MLLW at 9:54 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 61/100. Low of -0.6 ft MLLW at 9:54 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 5:30 AM. Sunset: 9:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270603-1312@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270603T105000Z
 DTEND:20270603T153500Z
 SUMMARY:Great low tide: -1.6 ft at 6:12 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 82/100. Arrive by 5:12 AM. Low of -1.6 ft MLLW at 6:12 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 82/100. Low of -1.6 ft MLLW at 6:12 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 192 minutes. Sunrise: 5:22 AM. Sunset: 9:11 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270604-1357@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270604T112500Z
 DTEND:20270604T163000Z
 SUMMARY:Exceptional low tide: -2.3 ft at 6:57 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 94/100. Arrive by 5:57 AM. Low of -2.3 ft MLLW at 6:57 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 94/100. Low of -2.3 ft MLLW at 6:57 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 248 minutes. Sunrise: 5:21 AM. Sunset: 9:12 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270605-1443@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270605T120500Z
 DTEND:20270605T172500Z
 SUMMARY:Exceptional low tide: -2.7 ft at 7:43 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 99/100. Arrive by 6:43 AM. Low of -2.7 ft MLLW at 7:43 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 99/100. Low of -2.7 ft MLLW at 7:43 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 304 minutes. Sunrise: 5:21 AM. Sunset: 9:13 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270606-1529@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270606T125000Z
 DTEND:20270606T181000Z
 SUMMARY:Exceptional low tide: -2.8 ft at 8:29 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 99/100. Arrive by 7:29 AM. Low of -2.8 ft MLLW at 8:29 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 99/100. Low of -2.8 ft MLLW at 8:29 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 320 minutes. Sunrise: 5:21 AM. Sunset: 9:13 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270607-1617@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270607T134500Z
 DTEND:20270607T185500Z
 SUMMARY:Great low tide: -2.6 ft at 9:17 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 89/100. Arrive by 8:17 AM. Low of -2.6 ft MLLW at 9:17 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 89/100. Low of -2.6 ft MLLW at 9:17 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 310 minutes. Sunrise: 5:20 AM. Sunset: 9:14 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270608-1705@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270608T144000Z
 DTEND:20270608T193500Z
 SUMMARY:Great low tide: -2.2 ft at 10:05 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 89/100. Arrive by 9:05 AM. Low of -2.2 ft MLLW at 10:05 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 89/100. Low of -2.2 ft MLLW at 10:05 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 295 minutes. Sunrise: 5:20 AM. Sunset: 9:15 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270609-1755@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270609T154000Z
 DTEND:20270609T201500Z
 SUMMARY:Great low tide: -1.5 ft at 10:55 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 79/100. Arrive by 9:55 AM. Low of -1.5 ft MLLW at 10:55 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 79/100. Low of -1.5 ft MLLW at 10:55 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 275 minutes. Sunrise: 5:19 AM. Sunset: 9:16 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270610-1846@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270610T165000Z
 DTEND:20270610T204000Z
 SUMMARY:Good low tide: -0.6 ft at 11:46 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 62/100. Arrive by 10:46 AM. Low of -0.6 ft MLLW at 11:46 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 62/100. Low of -0.6 ft MLLW at 11:46 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 5:19 AM. Sunset: 9:16 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270616-1245@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270616T103500Z
 DTEND:20270616T150500Z
 SUMMARY:Good low tide: -1.1 ft at 5:45 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 69/100. Arrive by 4:45 AM. Low of -1.1 ft MLLW at 5:45 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 69/100. Low of -1.1 ft MLLW at 5:45 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 166 minutes. Sunrise: 5:18 AM. Sunset: 9:19 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270617-1328@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270617T111000Z
 DTEND:20270617T155000Z
 SUMMARY:Great low tide: -1.4 ft at 6:28 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 77/100. Arrive by 5:28 AM. Low of -1.4 ft MLLW at 6:28 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 77/100. Low of -1.4 ft MLLW at 6:28 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 211 minutes. Sunrise: 5:18 AM. Sunset: 9:20 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270618-1407@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270618T114500Z
 DTEND:20270618T163500Z
 SUMMARY:Great low tide: -1.5 ft at 7:07 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 89/100. Arrive by 6:07 AM. Low of -1.5 ft MLLW at 7:07 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 89/100. Low of -1.5 ft MLLW at 7:07 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 256 minutes. Sunrise: 5:18 AM. Sunset: 9:20 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270619-1444@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270619T122500Z
 DTEND:20270619T171000Z
 SUMMARY:Exceptional low tide: -1.5 ft at 7:44 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 90/100. Arrive by 6:44 AM. Low of -1.5 ft MLLW at 7:44 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 90/100. Low of -1.5 ft MLLW at 7:44 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 285 minutes. Sunrise: 5:19 AM. Sunset: 9:20 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270620-1520@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270620T130000Z
 DTEND:20270620T174000Z
 SUMMARY:Great low tide: -1.4 ft at 8:20 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 88/100. Arrive by 7:20 AM. Low of -1.4 ft MLLW at 8:20 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 88/100. Low of -1.4 ft MLLW at 8:20 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 280 minutes. Sunrise: 5:19 AM. Sunset: 9:21 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270621-1555@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270621T134000Z
 DTEND:20270621T181500Z
 SUMMARY:Good low tide: -1.2 ft at 8:55 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 74/100. Arrive by 7:55 AM. Low of -1.2 ft MLLW at 8:55 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 74/100. Low of -1.2 ft MLLW at 8:55 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 275 minutes. Sunrise: 5:19 AM. Sunset: 9:21 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270622-1629@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270622T142000Z
 DTEND:20270622T184000Z
 SUMMARY:Good low tide: -1.0 ft at 9:29 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 68/100. Arrive by 8:29 AM. Low of -1.0 ft MLLW at 9:29 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 68/100. Low of -1.0 ft MLLW at 9:29 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 260 minutes. Sunrise: 5:19 AM. Sunset: 9:21 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270623-1703@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270623T150500Z
 DTEND:20270623T190500Z
 SUMMARY:Good low tide: -0.6 ft at 10:03 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 60/100. Arrive by 9:03 AM. Low of -0.6 ft MLLW at 10:03 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 60/100. Low of -0.6 ft MLLW at 10:03 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 5:19 AM. Sunset: 9:21 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270701-1204@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270701T094500Z
 DTEND:20270701T142500Z
 SUMMARY:Good low tide: -1.2 ft at 5:04 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 64/100. Arrive by 4:04 AM. Low of -1.2 ft MLLW at 5:04 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 64/100. Low of -1.2 ft MLLW at 5:04 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 121 minutes. Sunrise: 5:23 AM. Sunset: 9:21 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270702-1254@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270702T102500Z
 DTEND:20270702T153000Z
 SUMMARY:Exceptional low tide: -2.0 ft at 5:54 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 95/100. Arrive by 4:54 AM. Low of -2.0 ft MLLW at 5:54 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 95/100. Low of -2.0 ft MLLW at 5:54 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 186 minutes. Sunrise: 5:24 AM. Sunset: 9:20 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270703-1342@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270703T110500Z
 DTEND:20270703T162500Z
 SUMMARY:Exceptional low tide: -2.6 ft at 6:42 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 100/100. Arrive by 5:42 AM. Low of -2.6 ft MLLW at 6:42 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 100/100. Low of -2.6 ft MLLW at 6:42 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 5:24 AM. Sunset: 9:20 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270704-1429@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270704T115000Z
 DTEND:20270704T171500Z
 SUMMARY:Exceptional low tide: -3.0 ft at 7:29 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 100/100. Arrive by 6:29 AM. Low of -3.0 ft MLLW at 7:29 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 100/100. Low of -3.0 ft MLLW at 7:29 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 289 minutes. Sunrise: 5:25 AM. Sunset: 9:20 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270705-1514@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270705T123500Z
 DTEND:20270705T175500Z
 SUMMARY:Exceptional low tide: -3.1 ft at 8:14 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 100/100. Arrive by 7:14 AM. Low of -3.1 ft MLLW at 8:14 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 100/100. Low of -3.1 ft MLLW at 8:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 320 minutes. Sunrise: 5:26 AM. Sunset: 9:19 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270706-1559@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270706T132500Z
 DTEND:20270706T183500Z
 SUMMARY:Exceptional low tide: -2.8 ft at 8:59 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 90/100. Arrive by 7:59 AM. Low of -2.8 ft MLLW at 8:59 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 90/100. Low of -2.8 ft MLLW at 8:59 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 310 minutes. Sunrise: 5:27 AM. Sunset: 9:19 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270707-1643@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270707T142000Z
 DTEND:20270707T190500Z
 SUMMARY:Exceptional low tide: -2.2 ft at 9:43 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 90/100. Arrive by 8:43 AM. Low of -2.2 ft MLLW at 9:43 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 90/100. Low of -2.2 ft MLLW at 9:43 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 285 minutes. Sunrise: 5:27 AM. Sunset: 9:18 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270708-1726@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270708T152000Z
 DTEND:20270708T193000Z
 SUMMARY:Great low tide: -1.3 ft at 10:26 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 76/100. Arrive by 9:26 AM. Low of -1.3 ft MLLW at 10:26 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 76/100. Low of -1.3 ft MLLW at 10:26 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 250 minutes. Sunrise: 5:28 AM. Sunset: 9:18 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270709-1811@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270709T163500Z
 DTEND:20270709T194500Z
 SUMMARY:Good low tide: -0.2 ft at 11:11 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 60/100. Arrive by 10:11 AM. Low of -0.2 ft MLLW at 11:11 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 60/100. Low of -0.2 ft MLLW at 11:11 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 190 minutes. Sunrise: 5:29 AM. Sunset: 9:17 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270716-1314@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270716T105500Z
 DTEND:20270716T153500Z
 SUMMARY:Great low tide: -1.1 ft at 6:14 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 76/100. Arrive by 5:14 AM. Low of -1.1 ft MLLW at 6:14 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 76/100. Low of -1.1 ft MLLW at 6:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 179 minutes. Sunrise: 5:36 AM. Sunset: 9:12 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270717-1352@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270717T113500Z
 DTEND:20270717T161500Z
 SUMMARY:Great low tide: -1.2 ft at 6:52 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 85/100. Arrive by 5:52 AM. Low of -1.2 ft MLLW at 6:52 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 85/100. Low of -1.2 ft MLLW at 6:52 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 218 minutes. Sunrise: 5:37 AM. Sunset: 9:11 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270718-1427@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270718T121000Z
 DTEND:20270718T164500Z
 SUMMARY:Great low tide: -1.3 ft at 7:27 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 86/100. Arrive by 6:27 AM. Low of -1.3 ft MLLW at 7:27 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 86/100. Low of -1.3 ft MLLW at 7:27 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 247 minutes. Sunrise: 5:38 AM. Sunset: 9:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270719-1459@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270719T124500Z
 DTEND:20270719T171500Z
 SUMMARY:Great low tide: -1.3 ft at 7:59 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 76/100. Arrive by 6:59 AM. Low of -1.3 ft MLLW at 7:59 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 76/100. Low of -1.3 ft MLLW at 7:59 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 270 minutes. Sunrise: 5:39 AM. Sunset: 9:09 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270720-1529@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270720T132000Z
 DTEND:20270720T174000Z
 SUMMARY:Good low tide: -1.2 ft at 8:29 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 73/100. Arrive by 7:29 AM. Low of -1.2 ft MLLW at 8:29 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 73/100. Low of -1.2 ft MLLW at 8:29 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 260 minutes. Sunrise: 5:40 AM. Sunset: 9:08 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270721-1558@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270721T135500Z
 DTEND:20270721T180000Z
 SUMMARY:Good low tide: -0.9 ft at 8:58 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 68/100. Arrive by 7:58 AM. Low of -0.9 ft MLLW at 8:58 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 68/100. Low of -0.9 ft MLLW at 8:58 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 5:41 AM. Sunset: 9:07 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270730-1144@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270730T092500Z
 DTEND:20270730T141000Z
 SUMMARY:Good low tide: -1.2 ft at 4:44 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 62/100. Arrive by 3:44 AM. Low of -1.2 ft MLLW at 4:44 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 62/100. Low of -1.2 ft MLLW at 4:44 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 77 minutes. Sunrise: 5:52 AM. Sunset: 8:56 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270731-1237@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270731T100500Z
 DTEND:20270731T151000Z
 SUMMARY:Exceptional low tide: -1.9 ft at 5:37 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 91/100. Arrive by 4:37 AM. Low of -1.9 ft MLLW at 5:37 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 91/100. Low of -1.9 ft MLLW at 5:37 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 136 minutes. Sunrise: 5:53 AM. Sunset: 8:55 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270801-1325@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270801T105000Z
 DTEND:20270801T160500Z
 SUMMARY:Exceptional low tide: -2.5 ft at 6:25 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 100/100. Arrive by 5:25 AM. Low of -2.5 ft MLLW at 6:25 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 100/100. Low of -2.5 ft MLLW at 6:25 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 190 minutes. Sunrise: 5:55 AM. Sunset: 8:53 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270802-1410@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270802T114000Z
 DTEND:20270802T164500Z
 SUMMARY:Exceptional low tide: -2.7 ft at 7:10 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 90/100. Arrive by 6:10 AM. Low of -2.7 ft MLLW at 7:10 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 90/100. Low of -2.7 ft MLLW at 7:10 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 229 minutes. Sunrise: 5:56 AM. Sunset: 8:52 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270803-1453@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270803T122500Z
 DTEND:20270803T172000Z
 SUMMARY:Exceptional low tide: -2.6 ft at 7:53 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 90/100. Arrive by 6:53 AM. Low of -2.6 ft MLLW at 7:53 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 90/100. Low of -2.6 ft MLLW at 7:53 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 262 minutes. Sunrise: 5:57 AM. Sunset: 8:50 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270804-1534@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270804T131500Z
 DTEND:20270804T175000Z
 SUMMARY:Exceptional low tide: -2.2 ft at 8:34 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 90/100. Arrive by 7:34 AM. Low of -2.2 ft MLLW at 8:34 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 90/100. Low of -2.2 ft MLLW at 8:34 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 275 minutes. Sunrise: 5:58 AM. Sunset: 8:49 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270805-1614@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270805T141000Z
 DTEND:20270805T181500Z
 SUMMARY:Great low tide: -1.4 ft at 9:14 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 78/100. Arrive by 8:14 AM. Low of -1.4 ft MLLW at 9:14 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 78/100. Low of -1.4 ft MLLW at 9:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 6:00 AM. Sunset: 8:47 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270806-1654@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270806T151500Z
 DTEND:20270806T183000Z
 SUMMARY:Good low tide: -0.4 ft at 9:54 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 64/100. Arrive by 8:54 AM. Low of -0.4 ft MLLW at 9:54 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 64/100. Low of -0.4 ft MLLW at 9:54 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 195 minutes. Sunrise: 6:01 AM. Sunset: 8:46 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270815-1328@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270815T113000Z
 DTEND:20270815T153000Z
 SUMMARY:Good low tide: -0.7 ft at 6:28 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 67/100. Arrive by 5:28 AM. Low of -0.7 ft MLLW at 6:28 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 67/100. Low of -0.7 ft MLLW at 6:28 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 136 minutes. Sunrise: 6:13 AM. Sunset: 8:31 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270816-1400@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270816T120000Z
 DTEND:20270816T160000Z
 SUMMARY:Good low tide: -0.8 ft at 7:00 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 63/100. Arrive by 6:00 AM. Low of -0.8 ft MLLW at 7:00 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 63/100. Low of -0.8 ft MLLW at 7:00 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 165 minutes. Sunrise: 6:14 AM. Sunset: 8:29 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270817-1429@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270817T123500Z
 DTEND:20270817T162500Z
 SUMMARY:Good low tide: -0.8 ft at 7:29 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 65/100. Arrive by 6:29 AM. Low of -0.8 ft MLLW at 7:29 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 65/100. Low of -0.8 ft MLLW at 7:29 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 189 minutes. Sunrise: 6:16 AM. Sunset: 8:27 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270818-1456@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270818T131000Z
 DTEND:20270818T164500Z
 SUMMARY:Good low tide: -0.6 ft at 7:56 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 62/100. Arrive by 6:56 AM. Low of -0.6 ft MLLW at 7:56 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 62/100. Low of -0.6 ft MLLW at 7:56 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 207 minutes. Sunrise: 6:17 AM. Sunset: 8:26 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270829-1216@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270829T100000Z
 DTEND:20270829T143000Z
 SUMMARY:Good low tide: -1.4 ft at 5:16 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 67/100. Arrive by 4:16 AM. Low of -1.4 ft MLLW at 5:16 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 67/100. Low of -1.4 ft MLLW at 5:16 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 57 minutes. Sunrise: 6:32 AM. Sunset: 8:05 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270830-1302@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270830T105000Z
 DTEND:20270830T151500Z
 SUMMARY:Good low tide: -1.7 ft at 6:02 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 71/100. Arrive by 5:02 AM. Low of -1.7 ft MLLW at 6:02 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 71/100. Low of -1.7 ft MLLW at 6:02 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 101 minutes. Sunrise: 6:33 AM. Sunset: 8:03 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270831-1345@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270831T113500Z
 DTEND:20270831T155500Z
 SUMMARY:Great low tide: -1.7 ft at 6:45 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 78/100. Arrive by 5:45 AM. Low of -1.7 ft MLLW at 6:45 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 78/100. Low of -1.7 ft MLLW at 6:45 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 140 minutes. Sunrise: 6:35 AM. Sunset: 8:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270901-1425@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270901T122500Z
 DTEND:20270901T162500Z
 SUMMARY:Good low tide: -1.4 ft at 7:25 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 74/100. Arrive by 6:25 AM. Low of -1.4 ft MLLW at 7:25 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 74/100. Low of -1.4 ft MLLW at 7:25 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 168 minutes. Sunrise: 6:36 AM. Sunset: 7:59 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-push-wa-20270902-1504@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270902T132000Z
 DTEND:20270902T164500Z
 SUMMARY:Good low tide: -0.8 ft at 8:04 AM (La Push (Olympic Coast))
-DESCRIPTION:Score 65/100. Arrive by 7:04 AM. Low of -0.8 ft MLLW at 8:04 AM. Computed from NOAA station 9442396 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/la-push-wa/
+DESCRIPTION:Score 65/100. Low of -0.8 ft MLLW at 8:04 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 187 minutes. Sunrise: 6:38 AM. Sunset: 7:57 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9442396 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/la-push-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT

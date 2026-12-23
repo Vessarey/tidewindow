@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-22",
+ "generated_on": "2026-12-23",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -53,6 +53,18 @@
    "weekend_or_holiday": true
   },
   {
+   "date": "2027-02-20",
+   "weekday": "Sat",
+   "low_ft": -1.53,
+   "low_time_local": "3:03 PM",
+   "window_local": "12:35 PM–5:35 PM",
+   "arrive_by_local": "2:03 PM",
+   "daylight_min": 300,
+   "score": 87,
+   "band": "Great",
+   "weekend_or_holiday": true
+  },
+  {
    "date": "2027-01-21",
    "weekday": "Thu",
    "low_ft": -1.97,
@@ -97,18 +109,6 @@
    "arrive_by_local": "2:05 PM",
    "daylight_min": 268,
    "score": 82,
-   "band": "Great",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2027-01-20",
-   "weekday": "Wed",
-   "low_ft": -1.721,
-   "low_time_local": "2:11 PM",
-   "window_local": "11:25 AM–5:10 PM",
-   "arrive_by_local": "1:11 PM",
-   "daylight_min": 345,
-   "score": 80,
    "band": "Great",
    "weekend_or_holiday": false
   }
@@ -404,18 +404,6 @@
    "score": 89,
    "band": "Great",
    "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tue",
-   "low_ft": -1.488,
-   "low_time_local": "2:20 PM",
-   "window_local": "11:40 AM–5:15 PM",
-   "arrive_by_local": "1:20 PM",
-   "daylight_min": 307,
-   "score": 76,
-   "band": "Great",
-   "weekend_or_holiday": false
   },
   {
    "date": "2026-12-26",
@@ -2116,16 +2104,6 @@
    "count": 1
   },
   {
-   "commonName": "Lesser Two-spot Octopus",
-   "scientificName": "Octopus bimaculoides",
-   "count": 1
-  },
-  {
-   "commonName": "Purple-Ring Topsnail",
-   "scientificName": "Calliostoma annulatum",
-   "count": 1
-  },
-  {
    "commonName": "Pacific Calico Scallop",
    "scientificName": "Argopecten ventricosus",
    "count": 1
@@ -2133,6 +2111,16 @@
   {
    "commonName": "File Limpet",
    "scientificName": "Lottia limatula",
+   "count": 1
+  },
+  {
+   "commonName": "Pacific Oyster",
+   "scientificName": "Magallana gigas",
+   "count": 1
+  },
+  {
+   "commonName": "Bertsch's Aeolid",
+   "scientificName": "Edmundsella bertschi",
    "count": 1
   }
  ]

@@ -5,976 +5,976 @@ X-WR-CALNAME:Tidewindow — Seattle (Puget Sound)
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:seattle-wa-20270313-2218@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270313T205000Z
 DTEND:20270313T234500Z
 SUMMARY:Good low tide: -0.5 ft at 2:18 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 63/100. Arrive by 1:18 PM. Low of -0.5 ft MLLW at 2:18 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 63/100. Low of -0.5 ft MLLW at 2:18 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 175 minutes. Sunrise: 6:26 AM. Sunset: 6:11 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270314-2312@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270314T214000Z
 DTEND:20270315T004500Z
 SUMMARY:Good low tide: -0.6 ft at 4:12 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 66/100. Arrive by 3:12 PM. Low of -0.6 ft MLLW at 4:12 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 66/100. Low of -0.6 ft MLLW at 4:12 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 185 minutes. Sunrise: 7:24 AM. Sunset: 7:13 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270326-2126@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270326T195500Z
 DTEND:20270326T230000Z
 SUMMARY:Good low tide: -0.6 ft at 2:26 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 62/100. Arrive by 1:26 PM. Low of -0.6 ft MLLW at 2:26 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 62/100. Low of -0.6 ft MLLW at 2:26 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 185 minutes. Sunrise: 7:00 AM. Sunset: 7:30 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270408-1939@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270408T180000Z
 DTEND:20270408T211500Z
 SUMMARY:Good low tide: -1.0 ft at 12:39 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 67/100. Arrive by 11:39 AM. Low of -1.0 ft MLLW at 12:39 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 67/100. Low of -1.0 ft MLLW at 12:39 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 195 minutes. Sunrise: 6:34 AM. Sunset: 7:49 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270409-2018@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270409T182500Z
 DTEND:20270409T221000Z
 SUMMARY:Great low tide: -1.7 ft at 1:18 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 84/100. Arrive by 12:18 PM. Low of -1.7 ft MLLW at 1:18 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 84/100. Low of -1.7 ft MLLW at 1:18 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 225 minutes. Sunrise: 6:32 AM. Sunset: 7:50 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270410-2102@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270410T190000Z
 DTEND:20270410T230500Z
 SUMMARY:Exceptional low tide: -1.9 ft at 2:02 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 94/100. Arrive by 1:02 PM. Low of -1.9 ft MLLW at 2:02 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 94/100. Low of -1.9 ft MLLW at 2:02 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 6:30 AM. Sunset: 7:51 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270411-2152@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270411T194500Z
 DTEND:20270411T235500Z
 SUMMARY:Exceptional low tide: -1.8 ft at 2:52 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 92/100. Arrive by 1:52 PM. Low of -1.8 ft MLLW at 2:52 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 92/100. Low of -1.8 ft MLLW at 2:52 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 250 minutes. Sunrise: 6:28 AM. Sunset: 7:53 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270412-2247@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270412T205000Z
 DTEND:20270413T004500Z
 SUMMARY:Good low tide: -1.4 ft at 3:47 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 73/100. Arrive by 2:47 PM. Low of -1.4 ft MLLW at 3:47 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 73/100. Low of -1.4 ft MLLW at 3:47 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:26 AM. Sunset: 7:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270413-2350@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270413T220500Z
 DTEND:20270414T013000Z
 SUMMARY:Good low tide: -0.7 ft at 4:50 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 61/100. Arrive by 3:50 PM. Low of -0.7 ft MLLW at 4:50 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 61/100. Low of -0.7 ft MLLW at 4:50 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 205 minutes. Sunrise: 6:24 AM. Sunset: 7:56 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270420-1825@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270420T165500Z
 DTEND:20270420T200000Z
 SUMMARY:Good low tide: -0.7 ft at 11:25 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 60/100. Arrive by 10:25 AM. Low of -0.7 ft MLLW at 11:25 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 60/100. Low of -0.7 ft MLLW at 11:25 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 185 minutes. Sunrise: 6:11 AM. Sunset: 8:06 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270421-1859@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270421T171000Z
 DTEND:20270421T205000Z
 SUMMARY:Good low tide: -1.4 ft at 11:59 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 74/100. Arrive by 10:59 AM. Low of -1.4 ft MLLW at 11:59 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 74/100. Low of -1.4 ft MLLW at 11:59 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 220 minutes. Sunrise: 6:09 AM. Sunset: 8:07 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270422-1934@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270422T174000Z
 DTEND:20270422T213000Z
 SUMMARY:Great low tide: -1.8 ft at 12:34 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 81/100. Arrive by 11:34 AM. Low of -1.8 ft MLLW at 12:34 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 81/100. Low of -1.8 ft MLLW at 12:34 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 6:07 AM. Sunset: 8:08 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270423-2010@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270423T181000Z
 DTEND:20270423T221000Z
 SUMMARY:Great low tide: -1.7 ft at 1:10 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 86/100. Arrive by 12:10 PM. Low of -1.7 ft MLLW at 1:10 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 86/100. Low of -1.7 ft MLLW at 1:10 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 6:05 AM. Sunset: 8:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270424-2049@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270424T185500Z
 DTEND:20270424T224500Z
 SUMMARY:Great low tide: -1.4 ft at 1:49 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 84/100. Arrive by 12:49 PM. Low of -1.4 ft MLLW at 1:49 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 84/100. Low of -1.4 ft MLLW at 1:49 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 6:04 AM. Sunset: 8:11 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270425-2131@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270425T194500Z
 DTEND:20270425T231500Z
 SUMMARY:Good low tide: -0.8 ft at 2:31 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 73/100. Arrive by 1:31 PM. Low of -0.8 ft MLLW at 2:31 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 73/100. Low of -0.8 ft MLLW at 2:31 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 210 minutes. Sunrise: 6:02 AM. Sunset: 8:13 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270505-1755@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270505T161000Z
 DTEND:20270505T194000Z
 SUMMARY:Good low tide: -1.1 ft at 10:55 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 70/100. Arrive by 9:55 AM. Low of -1.1 ft MLLW at 10:55 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 70/100. Low of -1.1 ft MLLW at 10:55 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 210 minutes. Sunrise: 5:46 AM. Sunset: 8:26 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270506-1831@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270506T163000Z
 DTEND:20270506T203500Z
 SUMMARY:Great low tide: -2.1 ft at 11:31 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 88/100. Arrive by 10:31 AM. Low of -2.1 ft MLLW at 11:31 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 88/100. Low of -2.1 ft MLLW at 11:31 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 5:44 AM. Sunset: 8:28 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270507-1911@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270507T165500Z
 DTEND:20270507T212500Z
 SUMMARY:Exceptional low tide: -2.9 ft at 12:11 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 93/100. Arrive by 11:11 AM. Low of -2.9 ft MLLW at 12:11 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 93/100. Low of -2.9 ft MLLW at 12:11 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 270 minutes. Sunrise: 5:43 AM. Sunset: 8:29 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270508-1955@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270508T173000Z
 DTEND:20270508T221500Z
 SUMMARY:Exceptional low tide: -3.2 ft at 12:55 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 98/100. Arrive by 11:55 AM. Low of -3.2 ft MLLW at 12:55 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 98/100. Low of -3.2 ft MLLW at 12:55 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 285 minutes. Sunrise: 5:41 AM. Sunset: 8:31 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270509-2042@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270509T182000Z
 DTEND:20270509T230500Z
 SUMMARY:Exceptional low tide: -3.1 ft at 1:42 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 98/100. Arrive by 12:42 PM. Low of -3.1 ft MLLW at 1:42 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 98/100. Low of -3.1 ft MLLW at 1:42 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 285 minutes. Sunrise: 5:40 AM. Sunset: 8:32 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270510-2133@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270510T191500Z
 DTEND:20270510T235000Z
 SUMMARY:Great low tide: -2.6 ft at 2:33 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 88/100. Arrive by 1:33 PM. Low of -2.6 ft MLLW at 2:33 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 88/100. Low of -2.6 ft MLLW at 2:33 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 275 minutes. Sunrise: 5:38 AM. Sunset: 8:33 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270511-2228@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270511T202500Z
 DTEND:20270512T003000Z
 SUMMARY:Great low tide: -1.7 ft at 3:28 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 82/100. Arrive by 2:28 PM. Low of -1.7 ft MLLW at 3:28 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 82/100. Low of -1.7 ft MLLW at 3:28 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 5:37 AM. Sunset: 8:35 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270518-1723@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270518T153500Z
 DTEND:20270518T191500Z
 SUMMARY:Good low tide: -1.3 ft at 10:23 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 73/100. Arrive by 9:23 AM. Low of -1.3 ft MLLW at 10:23 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 73/100. Low of -1.3 ft MLLW at 10:23 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 220 minutes. Sunrise: 5:28 AM. Sunset: 8:43 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270519-1757@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270519T155500Z
 DTEND:20270519T200500Z
 SUMMARY:Great low tide: -1.9 ft at 10:57 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 86/100. Arrive by 9:57 AM. Low of -1.9 ft MLLW at 10:57 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 86/100. Low of -1.9 ft MLLW at 10:57 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 250 minutes. Sunrise: 5:27 AM. Sunset: 8:45 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270520-1831@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270520T162500Z
 DTEND:20270520T204500Z
 SUMMARY:Great low tide: -2.2 ft at 11:31 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 88/100. Arrive by 10:31 AM. Low of -2.2 ft MLLW at 11:31 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 88/100. Low of -2.2 ft MLLW at 11:31 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 260 minutes. Sunrise: 5:26 AM. Sunset: 8:46 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270521-1906@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270521T165500Z
 DTEND:20270521T212000Z
 SUMMARY:Exceptional low tide: -2.3 ft at 12:06 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 93/100. Arrive by 11:06 AM. Low of -2.3 ft MLLW at 12:06 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 93/100. Low of -2.3 ft MLLW at 12:06 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 265 minutes. Sunrise: 5:25 AM. Sunset: 8:47 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270522-1943@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270522T173500Z
 DTEND:20270522T215000Z
 SUMMARY:Exceptional low tide: -2.1 ft at 12:43 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 98/100. Arrive by 11:43 AM. Low of -2.1 ft MLLW at 12:43 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 98/100. Low of -2.1 ft MLLW at 12:43 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 255 minutes. Sunrise: 5:24 AM. Sunset: 8:48 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270523-2021@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270523T182000Z
 DTEND:20270523T222500Z
 SUMMARY:Exceptional low tide: -1.7 ft at 1:21 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 92/100. Arrive by 12:21 PM. Low of -1.7 ft MLLW at 1:21 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 92/100. Low of -1.7 ft MLLW at 1:21 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 5:23 AM. Sunset: 8:49 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270524-2102@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270524T191000Z
 DTEND:20270524T225500Z
 SUMMARY:Good low tide: -1.1 ft at 2:02 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 71/100. Arrive by 1:02 PM. Low of -1.1 ft MLLW at 2:02 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 71/100. Low of -1.1 ft MLLW at 2:02 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 225 minutes. Sunrise: 5:22 AM. Sunset: 8:50 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270602-1645@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270602T145000Z
 DTEND:20270602T184000Z
 SUMMARY:Great low tide: -1.3 ft at 9:45 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 76/100. Arrive by 8:45 AM. Low of -1.3 ft MLLW at 9:45 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 76/100. Low of -1.3 ft MLLW at 9:45 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 5:15 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270603-1724@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270603T151000Z
 DTEND:20270603T194000Z
 SUMMARY:Great low tide: -2.5 ft at 10:24 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 89/100. Arrive by 9:24 AM. Low of -2.5 ft MLLW at 10:24 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 89/100. Low of -2.5 ft MLLW at 10:24 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 270 minutes. Sunrise: 5:14 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270604-1807@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270604T154000Z
 DTEND:20270604T203500Z
 SUMMARY:Exceptional low tide: -3.3 ft at 11:07 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 94/100. Arrive by 10:07 AM. Low of -3.3 ft MLLW at 11:07 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 94/100. Low of -3.3 ft MLLW at 11:07 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 295 minutes. Sunrise: 5:14 AM. Sunset: 9:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270605-1851@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270605T162000Z
 DTEND:20270605T212500Z
 SUMMARY:Exceptional low tide: -3.8 ft at 11:51 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 99/100. Arrive by 10:51 AM. Low of -3.8 ft MLLW at 11:51 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 99/100. Low of -3.8 ft MLLW at 11:51 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 305 minutes. Sunrise: 5:13 AM. Sunset: 9:02 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270606-1938@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270606T170500Z
 DTEND:20270606T221000Z
 SUMMARY:Exceptional low tide: -3.9 ft at 12:38 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 99/100. Arrive by 11:38 AM. Low of -3.9 ft MLLW at 12:38 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 99/100. Low of -3.9 ft MLLW at 12:38 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 305 minutes. Sunrise: 5:13 AM. Sunset: 9:03 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270607-2027@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270607T175500Z
 DTEND:20270607T225500Z
 SUMMARY:Great low tide: -3.5 ft at 1:27 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 89/100. Arrive by 12:27 PM. Low of -3.5 ft MLLW at 1:27 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 89/100. Low of -3.5 ft MLLW at 1:27 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 300 minutes. Sunrise: 5:12 AM. Sunset: 9:04 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270608-2117@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270608T190000Z
 DTEND:20270608T233000Z
 SUMMARY:Great low tide: -2.7 ft at 2:17 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 89/100. Arrive by 1:17 PM. Low of -2.7 ft MLLW at 2:17 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 89/100. Low of -2.7 ft MLLW at 2:17 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 270 minutes. Sunrise: 5:12 AM. Sunset: 9:04 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270609-2208@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270609T201500Z
 DTEND:20270610T000000Z
 SUMMARY:Great low tide: -1.4 ft at 3:08 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 77/100. Arrive by 2:08 PM. Low of -1.4 ft MLLW at 3:08 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 77/100. Low of -1.4 ft MLLW at 3:08 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 225 minutes. Sunrise: 5:12 AM. Sunset: 9:05 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270615-1619@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270615T143000Z
 DTEND:20270615T181500Z
 SUMMARY:Good low tide: -1.1 ft at 9:19 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 71/100. Arrive by 8:19 AM. Low of -1.1 ft MLLW at 9:19 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 71/100. Low of -1.1 ft MLLW at 9:19 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 225 minutes. Sunrise: 5:11 AM. Sunset: 9:08 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270616-1657@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270616T145000Z
 DTEND:20270616T190500Z
 SUMMARY:Great low tide: -1.7 ft at 9:57 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 83/100. Arrive by 8:57 AM. Low of -1.7 ft MLLW at 9:57 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 83/100. Low of -1.7 ft MLLW at 9:57 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 255 minutes. Sunrise: 5:11 AM. Sunset: 9:09 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270617-1734@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270617T152500Z
 DTEND:20270617T195000Z
 SUMMARY:Great low tide: -2.0 ft at 10:34 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 89/100. Arrive by 9:34 AM. Low of -2.0 ft MLLW at 10:34 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 89/100. Low of -2.0 ft MLLW at 10:34 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 265 minutes. Sunrise: 5:11 AM. Sunset: 9:09 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270618-1809@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270618T155500Z
 DTEND:20270618T202500Z
 SUMMARY:Exceptional low tide: -2.1 ft at 11:09 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 99/100. Arrive by 10:09 AM. Low of -2.1 ft MLLW at 11:09 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 99/100. Low of -2.1 ft MLLW at 11:09 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 270 minutes. Sunrise: 5:11 AM. Sunset: 9:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270619-1846@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270619T163500Z
 DTEND:20270619T210000Z
 SUMMARY:Exceptional low tide: -2.1 ft at 11:46 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 99/100. Arrive by 10:46 AM. Low of -2.1 ft MLLW at 11:46 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 99/100. Low of -2.1 ft MLLW at 11:46 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 265 minutes. Sunrise: 5:11 AM. Sunset: 9:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270620-1922@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270620T171500Z
 DTEND:20270620T213000Z
 SUMMARY:Exceptional low tide: -1.9 ft at 12:22 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 97/100. Arrive by 11:22 AM. Low of -1.9 ft MLLW at 12:22 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 97/100. Low of -1.9 ft MLLW at 12:22 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 255 minutes. Sunrise: 5:11 AM. Sunset: 9:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270621-2000@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270621T180000Z
 DTEND:20270621T220000Z
 SUMMARY:Great low tide: -1.6 ft at 1:00 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 80/100. Arrive by 12:00 PM. Low of -1.6 ft MLLW at 1:00 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 80/100. Low of -1.6 ft MLLW at 1:00 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 5:11 AM. Sunset: 9:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270622-2037@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270622T185000Z
 DTEND:20270622T222500Z
 SUMMARY:Good low tide: -1.1 ft at 1:37 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 70/100. Arrive by 12:37 PM. Low of -1.1 ft MLLW at 1:37 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 70/100. Low of -1.1 ft MLLW at 1:37 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 215 minutes. Sunrise: 5:11 AM. Sunset: 9:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270630-1527@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270630T134500Z
 DTEND:20270630T171500Z
 SUMMARY:Good low tide: -0.8 ft at 8:27 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 66/100. Arrive by 7:27 AM. Low of -0.8 ft MLLW at 8:27 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 66/100. Low of -0.8 ft MLLW at 8:27 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 210 minutes. Sunrise: 5:15 AM. Sunset: 9:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270701-1614@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270701T140500Z
 DTEND:20270701T182500Z
 SUMMARY:Exceptional low tide: -2.0 ft at 9:14 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 90/100. Arrive by 8:14 AM. Low of -2.0 ft MLLW at 9:14 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 90/100. Low of -2.0 ft MLLW at 9:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 260 minutes. Sunrise: 5:15 AM. Sunset: 9:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270702-1701@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270702T143500Z
 DTEND:20270702T192500Z
 SUMMARY:Exceptional low tide: -3.0 ft at 10:01 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 95/100. Arrive by 9:01 AM. Low of -3.0 ft MLLW at 10:01 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 95/100. Low of -3.0 ft MLLW at 10:01 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 290 minutes. Sunrise: 5:16 AM. Sunset: 9:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270703-1748@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270703T151500Z
 DTEND:20270703T202000Z
 SUMMARY:Exceptional low tide: -3.6 ft at 10:48 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 100/100. Arrive by 9:48 AM. Low of -3.6 ft MLLW at 10:48 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 100/100. Low of -3.6 ft MLLW at 10:48 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 305 minutes. Sunrise: 5:17 AM. Sunset: 9:09 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270704-1836@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270704T160500Z
 DTEND:20270704T211000Z
 SUMMARY:Exceptional low tide: -3.9 ft at 11:36 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 100/100. Arrive by 10:36 AM. Low of -3.9 ft MLLW at 11:36 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 100/100. Low of -3.9 ft MLLW at 11:36 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 305 minutes. Sunrise: 5:17 AM. Sunset: 9:09 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270705-1924@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270705T165500Z
 DTEND:20270705T215500Z
 SUMMARY:Exceptional low tide: -3.7 ft at 12:24 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 100/100. Arrive by 11:24 AM. Low of -3.7 ft MLLW at 12:24 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 100/100. Low of -3.7 ft MLLW at 12:24 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 300 minutes. Sunrise: 5:18 AM. Sunset: 9:09 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270706-2011@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270706T175000Z
 DTEND:20270706T223000Z
 SUMMARY:Exceptional low tide: -3.1 ft at 1:11 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 90/100. Arrive by 12:11 PM. Low of -3.1 ft MLLW at 1:11 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 90/100. Low of -3.1 ft MLLW at 1:11 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 280 minutes. Sunrise: 5:19 AM. Sunset: 9:08 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270707-2058@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270707T190000Z
 DTEND:20270707T225500Z
 SUMMARY:Great low tide: -1.9 ft at 1:58 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 87/100. Arrive by 12:58 PM. Low of -1.9 ft MLLW at 1:58 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 87/100. Low of -1.9 ft MLLW at 1:58 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 5:19 AM. Sunset: 9:08 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270714-1549@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270714T135500Z
 DTEND:20270714T174500Z
 SUMMARY:Good low tide: -0.9 ft at 8:49 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 68/100. Arrive by 7:49 AM. Low of -0.9 ft MLLW at 8:49 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 68/100. Low of -0.9 ft MLLW at 8:49 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 5:26 AM. Sunset: 9:03 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270715-1633@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270715T143500Z
 DTEND:20270715T183500Z
 SUMMARY:Great low tide: -1.2 ft at 9:33 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 75/100. Arrive by 8:33 AM. Low of -1.2 ft MLLW at 9:33 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 75/100. Low of -1.2 ft MLLW at 9:33 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 5:27 AM. Sunset: 9:02 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270716-1714@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270716T151500Z
 DTEND:20270716T192000Z
 SUMMARY:Great low tide: -1.4 ft at 10:14 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 83/100. Arrive by 9:14 AM. Low of -1.4 ft MLLW at 10:14 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 83/100. Low of -1.4 ft MLLW at 10:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 5:28 AM. Sunset: 9:02 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270717-1752@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270717T155000Z
 DTEND:20270717T195500Z
 SUMMARY:Exceptional low tide: -1.5 ft at 10:52 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 90/100. Arrive by 9:52 AM. Low of -1.5 ft MLLW at 10:52 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 90/100. Low of -1.5 ft MLLW at 10:52 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 5:29 AM. Sunset: 9:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270718-1829@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270718T163000Z
 DTEND:20270718T203000Z
 SUMMARY:Great low tide: -1.4 ft at 11:29 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 89/100. Arrive by 10:29 AM. Low of -1.4 ft MLLW at 11:29 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 89/100. Low of -1.4 ft MLLW at 11:29 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 5:30 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270719-1904@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270719T171000Z
 DTEND:20270719T210000Z
 SUMMARY:Great low tide: -1.3 ft at 12:04 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 76/100. Arrive by 11:04 AM. Low of -1.3 ft MLLW at 12:04 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 76/100. Low of -1.3 ft MLLW at 12:04 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 5:31 AM. Sunset: 8:59 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270720-1938@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270720T175500Z
 DTEND:20270720T212000Z
 SUMMARY:Good low tide: -1.0 ft at 12:38 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 69/100. Arrive by 11:38 AM. Low of -1.0 ft MLLW at 12:38 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 69/100. Low of -1.0 ft MLLW at 12:38 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 205 minutes. Sunrise: 5:32 AM. Sunset: 8:58 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270729-1453@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270729T130000Z
 DTEND:20270729T165000Z
 SUMMARY:Good low tide: -1.1 ft at 7:53 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 71/100. Arrive by 6:53 AM. Low of -1.1 ft MLLW at 7:53 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 71/100. Low of -1.1 ft MLLW at 7:53 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 5:43 AM. Sunset: 8:47 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270730-1549@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270730T134000Z
 DTEND:20270730T180500Z
 SUMMARY:Exceptional low tide: -2.0 ft at 8:49 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 94/100. Arrive by 7:49 AM. Low of -2.0 ft MLLW at 8:49 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 94/100. Low of -2.0 ft MLLW at 8:49 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 265 minutes. Sunrise: 5:44 AM. Sunset: 8:46 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270731-1642@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270731T142500Z
 DTEND:20270731T190500Z
 SUMMARY:Exceptional low tide: -2.7 ft at 9:42 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 100/100. Arrive by 8:42 AM. Low of -2.7 ft MLLW at 9:42 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 100/100. Low of -2.7 ft MLLW at 9:42 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 280 minutes. Sunrise: 5:45 AM. Sunset: 8:45 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270801-1733@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270801T151000Z
 DTEND:20270801T200000Z
 SUMMARY:Exceptional low tide: -3.1 ft at 10:33 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 100/100. Arrive by 9:33 AM. Low of -3.1 ft MLLW at 10:33 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 100/100. Low of -3.1 ft MLLW at 10:33 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 290 minutes. Sunrise: 5:46 AM. Sunset: 8:43 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270802-1821@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270802T160000Z
 DTEND:20270802T204000Z
 SUMMARY:Exceptional low tide: -3.1 ft at 11:21 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 90/100. Arrive by 10:21 AM. Low of -3.1 ft MLLW at 11:21 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 90/100. Low of -3.1 ft MLLW at 11:21 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 280 minutes. Sunrise: 5:48 AM. Sunset: 8:42 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270803-1907@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270803T170000Z
 DTEND:20270803T211500Z
 SUMMARY:Exceptional low tide: -2.6 ft at 12:07 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 90/100. Arrive by 11:07 AM. Low of -2.6 ft MLLW at 12:07 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 90/100. Low of -2.6 ft MLLW at 12:07 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 255 minutes. Sunrise: 5:49 AM. Sunset: 8:40 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270804-1953@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270804T180500Z
 DTEND:20270804T214000Z
 SUMMARY:Great low tide: -1.6 ft at 12:53 PM (Seattle (Puget Sound))
-DESCRIPTION:Score 82/100. Arrive by 11:53 AM. Low of -1.6 ft MLLW at 12:53 PM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 82/100. Low of -1.6 ft MLLW at 12:53 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 215 minutes. Sunrise: 5:50 AM. Sunset: 8:39 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270813-1609@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270813T144000Z
 DTEND:20270813T174500Z
 SUMMARY:Good low tide: -0.2 ft at 9:09 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 60/100. Arrive by 8:09 AM. Low of -0.2 ft MLLW at 9:09 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 60/100. Low of -0.2 ft MLLW at 9:09 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 185 minutes. Sunrise: 6:02 AM. Sunset: 8:25 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270814-1654@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270814T152000Z
 DTEND:20270814T183000Z
 SUMMARY:Good low tide: -0.4 ft at 9:54 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 68/100. Arrive by 8:54 AM. Low of -0.4 ft MLLW at 9:54 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 68/100. Low of -0.4 ft MLLW at 9:54 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 190 minutes. Sunrise: 6:03 AM. Sunset: 8:23 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270815-1734@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270815T160000Z
 DTEND:20270815T191000Z
 SUMMARY:Good low tide: -0.5 ft at 10:34 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 70/100. Arrive by 9:34 AM. Low of -0.5 ft MLLW at 10:34 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 70/100. Low of -0.5 ft MLLW at 10:34 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 190 minutes. Sunrise: 6:05 AM. Sunset: 8:21 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270827-1424@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270827T124000Z
 DTEND:20270827T161500Z
 SUMMARY:Good low tide: -0.8 ft at 7:24 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 70/100. Arrive by 6:24 AM. Low of -0.8 ft MLLW at 7:24 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 70/100. Low of -0.8 ft MLLW at 7:24 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 174 minutes. Sunrise: 6:21 AM. Sunset: 7:59 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270828-1528@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270828T133000Z
 DTEND:20270828T172500Z
 SUMMARY:Great low tide: -1.3 ft at 8:28 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 86/100. Arrive by 7:28 AM. Low of -1.3 ft MLLW at 8:28 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 86/100. Low of -1.3 ft MLLW at 8:28 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:22 AM. Sunset: 7:57 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270829-1625@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270829T142500Z
 DTEND:20270829T182500Z
 SUMMARY:Exceptional low tide: -1.7 ft at 9:25 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 94/100. Arrive by 8:25 AM. Low of -1.7 ft MLLW at 9:25 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 94/100. Low of -1.7 ft MLLW at 9:25 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 6:23 AM. Sunset: 7:55 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270830-1716@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270830T152000Z
 DTEND:20270830T191500Z
 SUMMARY:Great low tide: -1.7 ft at 10:16 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 84/100. Arrive by 9:16 AM. Low of -1.7 ft MLLW at 10:16 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 84/100. Low of -1.7 ft MLLW at 10:16 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:25 AM. Sunset: 7:53 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wa-20270831-1803@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270831T162000Z
 DTEND:20270831T194500Z
 SUMMARY:Great low tide: -1.3 ft at 11:03 AM (Seattle (Puget Sound))
-DESCRIPTION:Score 76/100. Arrive by 10:03 AM. Low of -1.3 ft MLLW at 11:03 AM. Computed from NOAA station 9447130 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/wa/seattle-wa/
+DESCRIPTION:Score 76/100. Low of -1.3 ft MLLW at 11:03 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 205 minutes. Sunrise: 6:26 AM. Sunset: 7:51 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9447130 predictions. Predictions are not observations. https://thetidewindow.com/beaches/wa/seattle-wa/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT

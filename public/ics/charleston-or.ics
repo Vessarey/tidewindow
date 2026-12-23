@@ -4,795 +4,782 @@ PRODID:-//Tidewindow//EN
 X-WR-CALNAME:Tidewindow — Charleston (Coos Bay)
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-UID:charleston-or-20261222-0054@tidewindow
-DTSTAMP:20261222T064905Z
-DTSTART:20261222T224000Z
-DTEND:20261223T032000Z
-SUMMARY:Good low tide: -1.5 ft at 4:54 PM (Charleston (Coos Bay))
-DESCRIPTION:Score 63/100. Arrive by 3:54 PM. Low of -1.5 ft MLLW at 4:54 PM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
-TRIGGER:-PT45M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:charleston-or-20261223-0142@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20261223T232000Z
 DTEND:20261224T041500Z
 SUMMARY:Good low tide: -1.9 ft at 5:42 PM (Charleston (Coos Bay))
-DESCRIPTION:Score 65/100. Arrive by 4:42 PM. Low of -1.9 ft MLLW at 5:42 PM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 65/100. Low of -1.9 ft MLLW at 5:42 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 86 minutes. Sunrise: 7:47 AM. Sunset: 4:45 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270120-0041@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270120T223000Z
 DTEND:20270121T030500Z
 SUMMARY:Good low tide: -1.3 ft at 4:41 PM (Charleston (Coos Bay))
-DESCRIPTION:Score 67/100. Arrive by 3:41 PM. Low of -1.3 ft MLLW at 4:41 PM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 67/100. Low of -1.3 ft MLLW at 4:41 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 163 minutes. Sunrise: 7:43 AM. Sunset: 5:13 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270121-0128@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270121T231500Z
 DTEND:20270122T035500Z
 SUMMARY:Good low tide: -1.7 ft at 5:28 PM (Charleston (Coos Bay))
-DESCRIPTION:Score 67/100. Arrive by 4:28 PM. Low of -1.7 ft MLLW at 5:28 PM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 67/100. Low of -1.7 ft MLLW at 5:28 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 120 minutes. Sunrise: 7:43 AM. Sunset: 5:14 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270122-0213@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270123T000000Z
 DTEND:20270123T043500Z
 SUMMARY:Good low tide: -1.8 ft at 6:13 PM (Charleston (Coos Bay))
-DESCRIPTION:Score 66/100. Arrive by 5:13 PM. Low of -1.8 ft MLLW at 6:13 PM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 66/100. Low of -1.8 ft MLLW at 6:13 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 76 minutes. Sunrise: 7:42 AM. Sunset: 5:15 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270218-0023@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270218T222000Z
 DTEND:20270219T023000Z
 SUMMARY:Good low tide: -0.9 ft at 4:23 PM (Charleston (Coos Bay))
-DESCRIPTION:Score 62/100. Arrive by 3:23 PM. Low of -0.9 ft MLLW at 4:23 PM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 62/100. Low of -0.9 ft MLLW at 4:23 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 212 minutes. Sunrise: 7:10 AM. Sunset: 5:51 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270219-0109@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270219T230500Z
 DTEND:20270220T031500Z
 SUMMARY:Good low tide: -1.1 ft at 5:09 PM (Charleston (Coos Bay))
-DESCRIPTION:Score 69/100. Arrive by 4:09 PM. Low of -1.1 ft MLLW at 5:09 PM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 69/100. Low of -1.1 ft MLLW at 5:09 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 168 minutes. Sunrise: 7:09 AM. Sunset: 5:53 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270220-0150@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270220T235500Z
 DTEND:20270221T035000Z
 SUMMARY:Good low tide: -1.1 ft at 5:50 PM (Charleston (Coos Bay))
-DESCRIPTION:Score 64/100. Arrive by 4:50 PM. Low of -1.1 ft MLLW at 5:50 PM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 64/100. Low of -1.1 ft MLLW at 5:50 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 120 minutes. Sunrise: 7:07 AM. Sunset: 5:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270409-1534@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270409T133500Z
 DTEND:20270409T174000Z
 SUMMARY:Good low tide: -0.9 ft at 8:34 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 69/100. Arrive by 7:34 AM. Low of -0.9 ft MLLW at 8:34 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 69/100. Low of -0.9 ft MLLW at 8:34 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:45 AM. Sunset: 7:53 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270410-1620@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270410T142000Z
 DTEND:20270410T183000Z
 SUMMARY:Good low tide: -0.9 ft at 9:20 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 74/100. Arrive by 8:20 AM. Low of -0.9 ft MLLW at 9:20 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 74/100. Low of -0.9 ft MLLW at 9:20 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 250 minutes. Sunrise: 6:43 AM. Sunset: 7:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270411-1712@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270411T151000Z
 DTEND:20270411T192000Z
 SUMMARY:Good low tide: -0.7 ft at 10:12 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 70/100. Arrive by 9:12 AM. Low of -0.7 ft MLLW at 10:12 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 70/100. Low of -0.7 ft MLLW at 10:12 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 250 minutes. Sunrise: 6:41 AM. Sunset: 7:55 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270421-1414@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270421T121500Z
 DTEND:20270421T162000Z
 SUMMARY:Good low tide: -1.0 ft at 7:14 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 66/100. Arrive by 6:14 AM. Low of -1.0 ft MLLW at 7:14 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 66/100. Low of -1.0 ft MLLW at 7:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 175 minutes. Sunrise: 6:25 AM. Sunset: 8:07 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270422-1454@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270422T125000Z
 DTEND:20270422T170500Z
 SUMMARY:Good low tide: -1.1 ft at 7:54 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 68/100. Arrive by 6:54 AM. Low of -1.1 ft MLLW at 7:54 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 68/100. Low of -1.1 ft MLLW at 7:54 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 221 minutes. Sunrise: 6:23 AM. Sunset: 8:08 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270423-1534@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270423T133000Z
 DTEND:20270423T174500Z
 SUMMARY:Good low tide: -1.0 ft at 8:34 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 70/100. Arrive by 7:34 AM. Low of -1.0 ft MLLW at 8:34 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 70/100. Low of -1.0 ft MLLW at 8:34 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 255 minutes. Sunrise: 6:22 AM. Sunset: 8:09 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270424-1614@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270424T141500Z
 DTEND:20270424T182000Z
 SUMMARY:Good low tide: -0.6 ft at 9:14 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 69/100. Arrive by 8:14 AM. Low of -0.6 ft MLLW at 9:14 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 69/100. Low of -0.6 ft MLLW at 9:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 6:20 AM. Sunset: 8:10 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270425-1658@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270425T151000Z
 DTEND:20270425T185500Z
 SUMMARY:Good low tide: -0.2 ft at 9:58 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 60/100. Arrive by 8:58 AM. Low of -0.2 ft MLLW at 9:58 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 60/100. Low of -0.2 ft MLLW at 9:58 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 225 minutes. Sunrise: 6:19 AM. Sunset: 8:12 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270506-1353@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270506T114000Z
 DTEND:20270506T161000Z
 SUMMARY:Good low tide: -1.3 ft at 6:53 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 74/100. Arrive by 5:53 AM. Low of -1.3 ft MLLW at 6:53 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 74/100. Low of -1.3 ft MLLW at 6:53 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 186 minutes. Sunrise: 6:03 AM. Sunset: 8:24 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270507-1435@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270507T121500Z
 DTEND:20270507T170500Z
 SUMMARY:Great low tide: -1.7 ft at 7:35 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 87/100. Arrive by 6:35 AM. Low of -1.7 ft MLLW at 7:35 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 87/100. Low of -1.7 ft MLLW at 7:35 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 243 minutes. Sunrise: 6:02 AM. Sunset: 8:25 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270508-1520@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270508T125500Z
 DTEND:20270508T175500Z
 SUMMARY:Exceptional low tide: -1.8 ft at 8:20 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 95/100. Arrive by 7:20 AM. Low of -1.8 ft MLLW at 8:20 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 95/100. Low of -1.8 ft MLLW at 8:20 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 294 minutes. Sunrise: 6:01 AM. Sunset: 8:27 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270509-1608@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270509T134500Z
 DTEND:20270509T184500Z
 SUMMARY:Exceptional low tide: -1.7 ft at 9:08 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 93/100. Arrive by 8:08 AM. Low of -1.7 ft MLLW at 9:08 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 93/100. Low of -1.7 ft MLLW at 9:08 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 300 minutes. Sunrise: 5:59 AM. Sunset: 8:28 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270510-1700@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270510T144000Z
 DTEND:20270510T193000Z
 SUMMARY:Great low tide: -1.4 ft at 10:00 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 76/100. Arrive by 9:00 AM. Low of -1.4 ft MLLW at 10:00 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 76/100. Low of -1.4 ft MLLW at 10:00 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 290 minutes. Sunrise: 5:58 AM. Sunset: 8:29 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270511-1755@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270511T154500Z
 DTEND:20270511T201500Z
 SUMMARY:Good low tide: -1.0 ft at 10:55 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 67/100. Arrive by 9:55 AM. Low of -1.0 ft MLLW at 10:55 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 67/100. Low of -1.0 ft MLLW at 10:55 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 270 minutes. Sunrise: 5:57 AM. Sunset: 8:30 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270519-1318@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270519T110500Z
 DTEND:20270519T153500Z
 SUMMARY:Good low tide: -1.2 ft at 6:18 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 69/100. Arrive by 5:18 AM. Low of -1.2 ft MLLW at 6:18 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 69/100. Low of -1.2 ft MLLW at 6:18 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 166 minutes. Sunrise: 5:49 AM. Sunset: 8:38 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270520-1357@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270520T114000Z
 DTEND:20270520T162500Z
 SUMMARY:Great low tide: -1.3 ft at 6:57 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 75/100. Arrive by 5:57 AM. Low of -1.3 ft MLLW at 6:57 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 75/100. Low of -1.3 ft MLLW at 6:57 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 217 minutes. Sunrise: 5:48 AM. Sunset: 8:39 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270521-1436@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270521T122000Z
 DTEND:20270521T170500Z
 SUMMARY:Great low tide: -1.3 ft at 7:36 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 80/100. Arrive by 6:36 AM. Low of -1.3 ft MLLW at 7:36 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 80/100. Low of -1.3 ft MLLW at 7:36 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 258 minutes. Sunrise: 5:47 AM. Sunset: 8:40 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270522-1514@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270522T130000Z
 DTEND:20270522T174000Z
 SUMMARY:Great low tide: -1.2 ft at 8:14 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 81/100. Arrive by 7:14 AM. Low of -1.2 ft MLLW at 8:14 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 81/100. Low of -1.2 ft MLLW at 8:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 280 minutes. Sunrise: 5:46 AM. Sunset: 8:41 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270523-1552@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270523T134500Z
 DTEND:20270523T181000Z
 SUMMARY:Great low tide: -0.9 ft at 8:52 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 76/100. Arrive by 7:52 AM. Low of -0.9 ft MLLW at 8:52 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 76/100. Low of -0.9 ft MLLW at 8:52 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 265 minutes. Sunrise: 5:45 AM. Sunset: 8:42 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270603-1251@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270603T103000Z
 DTEND:20270603T152000Z
 SUMMARY:Good low tide: -1.4 ft at 5:51 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 74/100. Arrive by 4:51 AM. Low of -1.4 ft MLLW at 5:51 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 74/100. Low of -1.4 ft MLLW at 5:51 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 161 minutes. Sunrise: 5:38 AM. Sunset: 8:52 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270604-1336@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270604T110500Z
 DTEND:20270604T161500Z
 SUMMARY:Exceptional low tide: -2.0 ft at 6:36 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 93/100. Arrive by 5:36 AM. Low of -2.0 ft MLLW at 6:36 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 93/100. Low of -2.0 ft MLLW at 6:36 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 217 minutes. Sunrise: 5:38 AM. Sunset: 8:53 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270605-1422@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270605T114500Z
 DTEND:20270605T171000Z
 SUMMARY:Exceptional low tide: -2.3 ft at 7:22 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 99/100. Arrive by 6:22 AM. Low of -2.3 ft MLLW at 7:22 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 99/100. Low of -2.3 ft MLLW at 7:22 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 272 minutes. Sunrise: 5:38 AM. Sunset: 8:53 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270606-1508@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270606T123500Z
 DTEND:20270606T175500Z
 SUMMARY:Exceptional low tide: -2.4 ft at 8:08 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 99/100. Arrive by 7:08 AM. Low of -2.4 ft MLLW at 8:08 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 99/100. Low of -2.4 ft MLLW at 8:08 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 317 minutes. Sunrise: 5:37 AM. Sunset: 8:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270607-1556@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270607T132500Z
 DTEND:20270607T184000Z
 SUMMARY:Great low tide: -2.2 ft at 8:56 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 89/100. Arrive by 7:56 AM. Low of -2.2 ft MLLW at 8:56 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 89/100. Low of -2.2 ft MLLW at 8:56 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 315 minutes. Sunrise: 5:37 AM. Sunset: 8:55 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270608-1644@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270608T142000Z
 DTEND:20270608T192000Z
 SUMMARY:Great low tide: -1.8 ft at 9:44 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 85/100. Arrive by 8:44 AM. Low of -1.8 ft MLLW at 9:44 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 85/100. Low of -1.8 ft MLLW at 9:44 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 300 minutes. Sunrise: 5:37 AM. Sunset: 8:55 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270609-1734@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270609T152000Z
 DTEND:20270609T195500Z
 SUMMARY:Good low tide: -1.2 ft at 10:34 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 72/100. Arrive by 9:34 AM. Low of -1.2 ft MLLW at 10:34 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 72/100. Low of -1.2 ft MLLW at 10:34 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 275 minutes. Sunrise: 5:36 AM. Sunset: 8:56 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270617-1303@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270617T104500Z
 DTEND:20270617T153000Z
 SUMMARY:Good low tide: -1.1 ft at 6:03 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 71/100. Arrive by 5:03 AM. Low of -1.1 ft MLLW at 6:03 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 71/100. Low of -1.1 ft MLLW at 6:03 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 174 minutes. Sunrise: 5:36 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270618-1343@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270618T112500Z
 DTEND:20270618T161500Z
 SUMMARY:Great low tide: -1.2 ft at 6:43 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 84/100. Arrive by 5:43 AM. Low of -1.2 ft MLLW at 6:43 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 84/100. Low of -1.2 ft MLLW at 6:43 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 218 minutes. Sunrise: 5:36 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270619-1420@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270619T120000Z
 DTEND:20270619T165000Z
 SUMMARY:Great low tide: -1.2 ft at 7:20 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 84/100. Arrive by 6:20 AM. Low of -1.2 ft MLLW at 7:20 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 84/100. Low of -1.2 ft MLLW at 7:20 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 253 minutes. Sunrise: 5:36 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270620-1456@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270620T124000Z
 DTEND:20270620T172000Z
 SUMMARY:Great low tide: -1.1 ft at 7:56 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 82/100. Arrive by 6:56 AM. Low of -1.1 ft MLLW at 7:56 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 82/100. Low of -1.1 ft MLLW at 7:56 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 280 minutes. Sunrise: 5:36 AM. Sunset: 9:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270621-1531@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270621T132000Z
 DTEND:20270621T175000Z
 SUMMARY:Good low tide: -0.9 ft at 8:31 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 68/100. Arrive by 7:31 AM. Low of -0.9 ft MLLW at 8:31 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 68/100. Low of -0.9 ft MLLW at 8:31 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 270 minutes. Sunrise: 5:36 AM. Sunset: 9:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270622-1605@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270622T140000Z
 DTEND:20270622T181500Z
 SUMMARY:Good low tide: -0.7 ft at 9:05 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 63/100. Arrive by 8:05 AM. Low of -0.7 ft MLLW at 9:05 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 63/100. Low of -0.7 ft MLLW at 9:05 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 255 minutes. Sunrise: 5:37 AM. Sunset: 9:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270702-1232@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270702T100500Z
 DTEND:20270702T151500Z
 SUMMARY:Great low tide: -1.6 ft at 5:32 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 83/100. Arrive by 4:32 AM. Low of -1.6 ft MLLW at 5:32 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 83/100. Low of -1.6 ft MLLW at 5:32 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 154 minutes. Sunrise: 5:41 AM. Sunset: 9:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270703-1320@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270703T104500Z
 DTEND:20270703T161000Z
 SUMMARY:Exceptional low tide: -2.2 ft at 6:20 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 100/100. Arrive by 5:20 AM. Low of -2.2 ft MLLW at 6:20 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 100/100. Low of -2.2 ft MLLW at 6:20 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 208 minutes. Sunrise: 5:41 AM. Sunset: 9:01 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270704-1407@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270704T113000Z
 DTEND:20270704T165500Z
 SUMMARY:Exceptional low tide: -2.4 ft at 7:07 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 100/100. Arrive by 6:07 AM. Low of -2.4 ft MLLW at 7:07 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 100/100. Low of -2.4 ft MLLW at 7:07 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 253 minutes. Sunrise: 5:42 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270705-1453@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270705T122000Z
 DTEND:20270705T173500Z
 SUMMARY:Exceptional low tide: -2.5 ft at 7:53 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 100/100. Arrive by 6:53 AM. Low of -2.5 ft MLLW at 7:53 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 100/100. Low of -2.5 ft MLLW at 7:53 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 292 minutes. Sunrise: 5:43 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270706-1537@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270706T131000Z
 DTEND:20270706T181500Z
 SUMMARY:Exceptional low tide: -2.2 ft at 8:37 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 90/100. Arrive by 7:37 AM. Low of -2.2 ft MLLW at 8:37 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 90/100. Low of -2.2 ft MLLW at 8:37 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 305 minutes. Sunrise: 5:43 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270707-1621@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270707T140500Z
 DTEND:20270707T184500Z
 SUMMARY:Great low tide: -1.6 ft at 9:21 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 83/100. Arrive by 8:21 AM. Low of -1.6 ft MLLW at 9:21 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 83/100. Low of -1.6 ft MLLW at 9:21 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 280 minutes. Sunrise: 5:44 AM. Sunset: 8:59 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270708-1705@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270708T150500Z
 DTEND:20270708T191000Z
 SUMMARY:Good low tide: -0.9 ft at 10:05 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 67/100. Arrive by 9:05 AM. Low of -0.9 ft MLLW at 10:05 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 67/100. Low of -0.9 ft MLLW at 10:05 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 5:45 AM. Sunset: 8:59 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270716-1248@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270716T103500Z
 DTEND:20270716T151000Z
 SUMMARY:Good low tide: -0.8 ft at 5:48 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 64/100. Arrive by 4:48 AM. Low of -0.8 ft MLLW at 5:48 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 64/100. Low of -0.8 ft MLLW at 5:48 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 138 minutes. Sunrise: 5:51 AM. Sunset: 8:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270717-1327@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270717T111500Z
 DTEND:20270717T154500Z
 SUMMARY:Great low tide: -0.9 ft at 6:27 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 77/100. Arrive by 5:27 AM. Low of -0.9 ft MLLW at 6:27 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 77/100. Low of -0.9 ft MLLW at 6:27 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 173 minutes. Sunrise: 5:52 AM. Sunset: 8:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270718-1402@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270718T115000Z
 DTEND:20270718T162000Z
 SUMMARY:Great low tide: -0.9 ft at 7:02 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 79/100. Arrive by 6:02 AM. Low of -0.9 ft MLLW at 7:02 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 79/100. Low of -0.9 ft MLLW at 7:02 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 207 minutes. Sunrise: 5:53 AM. Sunset: 8:53 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270719-1434@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270719T123000Z
 DTEND:20270719T165000Z
 SUMMARY:Good low tide: -0.9 ft at 7:34 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 68/100. Arrive by 6:34 AM. Low of -0.9 ft MLLW at 7:34 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 68/100. Low of -0.9 ft MLLW at 7:34 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 236 minutes. Sunrise: 5:54 AM. Sunset: 8:52 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270720-1505@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270720T130000Z
 DTEND:20270720T171500Z
 SUMMARY:Good low tide: -0.7 ft at 8:05 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 65/100. Arrive by 7:05 AM. Low of -0.7 ft MLLW at 8:05 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 65/100. Low of -0.7 ft MLLW at 8:05 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 255 minutes. Sunrise: 5:55 AM. Sunset: 8:51 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270721-1534@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270721T134000Z
 DTEND:20270721T173000Z
 SUMMARY:Good low tide: -0.5 ft at 8:34 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 60/100. Arrive by 7:34 AM. Low of -0.5 ft MLLW at 8:34 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 60/100. Low of -0.5 ft MLLW at 8:34 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 5:56 AM. Sunset: 8:50 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270731-1214@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270731T095000Z
 DTEND:20270731T145000Z
 SUMMARY:Great low tide: -1.5 ft at 5:14 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 77/100. Arrive by 4:14 AM. Low of -1.5 ft MLLW at 5:14 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 77/100. Low of -1.5 ft MLLW at 5:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 104 minutes. Sunrise: 6:06 AM. Sunset: 8:40 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270801-1302@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270801T103500Z
 DTEND:20270801T154000Z
 SUMMARY:Exceptional low tide: -1.9 ft at 6:02 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 94/100. Arrive by 5:02 AM. Low of -1.9 ft MLLW at 6:02 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 94/100. Low of -1.9 ft MLLW at 6:02 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 153 minutes. Sunrise: 6:07 AM. Sunset: 8:39 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270802-1348@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270802T112500Z
 DTEND:20270802T162000Z
 SUMMARY:Exceptional low tide: -2.1 ft at 6:48 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 90/100. Arrive by 5:48 AM. Low of -2.1 ft MLLW at 6:48 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 90/100. Low of -2.1 ft MLLW at 6:48 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 192 minutes. Sunrise: 6:08 AM. Sunset: 8:38 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270803-1430@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270803T121000Z
 DTEND:20270803T165500Z
 SUMMARY:Great low tide: -2.0 ft at 7:30 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 89/100. Arrive by 6:30 AM. Low of -2.0 ft MLLW at 7:30 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 89/100. Low of -2.0 ft MLLW at 7:30 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 226 minutes. Sunrise: 6:09 AM. Sunset: 8:36 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270804-1512@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270804T130000Z
 DTEND:20270804T172500Z
 SUMMARY:Great low tide: -1.5 ft at 8:12 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 81/100. Arrive by 7:12 AM. Low of -1.5 ft MLLW at 8:12 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 81/100. Low of -1.5 ft MLLW at 8:12 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 255 minutes. Sunrise: 6:10 AM. Sunset: 8:35 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270805-1552@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270805T135500Z
 DTEND:20270805T175000Z
 SUMMARY:Good low tide: -0.9 ft at 8:52 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 67/100. Arrive by 7:52 AM. Low of -0.9 ft MLLW at 8:52 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 67/100. Low of -0.9 ft MLLW at 8:52 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:11 AM. Sunset: 8:34 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20270831-1322@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270831T112000Z
 DTEND:20270831T152500Z
 SUMMARY:Good low tide: -1.2 ft at 6:22 AM (Charleston (Coos Bay))
-DESCRIPTION:Score 61/100. Arrive by 5:22 AM. Low of -1.2 ft MLLW at 6:22 AM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 61/100. Low of -1.2 ft MLLW at 6:22 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 105 minutes. Sunrise: 6:40 AM. Sunset: 7:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-or-20271212-0118@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20271212T231000Z
 DTEND:20271213T033500Z
 SUMMARY:Good low tide: -1.1 ft at 5:18 PM (Charleston (Coos Bay))
-DESCRIPTION:Score 60/100. Arrive by 4:18 PM. Low of -1.1 ft MLLW at 5:18 PM. Computed from NOAA station 9432780 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/charleston-or/
+DESCRIPTION:Score 60/100. Low of -1.1 ft MLLW at 5:18 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 92 minutes. Sunrise: 7:40 AM. Sunset: 4:41 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9432780 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/charleston-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT

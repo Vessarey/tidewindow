@@ -5,885 +5,885 @@ X-WR-CALNAME:Tidewindow — Newport (South Beach)
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:newport-or-20261223-0153@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20261223T234000Z
 DTEND:20261224T042000Z
 SUMMARY:Good low tide: -1.9 ft at 5:53 PM (Newport (South Beach))
-DESCRIPTION:Score 61/100. Arrive by 4:53 PM. Low of -1.9 ft MLLW at 5:53 PM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 61/100. Low of -1.9 ft MLLW at 5:53 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 60 minutes. Sunrise: 7:50 AM. Sunset: 4:39 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270120-0051@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270120T225000Z
 DTEND:20270121T031000Z
 SUMMARY:Good low tide: -1.3 ft at 4:51 PM (Newport (South Beach))
-DESCRIPTION:Score 62/100. Arrive by 3:51 PM. Low of -1.3 ft MLLW at 4:51 PM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 62/100. Low of -1.3 ft MLLW at 4:51 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 138 minutes. Sunrise: 7:46 AM. Sunset: 5:08 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270121-0139@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270121T233000Z
 DTEND:20270122T040000Z
 SUMMARY:Good low tide: -1.7 ft at 5:39 PM (Newport (South Beach))
-DESCRIPTION:Score 64/100. Arrive by 4:39 PM. Low of -1.7 ft MLLW at 5:39 PM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 64/100. Low of -1.7 ft MLLW at 5:39 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 100 minutes. Sunrise: 7:45 AM. Sunset: 5:09 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270122-0224@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270123T001500Z
 DTEND:20270123T044500Z
 SUMMARY:Good low tide: -1.9 ft at 6:24 PM (Newport (South Beach))
-DESCRIPTION:Score 65/100. Arrive by 5:24 PM. Low of -1.9 ft MLLW at 6:24 PM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 65/100. Low of -1.9 ft MLLW at 6:24 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 56 minutes. Sunrise: 7:44 AM. Sunset: 5:11 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270218-0034@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270218T224000Z
 DTEND:20270219T024000Z
 SUMMARY:Good low tide: -1.0 ft at 4:34 PM (Newport (South Beach))
-DESCRIPTION:Score 63/100. Arrive by 3:34 PM. Low of -1.0 ft MLLW at 4:34 PM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 63/100. Low of -1.0 ft MLLW at 4:34 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 189 minutes. Sunrise: 7:11 AM. Sunset: 5:48 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270219-0120@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270219T232000Z
 DTEND:20270220T032500Z
 SUMMARY:Good low tide: -1.3 ft at 5:20 PM (Newport (South Beach))
-DESCRIPTION:Score 68/100. Arrive by 4:20 PM. Low of -1.3 ft MLLW at 5:20 PM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 68/100. Low of -1.3 ft MLLW at 5:20 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 150 minutes. Sunrise: 7:10 AM. Sunset: 5:50 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270220-0202@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270221T000500Z
 DTEND:20270221T040500Z
 SUMMARY:Good low tide: -1.2 ft at 6:02 PM (Newport (South Beach))
-DESCRIPTION:Score 66/100. Arrive by 5:02 PM. Low of -1.2 ft MLLW at 6:02 PM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 66/100. Low of -1.2 ft MLLW at 6:02 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 107 minutes. Sunrise: 7:08 AM. Sunset: 5:51 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270320-0052@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270320T231500Z
 DTEND:20270321T023000Z
 SUMMARY:Good low tide: -0.4 ft at 5:52 PM (Newport (South Beach))
-DESCRIPTION:Score 64/100. Arrive by 4:52 PM. Low of -0.4 ft MLLW at 5:52 PM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 64/100. Low of -0.4 ft MLLW at 5:52 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 194 minutes. Sunrise: 7:19 AM. Sunset: 7:28 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270408-1503@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270408T132000Z
 DTEND:20270408T165500Z
 SUMMARY:Good low tide: -0.7 ft at 8:03 AM (Newport (South Beach))
-DESCRIPTION:Score 61/100. Arrive by 7:03 AM. Low of -0.7 ft MLLW at 8:03 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 61/100. Low of -0.7 ft MLLW at 8:03 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 191 minutes. Sunrise: 6:44 AM. Sunset: 7:52 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270409-1545@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270409T135000Z
 DTEND:20270409T174500Z
 SUMMARY:Good low tide: -1.0 ft at 8:45 AM (Newport (South Beach))
-DESCRIPTION:Score 70/100. Arrive by 7:45 AM. Low of -1.0 ft MLLW at 8:45 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 70/100. Low of -1.0 ft MLLW at 8:45 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:42 AM. Sunset: 7:53 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270410-1630@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270410T143500Z
 DTEND:20270410T183500Z
 SUMMARY:Great low tide: -0.9 ft at 9:30 AM (Newport (South Beach))
-DESCRIPTION:Score 75/100. Arrive by 8:30 AM. Low of -0.9 ft MLLW at 9:30 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 75/100. Low of -0.9 ft MLLW at 9:30 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 6:40 AM. Sunset: 7:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270411-1722@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270411T153000Z
 DTEND:20270411T192500Z
 SUMMARY:Good low tide: -0.7 ft at 10:22 AM (Newport (South Beach))
-DESCRIPTION:Score 71/100. Arrive by 9:22 AM. Low of -0.7 ft MLLW at 10:22 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 71/100. Low of -0.7 ft MLLW at 10:22 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:39 AM. Sunset: 7:56 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270421-1425@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270421T123000Z
 DTEND:20270421T163000Z
 SUMMARY:Good low tide: -1.2 ft at 7:25 AM (Newport (South Beach))
-DESCRIPTION:Score 69/100. Arrive by 6:25 AM. Low of -1.2 ft MLLW at 7:25 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 69/100. Low of -1.2 ft MLLW at 7:25 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 188 minutes. Sunrise: 6:22 AM. Sunset: 8:08 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270422-1505@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270422T130500Z
 DTEND:20270422T171500Z
 SUMMARY:Good low tide: -1.2 ft at 8:05 AM (Newport (South Beach))
-DESCRIPTION:Score 70/100. Arrive by 7:05 AM. Low of -1.2 ft MLLW at 8:05 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 70/100. Low of -1.2 ft MLLW at 8:05 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:20 AM. Sunset: 8:09 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270423-1544@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270423T134500Z
 DTEND:20270423T175500Z
 SUMMARY:Good low tide: -1.0 ft at 8:44 AM (Newport (South Beach))
-DESCRIPTION:Score 72/100. Arrive by 7:44 AM. Low of -1.0 ft MLLW at 8:44 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 72/100. Low of -1.0 ft MLLW at 8:44 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 250 minutes. Sunrise: 6:18 AM. Sunset: 8:11 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270424-1624@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270424T143500Z
 DTEND:20270424T182500Z
 SUMMARY:Good low tide: -0.7 ft at 9:24 AM (Newport (South Beach))
-DESCRIPTION:Score 69/100. Arrive by 8:24 AM. Low of -0.7 ft MLLW at 9:24 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 69/100. Low of -0.7 ft MLLW at 9:24 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 6:17 AM. Sunset: 8:12 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270425-1707@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270425T153000Z
 DTEND:20270425T190000Z
 SUMMARY:Good low tide: -0.2 ft at 10:07 AM (Newport (South Beach))
-DESCRIPTION:Score 60/100. Arrive by 9:07 AM. Low of -0.2 ft MLLW at 10:07 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 60/100. Low of -0.2 ft MLLW at 10:07 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 210 minutes. Sunrise: 6:15 AM. Sunset: 8:13 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270506-1404@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270506T115500Z
 DTEND:20270506T162000Z
 SUMMARY:Great low tide: -1.4 ft at 7:04 AM (Newport (South Beach))
-DESCRIPTION:Score 76/100. Arrive by 6:04 AM. Low of -1.4 ft MLLW at 7:04 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 76/100. Low of -1.4 ft MLLW at 7:04 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 201 minutes. Sunrise: 5:59 AM. Sunset: 8:26 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270507-1446@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270507T123500Z
 DTEND:20270507T171500Z
 SUMMARY:Great low tide: -1.8 ft at 7:46 AM (Newport (South Beach))
-DESCRIPTION:Score 89/100. Arrive by 6:46 AM. Low of -1.8 ft MLLW at 7:46 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 89/100. Low of -1.8 ft MLLW at 7:46 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 257 minutes. Sunrise: 5:58 AM. Sunset: 8:28 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270508-1531@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270508T131500Z
 DTEND:20270508T180500Z
 SUMMARY:Exceptional low tide: -2.0 ft at 8:31 AM (Newport (South Beach))
-DESCRIPTION:Score 97/100. Arrive by 7:31 AM. Low of -2.0 ft MLLW at 8:31 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 97/100. Low of -2.0 ft MLLW at 8:31 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 290 minutes. Sunrise: 5:56 AM. Sunset: 8:29 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270509-1618@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270509T140000Z
 DTEND:20270509T185000Z
 SUMMARY:Exceptional low tide: -1.9 ft at 9:18 AM (Newport (South Beach))
-DESCRIPTION:Score 95/100. Arrive by 8:18 AM. Low of -1.9 ft MLLW at 9:18 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 95/100. Low of -1.9 ft MLLW at 9:18 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 290 minutes. Sunrise: 5:55 AM. Sunset: 8:30 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270510-1710@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270510T145500Z
 DTEND:20270510T194000Z
 SUMMARY:Great low tide: -1.5 ft at 10:10 AM (Newport (South Beach))
-DESCRIPTION:Score 79/100. Arrive by 9:10 AM. Low of -1.5 ft MLLW at 10:10 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 79/100. Low of -1.5 ft MLLW at 10:10 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 285 minutes. Sunrise: 5:54 AM. Sunset: 8:31 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270511-1805@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270511T155500Z
 DTEND:20270511T202500Z
 SUMMARY:Good low tide: -1.1 ft at 11:05 AM (Newport (South Beach))
-DESCRIPTION:Score 70/100. Arrive by 10:05 AM. Low of -1.1 ft MLLW at 11:05 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 70/100. Low of -1.1 ft MLLW at 11:05 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 270 minutes. Sunrise: 5:53 AM. Sunset: 8:32 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270512-1904@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270512T171000Z
 DTEND:20270512T211000Z
 SUMMARY:Good low tide: -0.6 ft at 12:04 PM (Newport (South Beach))
-DESCRIPTION:Score 60/100. Arrive by 11:04 AM. Low of -0.6 ft MLLW at 12:04 PM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 60/100. Low of -0.6 ft MLLW at 12:04 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 5:51 AM. Sunset: 8:34 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270519-1328@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270519T112500Z
 DTEND:20270519T154500Z
 SUMMARY:Good low tide: -1.2 ft at 6:28 AM (Newport (South Beach))
-DESCRIPTION:Score 73/100. Arrive by 5:28 AM. Low of -1.2 ft MLLW at 6:28 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 73/100. Low of -1.2 ft MLLW at 6:28 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 181 minutes. Sunrise: 5:44 AM. Sunset: 8:41 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270520-1408@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270520T115500Z
 DTEND:20270520T163000Z
 SUMMARY:Great low tide: -1.4 ft at 7:08 AM (Newport (South Beach))
-DESCRIPTION:Score 76/100. Arrive by 6:08 AM. Low of -1.4 ft MLLW at 7:08 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 76/100. Low of -1.4 ft MLLW at 7:08 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 227 minutes. Sunrise: 5:43 AM. Sunset: 8:42 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270521-1446@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270521T123500Z
 DTEND:20270521T171000Z
 SUMMARY:Great low tide: -1.4 ft at 7:46 AM (Newport (South Beach))
-DESCRIPTION:Score 81/100. Arrive by 6:46 AM. Low of -1.4 ft MLLW at 7:46 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 81/100. Low of -1.4 ft MLLW at 7:46 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 268 minutes. Sunrise: 5:42 AM. Sunset: 8:43 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270522-1524@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270522T132000Z
 DTEND:20270522T174500Z
 SUMMARY:Great low tide: -1.2 ft at 8:24 AM (Newport (South Beach))
-DESCRIPTION:Score 82/100. Arrive by 7:24 AM. Low of -1.2 ft MLLW at 8:24 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 82/100. Low of -1.2 ft MLLW at 8:24 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 265 minutes. Sunrise: 5:41 AM. Sunset: 8:45 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270523-1602@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270523T140000Z
 DTEND:20270523T181500Z
 SUMMARY:Great low tide: -0.9 ft at 9:02 AM (Newport (South Beach))
-DESCRIPTION:Score 76/100. Arrive by 8:02 AM. Low of -0.9 ft MLLW at 9:02 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 76/100. Low of -0.9 ft MLLW at 9:02 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 255 minutes. Sunrise: 5:40 AM. Sunset: 8:46 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270603-1300@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270603T105000Z
 DTEND:20270603T152500Z
 SUMMARY:Great low tide: -1.4 ft at 6:00 AM (Newport (South Beach))
-DESCRIPTION:Score 76/100. Arrive by 5:00 AM. Low of -1.4 ft MLLW at 6:00 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 76/100. Low of -1.4 ft MLLW at 6:00 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 172 minutes. Sunrise: 5:33 AM. Sunset: 8:55 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270604-1346@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270604T112500Z
 DTEND:20270604T162500Z
 SUMMARY:Exceptional low tide: -2.0 ft at 6:46 AM (Newport (South Beach))
-DESCRIPTION:Score 94/100. Arrive by 5:46 AM. Low of -2.0 ft MLLW at 6:46 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 94/100. Low of -2.0 ft MLLW at 6:46 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 232 minutes. Sunrise: 5:32 AM. Sunset: 8:56 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270605-1432@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270605T120500Z
 DTEND:20270605T171500Z
 SUMMARY:Exceptional low tide: -2.4 ft at 7:32 AM (Newport (South Beach))
-DESCRIPTION:Score 99/100. Arrive by 6:32 AM. Low of -2.4 ft MLLW at 7:32 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 99/100. Low of -2.4 ft MLLW at 7:32 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 283 minutes. Sunrise: 5:32 AM. Sunset: 8:57 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270606-1519@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270606T125000Z
 DTEND:20270606T180500Z
 SUMMARY:Exceptional low tide: -2.5 ft at 8:19 AM (Newport (South Beach))
-DESCRIPTION:Score 99/100. Arrive by 7:19 AM. Low of -2.5 ft MLLW at 8:19 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 99/100. Low of -2.5 ft MLLW at 8:19 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 315 minutes. Sunrise: 5:31 AM. Sunset: 8:58 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270607-1606@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270607T134000Z
 DTEND:20270607T185000Z
 SUMMARY:Great low tide: -2.4 ft at 9:06 AM (Newport (South Beach))
-DESCRIPTION:Score 89/100. Arrive by 8:06 AM. Low of -2.4 ft MLLW at 9:06 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 89/100. Low of -2.4 ft MLLW at 9:06 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 310 minutes. Sunrise: 5:31 AM. Sunset: 8:58 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270608-1654@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270608T143500Z
 DTEND:20270608T193000Z
 SUMMARY:Great low tide: -2.0 ft at 9:54 AM (Newport (South Beach))
-DESCRIPTION:Score 89/100. Arrive by 8:54 AM. Low of -2.0 ft MLLW at 9:54 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 89/100. Low of -2.0 ft MLLW at 9:54 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 295 minutes. Sunrise: 5:31 AM. Sunset: 8:59 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270609-1744@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270609T153500Z
 DTEND:20270609T200500Z
 SUMMARY:Great low tide: -1.4 ft at 10:44 AM (Newport (South Beach))
-DESCRIPTION:Score 77/100. Arrive by 9:44 AM. Low of -1.4 ft MLLW at 10:44 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 77/100. Low of -1.4 ft MLLW at 10:44 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 270 minutes. Sunrise: 5:31 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270610-1835@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270610T164000Z
 DTEND:20270610T203000Z
 SUMMARY:Good low tide: -0.6 ft at 11:35 AM (Newport (South Beach))
-DESCRIPTION:Score 61/100. Arrive by 10:35 AM. Low of -0.6 ft MLLW at 11:35 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 61/100. Low of -0.6 ft MLLW at 11:35 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 5:30 AM. Sunset: 9:00 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270617-1313@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270617T110500Z
 DTEND:20270617T153500Z
 SUMMARY:Good low tide: -1.1 ft at 6:13 AM (Newport (South Beach))
-DESCRIPTION:Score 71/100. Arrive by 5:13 AM. Low of -1.1 ft MLLW at 6:13 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 71/100. Low of -1.1 ft MLLW at 6:13 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 185 minutes. Sunrise: 5:30 AM. Sunset: 9:03 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270618-1353@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270618T114500Z
 DTEND:20270618T161500Z
 SUMMARY:Great low tide: -1.2 ft at 6:53 AM (Newport (South Beach))
-DESCRIPTION:Score 83/100. Arrive by 5:53 AM. Low of -1.2 ft MLLW at 6:53 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 83/100. Low of -1.2 ft MLLW at 6:53 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 224 minutes. Sunrise: 5:30 AM. Sunset: 9:04 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270619-1431@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270619T122000Z
 DTEND:20270619T165500Z
 SUMMARY:Great low tide: -1.2 ft at 7:31 AM (Newport (South Beach))
-DESCRIPTION:Score 83/100. Arrive by 6:31 AM. Low of -1.2 ft MLLW at 7:31 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 83/100. Low of -1.2 ft MLLW at 7:31 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 264 minutes. Sunrise: 5:30 AM. Sunset: 9:04 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270620-1506@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270620T130000Z
 DTEND:20270620T172500Z
 SUMMARY:Great low tide: -1.1 ft at 8:06 AM (Newport (South Beach))
-DESCRIPTION:Score 82/100. Arrive by 7:06 AM. Low of -1.1 ft MLLW at 8:06 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 82/100. Low of -1.1 ft MLLW at 8:06 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 265 minutes. Sunrise: 5:30 AM. Sunset: 9:04 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270621-1541@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270621T134000Z
 DTEND:20270621T180000Z
 SUMMARY:Good low tide: -1.0 ft at 8:41 AM (Newport (South Beach))
-DESCRIPTION:Score 69/100. Arrive by 7:41 AM. Low of -1.0 ft MLLW at 8:41 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 69/100. Low of -1.0 ft MLLW at 8:41 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 260 minutes. Sunrise: 5:30 AM. Sunset: 9:05 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270622-1615@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270622T141500Z
 DTEND:20270622T182500Z
 SUMMARY:Good low tide: -0.8 ft at 9:15 AM (Newport (South Beach))
-DESCRIPTION:Score 64/100. Arrive by 8:15 AM. Low of -0.8 ft MLLW at 9:15 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 64/100. Low of -0.8 ft MLLW at 9:15 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 250 minutes. Sunrise: 5:31 AM. Sunset: 9:05 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270702-1242@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270702T102500Z
 DTEND:20270702T151500Z
 SUMMARY:Great low tide: -1.6 ft at 5:42 AM (Newport (South Beach))
-DESCRIPTION:Score 84/100. Arrive by 4:42 AM. Low of -1.6 ft MLLW at 5:42 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 84/100. Low of -1.6 ft MLLW at 5:42 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 160 minutes. Sunrise: 5:35 AM. Sunset: 9:04 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270703-1331@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270703T110500Z
 DTEND:20270703T161500Z
 SUMMARY:Exceptional low tide: -2.2 ft at 6:31 AM (Newport (South Beach))
-DESCRIPTION:Score 100/100. Arrive by 5:31 AM. Low of -2.2 ft MLLW at 6:31 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 100/100. Low of -2.2 ft MLLW at 6:31 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 219 minutes. Sunrise: 5:36 AM. Sunset: 9:04 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270704-1418@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270704T115000Z
 DTEND:20270704T170500Z
 SUMMARY:Exceptional low tide: -2.6 ft at 7:18 AM (Newport (South Beach))
-DESCRIPTION:Score 100/100. Arrive by 6:18 AM. Low of -2.6 ft MLLW at 7:18 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 100/100. Low of -2.6 ft MLLW at 7:18 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 268 minutes. Sunrise: 5:36 AM. Sunset: 9:04 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270705-1504@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270705T123500Z
 DTEND:20270705T174500Z
 SUMMARY:Exceptional low tide: -2.7 ft at 8:04 AM (Newport (South Beach))
-DESCRIPTION:Score 100/100. Arrive by 7:04 AM. Low of -2.7 ft MLLW at 8:04 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 100/100. Low of -2.7 ft MLLW at 8:04 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 308 minutes. Sunrise: 5:37 AM. Sunset: 9:04 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270706-1548@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270706T132500Z
 DTEND:20270706T182500Z
 SUMMARY:Exceptional low tide: -2.4 ft at 8:48 AM (Newport (South Beach))
-DESCRIPTION:Score 90/100. Arrive by 7:48 AM. Low of -2.4 ft MLLW at 8:48 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 90/100. Low of -2.4 ft MLLW at 8:48 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 300 minutes. Sunrise: 5:37 AM. Sunset: 9:03 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270707-1632@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270707T142000Z
 DTEND:20270707T190000Z
 SUMMARY:Great low tide: -1.9 ft at 9:32 AM (Newport (South Beach))
-DESCRIPTION:Score 88/100. Arrive by 8:32 AM. Low of -1.9 ft MLLW at 9:32 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 88/100. Low of -1.9 ft MLLW at 9:32 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 280 minutes. Sunrise: 5:38 AM. Sunset: 9:03 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270708-1716@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270708T152000Z
 DTEND:20270708T192000Z
 SUMMARY:Good low tide: -1.1 ft at 10:16 AM (Newport (South Beach))
-DESCRIPTION:Score 71/100. Arrive by 9:16 AM. Low of -1.1 ft MLLW at 10:16 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 71/100. Low of -1.1 ft MLLW at 10:16 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 240 minutes. Sunrise: 5:39 AM. Sunset: 9:02 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270716-1258@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270716T105500Z
 DTEND:20270716T151000Z
 SUMMARY:Good low tide: -0.7 ft at 5:58 AM (Newport (South Beach))
-DESCRIPTION:Score 63/100. Arrive by 4:58 AM. Low of -0.7 ft MLLW at 5:58 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 63/100. Low of -0.7 ft MLLW at 5:58 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 144 minutes. Sunrise: 5:46 AM. Sunset: 8:57 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270717-1337@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270717T113500Z
 DTEND:20270717T155000Z
 SUMMARY:Great low tide: -0.8 ft at 6:37 AM (Newport (South Beach))
-DESCRIPTION:Score 77/100. Arrive by 5:37 AM. Low of -0.8 ft MLLW at 6:37 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 77/100. Low of -0.8 ft MLLW at 6:37 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 183 minutes. Sunrise: 5:47 AM. Sunset: 8:57 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270718-1413@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270718T121000Z
 DTEND:20270718T162500Z
 SUMMARY:Great low tide: -0.9 ft at 7:13 AM (Newport (South Beach))
-DESCRIPTION:Score 78/100. Arrive by 6:13 AM. Low of -0.9 ft MLLW at 7:13 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 78/100. Low of -0.9 ft MLLW at 7:13 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 217 minutes. Sunrise: 5:47 AM. Sunset: 8:56 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270719-1445@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270719T124500Z
 DTEND:20270719T170000Z
 SUMMARY:Good low tide: -0.9 ft at 7:45 AM (Newport (South Beach))
-DESCRIPTION:Score 69/100. Arrive by 6:45 AM. Low of -0.9 ft MLLW at 7:45 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 69/100. Low of -0.9 ft MLLW at 7:45 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 251 minutes. Sunrise: 5:48 AM. Sunset: 8:55 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270720-1515@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270720T132000Z
 DTEND:20270720T172500Z
 SUMMARY:Good low tide: -0.8 ft at 8:15 AM (Newport (South Beach))
-DESCRIPTION:Score 67/100. Arrive by 7:15 AM. Low of -0.8 ft MLLW at 8:15 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 67/100. Low of -0.8 ft MLLW at 8:15 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 5:49 AM. Sunset: 8:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270721-1545@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270721T135500Z
 DTEND:20270721T174500Z
 SUMMARY:Good low tide: -0.6 ft at 8:45 AM (Newport (South Beach))
-DESCRIPTION:Score 62/100. Arrive by 7:45 AM. Low of -0.6 ft MLLW at 8:45 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 62/100. Low of -0.6 ft MLLW at 8:45 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 230 minutes. Sunrise: 5:50 AM. Sunset: 8:53 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270731-1224@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270731T101000Z
 DTEND:20270731T145500Z
 SUMMARY:Great low tide: -1.5 ft at 5:24 AM (Newport (South Beach))
-DESCRIPTION:Score 79/100. Arrive by 4:24 AM. Low of -1.5 ft MLLW at 5:24 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 79/100. Low of -1.5 ft MLLW at 5:24 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 113 minutes. Sunrise: 6:01 AM. Sunset: 8:42 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270801-1313@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270801T105000Z
 DTEND:20270801T155000Z
 SUMMARY:Exceptional low tide: -2.0 ft at 6:13 AM (Newport (South Beach))
-DESCRIPTION:Score 98/100. Arrive by 5:13 AM. Low of -2.0 ft MLLW at 6:13 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 98/100. Low of -2.0 ft MLLW at 6:13 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 167 minutes. Sunrise: 6:02 AM. Sunset: 8:41 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270802-1359@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270802T114000Z
 DTEND:20270802T163500Z
 SUMMARY:Exceptional low tide: -2.3 ft at 6:59 AM (Newport (South Beach))
-DESCRIPTION:Score 90/100. Arrive by 5:59 AM. Low of -2.3 ft MLLW at 6:59 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 90/100. Low of -2.3 ft MLLW at 6:59 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 211 minutes. Sunrise: 6:03 AM. Sunset: 8:40 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270803-1442@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270803T122500Z
 DTEND:20270803T171000Z
 SUMMARY:Exceptional low tide: -2.2 ft at 7:42 AM (Newport (South Beach))
-DESCRIPTION:Score 90/100. Arrive by 6:42 AM. Low of -2.2 ft MLLW at 7:42 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 90/100. Low of -2.2 ft MLLW at 7:42 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 245 minutes. Sunrise: 6:04 AM. Sunset: 8:39 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270804-1523@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270804T131500Z
 DTEND:20270804T174000Z
 SUMMARY:Great low tide: -1.8 ft at 8:23 AM (Newport (South Beach))
-DESCRIPTION:Score 87/100. Arrive by 7:23 AM. Low of -1.8 ft MLLW at 8:23 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 87/100. Low of -1.8 ft MLLW at 8:23 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 265 minutes. Sunrise: 6:06 AM. Sunset: 8:37 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270805-1603@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270805T141000Z
 DTEND:20270805T180500Z
 SUMMARY:Good low tide: -1.1 ft at 9:03 AM (Newport (South Beach))
-DESCRIPTION:Score 73/100. Arrive by 8:03 AM. Low of -1.1 ft MLLW at 9:03 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 73/100. Low of -1.1 ft MLLW at 9:03 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 235 minutes. Sunrise: 6:07 AM. Sunset: 8:36 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270829-1202@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270829T095500Z
 DTEND:20270829T142000Z
 SUMMARY:Good low tide: -1.1 ft at 5:02 AM (Newport (South Beach))
-DESCRIPTION:Score 60/100. Arrive by 4:02 AM. Low of -1.1 ft MLLW at 5:02 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 60/100. Low of -1.1 ft MLLW at 5:02 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 45 minutes. Sunrise: 6:35 AM. Sunset: 7:58 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270830-1250@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270830T104500Z
 DTEND:20270830T151000Z
 SUMMARY:Good low tide: -1.4 ft at 5:50 AM (Newport (South Beach))
-DESCRIPTION:Score 65/100. Arrive by 4:50 AM. Low of -1.4 ft MLLW at 5:50 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 65/100. Low of -1.4 ft MLLW at 5:50 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 94 minutes. Sunrise: 6:36 AM. Sunset: 7:56 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270831-1333@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270831T113000Z
 DTEND:20270831T154500Z
 SUMMARY:Good low tide: -1.5 ft at 6:33 AM (Newport (South Beach))
-DESCRIPTION:Score 71/100. Arrive by 5:33 AM. Low of -1.5 ft MLLW at 6:33 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 71/100. Low of -1.5 ft MLLW at 6:33 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 128 minutes. Sunrise: 6:37 AM. Sunset: 7:54 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270901-1414@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270901T122000Z
 DTEND:20270901T161500Z
 SUMMARY:Good low tide: -1.2 ft at 7:14 AM (Newport (South Beach))
-DESCRIPTION:Score 68/100. Arrive by 6:14 AM. Low of -1.2 ft MLLW at 7:14 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 68/100. Low of -1.2 ft MLLW at 7:14 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 156 minutes. Sunrise: 6:38 AM. Sunset: 7:52 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20270902-1453@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20270902T131500Z
 DTEND:20270902T163500Z
 SUMMARY:Good low tide: -0.6 ft at 7:53 AM (Newport (South Beach))
-DESCRIPTION:Score 60/100. Arrive by 6:53 AM. Low of -0.6 ft MLLW at 7:53 AM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 60/100. Low of -0.6 ft MLLW at 7:53 AM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 175 minutes. Sunrise: 6:39 AM. Sunset: 7:51 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newport-or-20271029-0203@tidewindow
-DTSTAMP:20261222T064905Z
+DTSTAMP:20261223T060930Z
 DTSTART:20271030T000000Z
 DTEND:20271030T041500Z
 SUMMARY:Good low tide: -1.4 ft at 7:03 PM (Newport (South Beach))
-DESCRIPTION:Score 60/100. Arrive by 6:03 PM. Low of -1.4 ft MLLW at 7:03 PM. Computed from NOAA station 9435380 predictions. Predictions are not observations — check conditions. https://thetidewindow.com/beaches/or/newport-or/
+DESCRIPTION:Score 60/100. Low of -1.4 ft MLLW at 7:03 PM. This event spans the predicted tide interval\, not daylight or access hours. Daylight overlap: 69 minutes. Sunrise: 7:49 AM. Sunset: 6:09 PM. Scores do not assess waves\, coastal hazards or opening hours. Computed from NOAA station 9435380 predictions. Predictions are not observations. https://thetidewindow.com/beaches/or/newport-or/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tide window opens soon
+DESCRIPTION:Predicted tide interval begins soon
 TRIGGER:-PT45M
 END:VALARM
 END:VEVENT

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-22",
+ "generated_on": "2026-12-23",
  "source": "NOAA CO-OPS station 9442396 (La Push, Quillayute River) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-push-wa",
@@ -64,6 +64,18 @@
    "weekend_or_holiday": false
   },
   {
+   "date": "2027-02-20",
+   "weekday": "Sat",
+   "low_ft": -1.251,
+   "low_time_local": "6:13 PM",
+   "window_local": "4:20 PM–8:10 PM",
+   "arrive_by_local": "5:13 PM",
+   "daylight_min": 89,
+   "score": 63,
+   "band": "Good",
+   "weekend_or_holiday": true
+  },
+  {
    "date": "2027-01-20",
    "weekday": "Wed",
    "low_ft": -1.363,
@@ -84,18 +96,6 @@
    "arrive_by_local": "5:03 PM",
    "daylight_min": 39,
    "score": 59,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tue",
-   "low_ft": -1.447,
-   "low_time_local": "5:15 PM",
-   "window_local": "3:10 PM–7:25 PM",
-   "arrive_by_local": "4:15 PM",
-   "daylight_min": 79,
-   "score": 55,
    "band": "Fair",
    "weekend_or_holiday": false
   },
@@ -377,18 +377,6 @@
    "arrive_by_local": "5:03 PM",
    "daylight_min": 39,
    "score": 59,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tue",
-   "low_ft": -1.447,
-   "low_time_local": "5:15 PM",
-   "window_local": "3:10 PM–7:25 PM",
-   "arrive_by_local": "4:15 PM",
-   "daylight_min": 79,
-   "score": 55,
    "band": "Fair",
    "weekend_or_holiday": false
   }
@@ -1947,20 +1935,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-22",
-   "weekday": "Tue",
-   "low_ft": -1.447,
-   "low_time_local": "5:15 PM",
-   "window_local": "3:10 PM–7:25 PM",
-   "arrive_by_local": "4:15 PM",
-   "daylight_min": 79,
-   "score": 55,
-   "band": "Fair",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 243,
-   "min_to_sun_edge": -46
-  },
-  {
    "date": "2027-01-03",
    "weekday": "Sun",
    "low_ft": 0.61,
@@ -2029,6 +2003,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 241,
    "min_to_sun_edge": -3
+  },
+  {
+   "date": "2027-01-21",
+   "weekday": "Thu",
+   "low_ft": -1.821,
+   "low_time_local": "5:50 PM",
+   "window_local": "3:40 PM–8:05 PM",
+   "arrive_by_local": "4:50 PM",
+   "daylight_min": 82,
+   "score": 63,
+   "band": "Good",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 249,
+   "min_to_sun_edge": -48
   }
  ],
  "species_last60d_5km": []

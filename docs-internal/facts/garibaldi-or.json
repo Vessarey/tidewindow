@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-22",
+ "generated_on": "2026-12-23",
  "source": "NOAA CO-OPS station 9437540 (Garibaldi) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "garibaldi-or",
@@ -27,6 +27,18 @@
    "score": 61,
    "band": "Good",
    "weekend_or_holiday": false
+  },
+  {
+   "date": "2027-02-20",
+   "weekday": "Sat",
+   "low_ft": -1.181,
+   "low_time_local": "6:21 PM",
+   "window_local": "4:35 PM–8:20 PM",
+   "arrive_by_local": "5:21 PM",
+   "daylight_min": 75,
+   "score": 59,
+   "band": "Fair",
+   "weekend_or_holiday": true
   },
   {
    "date": "2027-02-18",
@@ -61,18 +73,6 @@
    "arrive_by_local": "4:10 PM",
    "daylight_min": 105,
    "score": 55,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tue",
-   "low_ft": -1.353,
-   "low_time_local": "5:26 PM",
-   "window_local": "3:30 PM–7:40 PM",
-   "arrive_by_local": "4:26 PM",
-   "daylight_min": 65,
-   "score": 51,
    "band": "Fair",
    "weekend_or_holiday": false
   },
@@ -368,20 +368,7 @@
    "weekend_or_holiday": true
   }
  ],
- "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tue",
-   "low_ft": -1.353,
-   "low_time_local": "5:26 PM",
-   "window_local": "3:30 PM–7:40 PM",
-   "arrive_by_local": "4:26 PM",
-   "daylight_min": 65,
-   "score": 51,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  }
- ],
+ "deepest_2026_daylight_lows_remaining_top8": [],
  "king_season_oct26_mar27_lowest5_daylight": [
   {
    "date": "2027-01-21",
@@ -1936,20 +1923,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-22",
-   "weekday": "Tue",
-   "low_ft": -1.353,
-   "low_time_local": "5:26 PM",
-   "window_local": "3:30 PM–7:40 PM",
-   "arrive_by_local": "4:26 PM",
-   "daylight_min": 65,
-   "score": 51,
-   "band": "Fair",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 245,
-   "min_to_sun_edge": -51
-  },
-  {
    "date": "2027-01-03",
    "weekday": "Sun",
    "low_ft": 0.592,
@@ -2018,6 +1991,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 243,
    "min_to_sun_edge": -5
+  },
+  {
+   "date": "2027-01-21",
+   "weekday": "Thu",
+   "low_ft": -1.659,
+   "low_time_local": "5:59 PM",
+   "window_local": "4:00 PM–8:15 PM",
+   "arrive_by_local": "4:59 PM",
+   "daylight_min": 67,
+   "score": 57,
+   "band": "Fair",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 251,
+   "min_to_sun_edge": -52
   }
  ],
  "species_last60d_5km": [
