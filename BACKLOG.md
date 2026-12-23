@@ -5,13 +5,14 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
-- [ ] **Dependency audit follow-up after Dec 22 Next patch.** Next and its
-      lint package are now 16.5.2 (source `3a2eea0`, verified production).
-      `npm audit --omit=dev` still reports the pre-existing DOMPurify 3.4.17
-      high finding via PostHog 1.422.5 and semver 7.8.5 moderate finding via
-      direct Sharp 0.35.5. Assess compatible upstream/transitive patches in
-      a separate isolated change; do not infer deployed exploitability from
-      package presence. Preserve the newsletter delivery hold.
+- [x] **Dependency audit follow-up after Dec 22 Next patch — done 2026-12-23.**
+      Lockfile-only commit `a7d934b`: dompurify 3.4.17 → 3.5.2 (via posthog-js)
+      and semver 7.8.5 → 7.8.6 / 6.3.1 → 6.3.2 (via sharp and dev chains),
+      both in-range transitive bumps; `npm audit fix`'s broader dev-chain churn
+      was rejected in favor of `npm update dompurify semver`. Clean locked
+      install, build + verify-output and 132 tests pass; `npm audit --omit=dev`
+      now reports zero findings. No direct dependency, config or source change;
+      newsletter hold untouched.
 
 - [ ] **Dec 24 newsletter — enforced delivery hold remains.** Dec 22
       follow-up corrects the HTML/plain interval/daylight/sunset/access copy,
@@ -26,13 +27,15 @@ with the date; add discoveries at the appropriate tier.
       authorized source change after template/actual-issue and all existing
       live/consent/suppression/adverse-event gates pass. See the runbook.
 
-- [ ] **First full scheduled refresh after Dec 22 recovery.** Verify a new
-      NOAA commit actually lands, its production deployment is current,
-      all calendar feeds retain the corrected interval/daylight wording,
-      and IndexNow now submits successfully. The key file serves HTTP 200;
-      the last full run skipped submissions during the outage. A later
-      skip-if-refreshed run does not complete this check. Do not dispatch
-      duplicate refreshes when the day's commit has already landed.
+- [x] **First full scheduled refresh after Dec 22 recovery — verified
+      2026-12-23.** The 06:08 UTC run (`51262766114`, 3m56s) was a full
+      refresh: pipeline + tests green, commit `074e506` landed on main,
+      and the run log shows `IndexNow: submitted 165 URLs — HTTP 200`.
+      Production serves the new data (station JSON `generatedAt`
+      1798006170891 identical committed vs live) and the live ICS retains
+      the corrected interval/daylight/access wording. PostHog production
+      event receipt also confirmed post-restoration (35 pageviews Dec 22,
+      16 by 13Z Dec 23, host-filtered). Later slots skipped correctly.
 
 - [x] **Dec 10 hosting incident — production restored Dec 22.**
       **Dec 22 recovery verified, 22:44Z:** source `c05545a`, Production

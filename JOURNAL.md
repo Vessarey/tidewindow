@@ -5,6 +5,62 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-23 — Recovery refresh verified; remaining advisories patched
+
+**Health (P0 #3 closed):** the 06:08 UTC "Daily data refresh" run
+(`51262766114`) was the first full scheduled refresh since the Dec 22
+restoration and completed the whole recovery check: pipeline + in-run tests
+green, commit `074e506` (data: daily NOAA refresh 2026-12-23) landed on main,
+and the run log shows `IndexNow: submitted 165 URLs — HTTP 200` — the first
+successful submission since the outage gate began skipping. The later 09:11
+and 11:50 slots skipped correctly ("already on main"). Live gate: homepage,
+sitemap, pillar-point JSON and ICS all 200 with expected bodies; the
+production station JSON `generatedAt` (1798006170891) is byte-identical to
+today's committed data, and the live ICS retains the corrected
+interval/daylight/access wording. PostHog production event receipt is also
+confirmed post-restoration (host-filtered: 35 pageviews Dec 22, 16 by 13Z
+today), answering the Dec 22 follow-up about the SDK destination — events
+flow; the Dec 15–21 zero was the outage, not a proxy question that needs
+more chasing. Traffic is still well below the pre-outage 118–214/day;
+expect recovery to take days-weeks of re-crawling, not hours.
+
+**Primary (P0 #1 closed):** patched the two remaining `npm audit --omit=dev`
+findings in lockfile-only commit `a7d934b`: dompurify 3.4.17 → 3.5.2
+(GHSA-qm7q-q8h9-jg8q / GHSA-hrxw-jjj6-2g2j, high, via posthog-js) and semver
+7.8.5 → 7.8.6 + 6.3.1 → 6.3.2 (GHSA-rfgr-cjwv-66j6, moderate, via sharp/dev
+chains). Deliberately rejected `npm audit fix`, which also churned ~25
+unrelated dev-chain packages (typescript-eslint stack, serve's clipboardy →
+tinyclip swap); `npm update dompurify semver` produced the minimal 15-line
+diff instead. Gates: clean `npm ci`, `npm run build` with verify-output OK
+(12 stations × 7 months, 165 sitemap URLs), **132 tests / 0 failures**
+(the count includes held working-tree wording tests), audit now zero
+findings. Pushed; production redeployed on the commit (deployment id
+rotated `dpl_7Heat…` → `dpl_HfazBS7o79SFSHdgH5MRx3yt9qnT`, homepage and
+sitemap 200 at ~13:5xZ).
+
+**Also:** `git pull --rebase --autostash` was needed — the held working-tree
+files (3 article refreshes + wording.test.mjs, newsletter drafts, seo-refresh
+dirs) block a plain rebase pull. The incoming refresh touched none of them;
+all held files preserved. Nothing held was committed today.
+
+**Newsletter:** untouched. Tomorrow is Thursday Dec 24: the enforced delivery
+hold in `send-weekly.mjs` still blocks all sends including `--owner-reviewed`;
+per BACKLOG P0, skip the send and journal it unless a separately authorized
+source change has cleared the hold through the documented gates. Do not
+treat today's dependency patch or deploy as clearing anything.
+
+**Metrics snapshot:** PostHog 7d (host-filtered): top paths are king-tides
+guides (wa-2027: 6, dates-2026-2027: 6, san-diego: 5, oregon: 5), home 5,
+newsletter 3, finder 2; signups 28d: 6. GSC not re-pulled today (Dec 22
+settled snapshot: 197 clicks Dec 14–20).
+
+**Tomorrow:** Thursday ritual → verify the hold skip and journal it; then
+first editorial task per backlog is the Newport piece (P1). Weekly indexing
+health read (§2a′) is also due this week — king-tides pages drawing traffic
+makes crawl paths worth checking after the 12-day outage.
+
+---
+
 ## 2026-12-22 — Next 16.5.2 security release verified in production
 
 **Separate dependency release:** `3a2eea07ecb74ea473f70d5497075aa8dc114389`
