@@ -170,6 +170,26 @@ with the date; add discoveries at the appropriate tier.
       47976669101 built the San Diego city-guide route and submitted the
       full 165-URL sitemap (HTTP 200); independently verified in heartbeat.
 
+- [ ] **La Push guide date maintenance — expired Dec 23 framing.** The
+      article's FAQ and selected-table prose still present December 23
+      (−1.97 ft, score 59) as the highest-scoring *remaining* 2026 window;
+      it has passed, and (as at Newport) the remaining late-December lows
+      are after dark. Recompute what "remaining" means from la-push-wa
+      facts, move the passed calls to past tense, keep tables as history,
+      and re-check the Mora/Rialto closure notices at write time (the
+      Dec 23 fix is current but undated notices can change). One article,
+      one run.
+
+- [ ] **Acadia guide date maintenance — expired "as of November 23" lead.**
+      Lead and two FAQs still call December 23 (−1.38 ft at 3:48 PM,
+      score 58) the best-scoring remaining 2026 window "as of November 23";
+      that date and the whole November run have passed. Recompute the
+      remaining-period framing from bar-harbor-me facts (December 24's
+      −1.65 ft low is today — decide current-vs-past at write time),
+      keep the November 23–December 31 chart as history, and refresh the
+      Bar Island crossing caveats from the existing NPS sources. One
+      article, one run.
+
 - [ ] **San Diego city-guide date maintenance — Dec 27.** After December
       26, label December's lead and first FAQ as history and lead with the
       January run using current complete-range facts. Preserve all historic
@@ -1144,7 +1164,24 @@ high-water answer; no competing city URL or speculative title experiment.
 Small query totals do not predict a traffic gain. Thursday Dec 10's
 newsletter ritual remains first; Newport is the first editorial task after it.
 
-- [ ] **Newport / Yaquina Head — correct remaining-date and access claims.**
+- [x] **Newport / Yaquina Head — DONE 2026-12-24.** Refreshed
+      `yaquina-head-otter-rock-tide-pools-2026` against the Dec 24 fact
+      sheets: 2026 has zero remaining daylight-qualifying windows (the
+      deep Dec 24–26 lows, −2.12/−2.02/−1.61 ft, all arrive after dark),
+      so the lead/FAQ now point at the Jan 19–22 and Feb 17–20, 2027 runs
+      (new eight-row next-60d table with low-vs-daylight calls; Feb 19
+      −1.25 ft, score 68, is the strongest). October selection table kept
+      as history with its computed date. BLM hours re-fetched at write
+      time and CHANGED since October: now "8:00 am to Sunset – 7
+      days/week" (fixed 6/7 PM closings gone), Christmas closure noted.
+      Parks page re-fetched: restroom advisory gone, parking advisory
+      retained; "sunset is the only constraint at Otter Rock" claim
+      removed per this item. Species section recomputed (leopard dorid
+      103 now leads). King-tide section: Dec 23 past tense, Jan 22
+      high/low double feature (10.39 ft 11:34 AM + −1.89 ft 6:24 PM),
+      Dec 24 season-max high 10.58 ft. Original item follows.
+
+      **Newport / Yaquina Head — correct remaining-date and access claims.**
       Target existing `yaquina-head-otter-rock-tide-pools-2026`.
       Queries: `king tides newport oregon 2026` **0 clicks / 18 impressions /
       position 7.83**; `newport king tides 2026` **0 / 7 / 5.57**;

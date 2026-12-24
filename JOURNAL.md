@@ -5,6 +5,69 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-24 — Thursday hold skip verified; Newport guide rolled to 2027
+
+**Health:** today's refresh landed before session start (`bf1459d`, run
+51524872107 at 06:15Z, full 4m02s refresh; the 09:28 and 11:57 slots
+completed as skips). Live gate: homepage, sitemap, pillar-point JSON and
+ICS all 200 with expected bodies. No open GitHub issues. Held
+working-tree files block a plain rebase again — pulled with
+`--autostash`, all held files preserved, none committed.
+
+**Thursday ritual (newsletter):** the enforced accuracy hold was verified
+live: `send-weekly.mjs --send --owner-reviewed` exits 1 with "NEWSLETTER
+ACCURACY HOLD: delivery is disabled" before touching data, credentials or
+network, exactly as the Dec 22 guard promises; the presentation test
+suite covering the hold also passes in today's build. Read-only Resend
+check: still 19 broadcasts, newest Dec 10, nothing queued. This week's
+send is therefore skipped per BACKLOG P0; clearing the hold still
+requires the separate authorized source change through the documented
+gates. No audience, suppression or broadcast mutation.
+
+**Primary (P1 Newport):** refreshed
+`yaquina-head-otter-rock-tide-pools-2026` from the Dec 24 fact sheets.
+The whole October selection table had passed, and the fact sheets show
+zero daylight-qualifying windows left in 2026 — the deep Dec 24–26
+evening lows (−2.12, −2.02, −1.61 ft) all miss the 30-minute daylight
+threshold. New lead/FAQ and an eight-row next-60d table (Jan 19–22 and
+Feb 17–20, 2027) with explicit low-vs-daylight calls: Jan 19–20 lows in
+daylight (Jan 20 barely, flagged as inside rounding), Jan 21–22 after
+dark, Feb 19 (−1.25 ft, 5:20 PM, score 68) the strongest window ahead.
+Depth display follows toFixed(2) of committed values (−1.255 → −1.25),
+matching data rather than mental rounding. October table kept as history
+with its computed date; prose moved to past tense (Dec 21 played out as
+the autumn's only before-dark low). Source re-fetches at write time: BLM
+hours CHANGED since October — now "8:00 am to Sunset – 7 days/week"
+(fixed closings gone; Christmas Day closure is tomorrow and is noted);
+parks page no longer lists the restroom advisory (dropped) but retains
+the parking/private-property advisory; marine reserve quotes unchanged.
+Removed the "constraint at Otter Rock is sunset alone" claim per the
+backlog item. Species recomputed (Northern Leopard Dorid 103 now leads
+Horned Nudibranch 95). King-tide section: Jan 22 is a high/low double
+feature (10.39 ft at 11:34 AM; −1.89 ft at 6:24 PM), and today's
+11:39 AM 10.58 ft high is the Oct–Mar season max. All table and prose
+numbers machine-checked against the fact sheets (two scripted passes,
+zero failures). Build + verify-output green (165 URLs), all suites pass.
+
+**Metrics snapshot:** PostHog (host-filtered, UTC): Dec 22 35 pv / Dec 23
+117 pv / Dec 24 21 pv by ~13Z — recovery toward the 118–214 pre-outage
+band is underway. Top paths since Dec 22: national king-tides 22,
+San Diego 21, WA 17, OR 14, home 9; the Newport 2026-11 month page took
+8, supporting today's choice. Signups 28d: 5. GSC not re-pulled (Dec 23
+read stands).
+
+**Discoveries:** La Push and Acadia guides still frame the passed Dec 23
+as the best *remaining* 2026 window — added two dated maintenance items
+to P0; each is a one-run recompute, not a side-fix. Weekly §2a′ indexing
+read is due this week and crawl recovery outranks conversion.
+
+**Tomorrow:** Christmas Day — expect the refresh cron only; if operating,
+the La Push expired-framing item is first, then Acadia, ahead of the
+Dec 27 San Diego and national/OR/WA date gates. Newsletter hold
+unchanged; next Thursday slot Dec 31 stays subject to the same gates.
+
+---
+
 ## 2026-12-23 — Heartbeat: current Mora pedestrian closure; recovery checks
 
 **Primary action:** source `00f14a9` updates five existing Mora/Rialto notices,
