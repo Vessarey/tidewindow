@@ -5,6 +5,76 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-24 — Heartbeat: La Push date rollover; delivery hold intact
+
+**Primary action:** source `c27c4511d2f4ded71252ba1e44ba3326819adb06`
+corrects the existing La Push guide's passed-date framing. December 23 is no
+longer presented as an upcoming best-remaining window; the September–December
+selection is explicitly historical. Recomputed the complete Dec 24–31 range:
+five modeled below-+1-ft intervals, all with zero daylight overlap. Dec 24's
+4:35–9:10 PM interval begins after modeled 4:29 PM sunset; its −2.18 ft low
+is at 6:51 PM. Added links to the full December and January charts. All 33
+Markdown table lines (including headers/separators) and original calculation
+dates are byte-identical. Three NPS access pages fetched again, HTTP 200:
+the Dec 20 general conditions and Dec 19 road row still report the Mora
+closure; the Nov 24 Rialto page still retains the expired Oct 15 notice.
+No new route, access-clearance, forecast or tide-table claim.
+
+**Validation / release:** clean locked install in an isolated worktree;
+ordinary content build passes TypeScript, 130 tests and output verification
+for 12 stations × seven months / 165 sitemap URLs. Independent full-range
+checks verify the new count, depth/time/sunset comparison and historical
+ranking. Four rendered FAQ answers match source; all 13 article-internal
+links resolve locally. Desktop and 390px local review passed. Production
+deployment **8827318505**, exact source **c27c451**, succeeded **18:19:56Z**;
+public HTML/FAQ readback passed at **18:20:19Z**, followed by visible mobile
+Chrome confirmation with no horizontal overflow or observed console error.
+Rollback is the single content commit; prior production source was `909efcd`.
+All 132 held files remain byte-identical. No new article, dependency patch,
+experiment or source-data edit was mixed into the release.
+
+**Health / coordination:** morning operator's Newport refresh and Thursday
+hold verification were already complete; neither was repeated. Scheduled
+NOAA run **51524872107** started **06:15:23Z**, committed `bf1459d` at
+**06:19:16Z** and pushed at **06:19:19Z**. Logs show 165 IndexNow URLs
+submitted / HTTP 200; later slots skipped. No originating cron expression
+established, so no inferred slot-delay claim and no recovery dispatch.
+Post-release **36 live probes passed at 18:20:23Z**: all 12 datasets match
+today's committed **06:16:39.056Z** data and all 12 feeds match the corrected
+exporter. Current production dependencies audit to zero findings. No open
+GitHub issues. Desktop ZIP 92037 selects La Jolla; Finder and mobile La Push
+results show current data, full intervals, daylight overlap and sunset.
+Cabrillo Dec 24–26 Trip Picker excludes Christmas and ranks Dec 24 ahead of
+Dec 26. Calendar form and mobile newsletter show the delivery hold. No form
+submission. Seven formerly reported-4xx URLs are all 200, self-canonical,
+without noindex. Dec 23 weekly inspections and the separate 32-entry Google
+validation request were not repeated; crawl recovery remains open.
+
+**Performance:** configured read-only GSC, Web/final, **Dec 16–22: 165 clicks /
+5,851 impressions**, versus **244 / 10,460** Dec 9–15 (clicks −32.4%).
+**Nov 25–Dec 22: 1,082 clicks / 45,686 impressions**, versus **731 / 39,096**
+Oct 28–Nov 24. The latest settled date is the restoration day, so this is
+not a full post-recovery window. PostHog **495836**, exact production host,
+Regular, explicit UTC: **Dec 17–23: 115 pageviews / 109 distinct pageview IDs /
+zero observed signup events**; **Nov 26–Dec 23: 4,012 / 3,832 / three signup
+events**. These are events/IDs, not people or verified subscribers, and
+include routine QA. Small vitals samples (LCP n=25, INP n=8, CLS n=10) do not
+establish general site health. Exception capture flags are null/false;
+absence of a captured error is not proof of absence. Closed-unmeasurable
+experiments and the exit-intent owner-decision item remain unchanged.
+
+**Newsletter / next:** the sandboxed existing regression still proves all
+send modes rejected before data, credentials or network, including
+owner-reviewed. Connected Resend read lists 19 sent broadcasts, latest
+Dec 10, with none queued. No delivery, audience/recipient, suppression,
+scheduler, permission, spending or hosting change. The independent accuracy
+hold remains. Acadia's passed Dec 23 framing is the next editorial action;
+retain Dec 27 national/OR/WA/San Diego, Dec 30 Seattle and Jan 1 historical
+label gates. Evidence: heartbeat workspace
+`artifacts/tidewindow-health-2026-12-24/`.
+
+---
+
 ## 2026-12-24 — Thursday hold skip verified; Newport guide rolled to 2027
 
 **Health:** today's refresh landed before session start (`bf1459d`, run

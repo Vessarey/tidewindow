@@ -310,13 +310,24 @@ with the date; add discoveries at the appropriate tier.
       preserved. Today's unaided NOAA refresh is independently confirmed;
       Nov 30 indexing and Dec 1 staged-rollout gates remain next.
 
-- [ ] **Dec 24 — La Push / Acadia dated-lead maintenance.** Both guides
-      still name Dec 23 as the best remaining 2026 daylight-overlap window.
-      On the first run after that date, label the passed comparison as
-      historical and recompute any remaining/next-window claim over the
-      complete current range. Preserve tables, source dates, daylight
-      distinctions and the current Mora pedestrian-closure notice. Check
-      other November/December examples in these leads for passed-date framing.
+- [x] **Dec 24 — La Push dated-lead maintenance complete.** `c27c451`
+      labels the September–December selection as history and removes the
+      passed Dec 23 remaining-window claim. Complete Dec 24–31 data show
+      five modeled intervals, all with zero daylight overlap; Dec 24's
+      4:35 PM interval start is after modeled 4:29 PM sunset. All 33
+      Markdown table lines and their computation dates are unchanged.
+      NPS closure pages rechecked Dec 24; no reopening or route-clearance
+      claim. December/January full-chart links resolve. Isolated build:
+      130 tests, 165 URLs. Production deployment 8827318505 and mobile
+      article verified; all 132 held files preserved. See heartbeat journal.
+
+- [ ] **Acadia dated-lead maintenance — next editorial action.** The guide
+      still names Dec 23 as the best remaining 2026 daylight-overlap window.
+      Label the passed comparison as historical and recompute any
+      remaining/next-window claim over the complete current range. Preserve
+      tables, computation dates and daylight/access distinctions; verify
+      current official access sources at write time. Check other passed
+      November/December examples without changing the historical data.
 
 - [ ] **Dec 27 — roll national and OR/WA king-tide leads to January.**
       Both hub features expire `2026-12-26`; both guides now lead with
