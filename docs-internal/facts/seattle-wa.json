@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-23",
+ "generated_on": "2026-12-24",
  "source": "NOAA CO-OPS station 9447130 (Seattle) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "seattle-wa",
@@ -1915,21 +1915,41 @@
   {
    "commonName": "Monterey Dorid",
    "scientificName": "Doris montereyensis",
-   "count": 2
+   "count": 4
   },
   {
-   "commonName": "Horned Nudibranch",
-   "scientificName": "Hermissenda crassicornis",
-   "count": 2
+   "commonName": "Festive Tritonid",
+   "scientificName": "Tritonia festiva",
+   "count": 3
   },
   {
-   "commonName": null,
-   "scientificName": "Coryphella longicaudata",
+   "commonName": "East Pacific Red Octopus",
+   "scientificName": "Octopus rubescens",
    "count": 2
   },
   {
    "commonName": "Barnacle-eating Dorid",
    "scientificName": "Onchidoris bilamellata",
+   "count": 2
+  },
+  {
+   "commonName": "Northern Leopard Dorid",
+   "scientificName": "Diaulula odonoghuei",
+   "count": 2
+  },
+  {
+   "commonName": null,
+   "scientificName": "Aeolidia",
+   "count": 1
+  },
+  {
+   "commonName": "Nanaimo Dorid",
+   "scientificName": "Acanthodoris nanaimoensis",
+   "count": 1
+  },
+  {
+   "commonName": "Heath's Dorid",
+   "scientificName": "Geitodoris heathi",
    "count": 1
   },
   {
@@ -1940,21 +1960,6 @@
   {
    "commonName": "Fingered Limpet",
    "scientificName": "Lottia digitalis",
-   "count": 1
-  },
-  {
-   "commonName": "Opalescent Inshore Squid",
-   "scientificName": "Doryteuthis opalescens",
-   "count": 1
-  },
-  {
-   "commonName": "Boreal limpet",
-   "scientificName": "Lottia paradigitalis",
-   "count": 1
-  },
-  {
-   "commonName": "Northern Leopard Dorid",
-   "scientificName": "Diaulula odonoghuei",
    "count": 1
   }
  ]

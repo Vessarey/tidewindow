@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-23",
+ "generated_on": "2026-12-24",
  "source": "NOAA CO-OPS station 9442396 (La Push, Quillayute River) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-push-wa",
@@ -88,18 +88,6 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-23",
-   "weekday": "Wed",
-   "low_ft": -1.972,
-   "low_time_local": "6:03 PM",
-   "window_local": "3:50 PM–8:25 PM",
-   "arrive_by_local": "5:03 PM",
-   "daylight_min": 39,
-   "score": 59,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2027-01-19",
    "weekday": "Tue",
    "low_ft": -0.659,
@@ -107,6 +95,18 @@
    "window_local": "2:20 PM–6:10 PM",
    "arrive_by_local": "3:11 PM",
    "daylight_min": 159,
+   "score": 53,
+   "band": "Fair",
+   "weekend_or_holiday": false
+  },
+  {
+   "date": "2027-02-17",
+   "weekday": "Wed",
+   "low_ft": -0.496,
+   "low_time_local": "3:55 PM",
+   "window_local": "2:05 PM–5:45 PM",
+   "arrive_by_local": "2:55 PM",
+   "daylight_min": 219,
    "score": 53,
    "band": "Fair",
    "weekend_or_holiday": false
@@ -367,20 +367,7 @@
    "weekend_or_holiday": true
   }
  ],
- "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-23",
-   "weekday": "Wed",
-   "low_ft": -1.972,
-   "low_time_local": "6:03 PM",
-   "window_local": "3:50 PM–8:25 PM",
-   "arrive_by_local": "5:03 PM",
-   "daylight_min": 39,
-   "score": 59,
-   "band": "Fair",
-   "weekend_or_holiday": false
-  }
- ],
+ "deepest_2026_daylight_lows_remaining_top8": [],
  "king_season_oct26_mar27_lowest5_daylight": [
   {
    "date": "2026-12-23",

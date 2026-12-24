@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-23",
+ "generated_on": "2026-12-24",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -101,14 +101,14 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-23",
+   "date": "2027-01-20",
    "weekday": "Wed",
-   "low_ft": -1.808,
-   "low_time_local": "3:05 PM",
-   "window_local": "12:20 PM–6:05 PM",
-   "arrive_by_local": "2:05 PM",
-   "daylight_min": 268,
-   "score": 82,
+   "low_ft": -1.721,
+   "low_time_local": "2:11 PM",
+   "window_local": "11:25 AM–5:10 PM",
+   "arrive_by_local": "1:11 PM",
+   "daylight_min": 345,
+   "score": 80,
    "band": "Great",
    "weekend_or_holiday": false
   }
@@ -378,18 +378,6 @@
    "arrive_by_local": "2:50 PM",
    "daylight_min": 223,
    "score": 84,
-   "band": "Great",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Wed",
-   "low_ft": -1.808,
-   "low_time_local": "3:05 PM",
-   "window_local": "12:20 PM–6:05 PM",
-   "arrive_by_local": "2:05 PM",
-   "daylight_min": 268,
-   "score": 82,
    "band": "Great",
    "weekend_or_holiday": false
   },

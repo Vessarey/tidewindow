@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-23",
+ "generated_on": "2026-12-24",
  "source": "NOAA CO-OPS station 9432780 (Charleston) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "charleston-or",
@@ -65,18 +65,6 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-23",
-   "weekday": "Wed",
-   "low_ft": -1.897,
-   "low_time_local": "5:42 PM",
-   "window_local": "3:20 PM–8:15 PM",
-   "arrive_by_local": "4:42 PM",
-   "daylight_min": 86,
-   "score": 65,
-   "band": "Good",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2027-02-20",
    "weekday": "Sat",
    "low_ft": -1.053,
@@ -108,6 +96,18 @@
    "window_local": "4:10 PM–9:05 PM",
    "arrive_by_local": "5:30 PM",
    "daylight_min": 36,
+   "score": 59,
+   "band": "Fair",
+   "weekend_or_holiday": false
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "low_ft": -0.775,
+   "low_time_local": "3:49 PM",
+   "window_local": "1:45 PM–6:00 PM",
+   "arrive_by_local": "2:49 PM",
+   "daylight_min": 207,
    "score": 59,
    "band": "Fair",
    "weekend_or_holiday": false
@@ -379,18 +379,6 @@
    "daylight_min": 36,
    "score": 59,
    "band": "Fair",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Wed",
-   "low_ft": -1.897,
-   "low_time_local": "5:42 PM",
-   "window_local": "3:20 PM–8:15 PM",
-   "arrive_by_local": "4:42 PM",
-   "daylight_min": 86,
-   "score": 65,
-   "band": "Good",
    "weekend_or_holiday": false
   }
  ],
@@ -1948,20 +1936,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-23",
-   "weekday": "Wed",
-   "low_ft": -1.897,
-   "low_time_local": "5:42 PM",
-   "window_local": "3:20 PM–8:15 PM",
-   "arrive_by_local": "4:42 PM",
-   "daylight_min": 86,
-   "score": 65,
-   "band": "Good",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 247,
-   "min_to_sun_edge": -56
-  },
-  {
    "date": "2027-01-03",
    "weekday": "Sun",
    "low_ft": 0.328,
@@ -2030,6 +2004,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 252,
    "min_to_sun_edge": -76
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "low_ft": -0.775,
+   "low_time_local": "3:49 PM",
+   "window_local": "1:45 PM–6:00 PM",
+   "arrive_by_local": "2:49 PM",
+   "daylight_min": 207,
+   "score": 59,
+   "band": "Fair",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 227,
+   "min_to_sun_edge": 83
   }
  ],
  "species_last60d_5km": [
