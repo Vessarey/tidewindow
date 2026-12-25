@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-24",
+ "generated_on": "2026-12-25",
  "source": "NOAA CO-OPS station 9444900 (Port Townsend) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "port-townsend-wa",
@@ -1983,11 +1983,6 @@
   {
    "commonName": "White-lined Dirona",
    "scientificName": "Dirona albolineata",
-   "count": 1
-  },
-  {
-   "commonName": "Giant Pacific Octopus",
-   "scientificName": "Enteroctopus dofleini",
    "count": 1
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-24",
+ "generated_on": "2026-12-25",
  "source": "NOAA CO-OPS station 9431647 (Port Orford) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "port-orford-or",
@@ -89,18 +89,6 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -2.211,
-   "low_time_local": "6:14 PM",
-   "window_local": "3:40 PM–8:55 PM",
-   "arrive_by_local": "5:14 PM",
-   "daylight_min": 69,
-   "score": 65,
-   "band": "Good",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2027-01-23",
    "weekday": "Sat",
    "low_ft": -1.642,
@@ -111,6 +99,18 @@
    "score": 65,
    "band": "Good",
    "weekend_or_holiday": true
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "low_ft": -1.009,
+   "low_time_local": "3:35 PM",
+   "window_local": "1:20 PM–6:00 PM",
+   "arrive_by_local": "2:35 PM",
+   "daylight_min": 234,
+   "score": 63,
+   "band": "Good",
+   "weekend_or_holiday": false
   }
  ],
  "months_2026": {
@@ -368,20 +368,7 @@
    "weekend_or_holiday": false
   }
  ],
- "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -2.211,
-   "low_time_local": "6:14 PM",
-   "window_local": "3:40 PM–8:55 PM",
-   "arrive_by_local": "5:14 PM",
-   "daylight_min": 69,
-   "score": 65,
-   "band": "Good",
-   "weekend_or_holiday": false
-  }
- ],
+ "deepest_2026_daylight_lows_remaining_top8": [],
  "king_season_oct26_mar27_lowest5_daylight": [
   {
    "date": "2026-12-24",
@@ -1936,20 +1923,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -2.211,
-   "low_time_local": "6:14 PM",
-   "window_local": "3:40 PM–8:55 PM",
-   "arrive_by_local": "5:14 PM",
-   "daylight_min": 69,
-   "score": 65,
-   "band": "Good",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 252,
-   "min_to_sun_edge": -85
-  },
-  {
    "date": "2027-01-03",
    "weekday": "Sun",
    "low_ft": 0.089,
@@ -2018,6 +1991,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 249,
    "min_to_sun_edge": -59
+  },
+  {
+   "date": "2027-01-20",
+   "weekday": "Wed",
+   "low_ft": -1.566,
+   "low_time_local": "4:25 PM",
+   "window_local": "2:00 PM–7:00 PM",
+   "arrive_by_local": "3:25 PM",
+   "daylight_min": 196,
+   "score": 74,
+   "band": "Good",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 234,
+   "min_to_sun_edge": 51
   }
  ],
  "species_last60d_5km": [

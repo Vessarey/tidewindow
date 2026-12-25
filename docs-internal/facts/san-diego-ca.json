@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-24",
+ "generated_on": "2026-12-25",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -89,18 +89,6 @@
    "weekend_or_holiday": false
   },
   {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -1.878,
-   "low_time_local": "3:50 PM",
-   "window_local": "1:05 PM–6:50 PM",
-   "arrive_by_local": "2:50 PM",
-   "daylight_min": 223,
-   "score": 84,
-   "band": "Great",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2027-01-20",
    "weekday": "Wed",
    "low_ft": -1.721,
@@ -111,6 +99,18 @@
    "score": 80,
    "band": "Great",
    "weekend_or_holiday": false
+  },
+  {
+   "date": "2027-01-24",
+   "weekday": "Sun",
+   "low_ft": -1.209,
+   "low_time_local": "4:45 PM",
+   "window_local": "2:20 PM–7:15 PM",
+   "arrive_by_local": "3:45 PM",
+   "daylight_min": 174,
+   "score": 79,
+   "band": "Great",
+   "weekend_or_holiday": true
   }
  ],
  "months_2026": {
@@ -369,18 +369,6 @@
   }
  ],
  "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -1.878,
-   "low_time_local": "3:50 PM",
-   "window_local": "1:05 PM–6:50 PM",
-   "arrive_by_local": "2:50 PM",
-   "daylight_min": 223,
-   "score": 84,
-   "band": "Great",
-   "weekend_or_holiday": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fri",
@@ -1976,20 +1964,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -1.878,
-   "low_time_local": "3:50 PM",
-   "window_local": "1:05 PM–6:50 PM",
-   "arrive_by_local": "2:50 PM",
-   "daylight_min": 223,
-   "score": 84,
-   "band": "Great",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 234,
-   "min_to_sun_edge": 58
-  },
-  {
    "date": "2026-12-25",
    "weekday": "Fri",
    "low_ft": -1.707,
@@ -2058,6 +2032,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 235,
    "min_to_sun_edge": 60
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Sat",
+   "low_ft": -0.539,
+   "low_time_local": "4:27 PM",
+   "window_local": "2:10 PM–6:50 PM",
+   "arrive_by_local": "3:27 PM",
+   "daylight_min": 170,
+   "score": 65,
+   "band": "Good",
+   "weekend_or_holiday": true,
+   "sun_azimuth_at_low": 240,
+   "min_to_sun_edge": 33
   }
  ],
  "species_last60d_5km": [
@@ -2067,13 +2055,13 @@
    "count": 3
   },
   {
-   "commonName": "California Seahare",
-   "scientificName": "Aplysia californica",
-   "count": 2
-  },
-  {
    "commonName": "Giant Keyhole Limpet",
    "scientificName": "Megathura crenulata",
+   "count": 1
+  },
+  {
+   "commonName": "California Seahare",
+   "scientificName": "Aplysia californica",
    "count": 1
   },
   {
@@ -2092,23 +2080,23 @@
    "count": 1
   },
   {
+   "commonName": "Conspicuous Chiton",
+   "scientificName": "Stenoplax conspicua",
+   "count": 1
+  },
+  {
+   "commonName": "Volcano Keyhole Limpet",
+   "scientificName": "Fissurella volcano",
+   "count": 1
+  },
+  {
+   "commonName": "Angular Unicorn",
+   "scientificName": "Acanthinucella spirata",
+   "count": 1
+  },
+  {
    "commonName": "Pacific Calico Scallop",
    "scientificName": "Argopecten ventricosus",
-   "count": 1
-  },
-  {
-   "commonName": "File Limpet",
-   "scientificName": "Lottia limatula",
-   "count": 1
-  },
-  {
-   "commonName": "Pacific Oyster",
-   "scientificName": "Magallana gigas",
-   "count": 1
-  },
-  {
-   "commonName": "Bertsch's Aeolid",
-   "scientificName": "Edmundsella bertschi",
    "count": 1
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-24",
+ "generated_on": "2026-12-25",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -25,18 +25,6 @@
    "arrive_by_local": "3:51 PM",
    "daylight_min": 193,
    "score": 81,
-   "band": "Great",
-   "weekend_or_holiday": false
-  },
-  {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -1.904,
-   "low_time_local": "5:10 PM",
-   "window_local": "2:20 PM–8:25 PM",
-   "arrive_by_local": "4:10 PM",
-   "daylight_min": 157,
-   "score": 79,
    "band": "Great",
    "weekend_or_holiday": false
   },
@@ -111,6 +99,18 @@
    "score": 72,
    "band": "Good",
    "weekend_or_holiday": true
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "low_ft": -1.043,
+   "low_time_local": "2:33 PM",
+   "window_local": "11:55 AM–5:30 PM",
+   "arrive_by_local": "1:33 PM",
+   "daylight_min": 325,
+   "score": 66,
+   "band": "Good",
+   "weekend_or_holiday": false
   }
  ],
  "months_2026": {
@@ -369,18 +369,6 @@
   }
  ],
  "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -1.904,
-   "low_time_local": "5:10 PM",
-   "window_local": "2:20 PM–8:25 PM",
-   "arrive_by_local": "4:10 PM",
-   "daylight_min": 157,
-   "score": 79,
-   "band": "Great",
-   "weekend_or_holiday": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fri",
@@ -1964,20 +1952,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -1.904,
-   "low_time_local": "5:10 PM",
-   "window_local": "2:20 PM–8:25 PM",
-   "arrive_by_local": "4:10 PM",
-   "daylight_min": 157,
-   "score": 79,
-   "band": "Great",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 243,
-   "min_to_sun_edge": -13
-  },
-  {
    "date": "2026-12-25",
    "weekday": "Fri",
    "low_ft": -1.717,
@@ -2046,58 +2020,72 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 245,
    "min_to_sun_edge": -20
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Sat",
+   "low_ft": -0.361,
+   "low_time_local": "5:59 PM",
+   "window_local": "3:40 PM–8:25 PM",
+   "arrive_by_local": "4:59 PM",
+   "daylight_min": 90,
+   "score": 47,
+   "band": "Fair",
+   "weekend_or_holiday": true,
+   "sun_azimuth_at_low": 250,
+   "min_to_sun_edge": -49
   }
  ],
  "species_last60d_5km": [
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 293
+   "count": 321
   },
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 211
+   "count": 221
   },
   {
    "commonName": "Spotted Dorid",
    "scientificName": "Triopha maculata",
-   "count": 123
+   "count": 115
   },
   {
    "commonName": "Monterey Dorid",
    "scientificName": "Doris montereyensis",
-   "count": 98
-  },
-  {
-   "commonName": "Hilton's Aeolid",
-   "scientificName": "Phidiana hiltoni",
-   "count": 66
+   "count": 88
   },
   {
    "commonName": "Noble Dorid",
    "scientificName": "Peltodoris nobilis",
-   "count": 64
+   "count": 79
   },
   {
    "commonName": "San Diego Dorid",
    "scientificName": "Diaulula sandiegensis",
-   "count": 62
+   "count": 66
+  },
+  {
+   "commonName": "Hilton's Aeolid",
+   "scientificName": "Phidiana hiltoni",
+   "count": 63
   },
   {
    "commonName": "Opalescent Nudibranch",
    "scientificName": "Hermissenda opalescens",
-   "count": 59
+   "count": 50
   },
   {
    "commonName": "Mossy Chiton",
    "scientificName": "Mopalia muscosa",
-   "count": 36
+   "count": 35
   },
   {
    "commonName": "Olive's Aeolid",
    "scientificName": "Anteaeolidiella oliviae",
-   "count": 29
+   "count": 35
   }
  ]
 }

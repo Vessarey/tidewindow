@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-24",
+ "generated_on": "2026-12-25",
  "source": "NOAA CO-OPS station 9447130 (Seattle) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "seattle-wa",
@@ -1913,14 +1913,14 @@
  ],
  "species_last60d_5km": [
   {
+   "commonName": "Festive Tritonid",
+   "scientificName": "Tritonia festiva",
+   "count": 5
+  },
+  {
    "commonName": "Monterey Dorid",
    "scientificName": "Doris montereyensis",
    "count": 4
-  },
-  {
-   "commonName": "Festive Tritonid",
-   "scientificName": "Tritonia festiva",
-   "count": 3
   },
   {
    "commonName": "East Pacific Red Octopus",
@@ -1930,6 +1930,11 @@
   {
    "commonName": "Barnacle-eating Dorid",
    "scientificName": "Onchidoris bilamellata",
+   "count": 2
+  },
+  {
+   "commonName": "Heath's Dorid",
+   "scientificName": "Geitodoris heathi",
    "count": 2
   },
   {
@@ -1945,11 +1950,6 @@
   {
    "commonName": "Nanaimo Dorid",
    "scientificName": "Acanthodoris nanaimoensis",
-   "count": 1
-  },
-  {
-   "commonName": "Heath's Dorid",
-   "scientificName": "Geitodoris heathi",
    "count": 1
   },
   {

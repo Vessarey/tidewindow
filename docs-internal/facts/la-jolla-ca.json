@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-24",
+ "generated_on": "2026-12-25",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -53,18 +53,6 @@
    "weekend_or_holiday": true
   },
   {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -1.878,
-   "low_time_local": "3:47 PM",
-   "window_local": "12:55 PM–7:00 PM",
-   "arrive_by_local": "2:47 PM",
-   "daylight_min": 233,
-   "score": 84,
-   "band": "Great",
-   "weekend_or_holiday": false
-  },
-  {
    "date": "2027-01-21",
    "weekday": "Thu",
    "low_ft": -1.894,
@@ -111,6 +99,18 @@
    "score": 79,
    "band": "Great",
    "weekend_or_holiday": false
+  },
+  {
+   "date": "2027-01-24",
+   "weekday": "Sun",
+   "low_ft": -1.136,
+   "low_time_local": "4:41 PM",
+   "window_local": "2:15 PM–7:15 PM",
+   "arrive_by_local": "3:41 PM",
+   "daylight_min": 179,
+   "score": 79,
+   "band": "Great",
+   "weekend_or_holiday": true
   }
  ],
  "months_2026": {
@@ -369,18 +369,6 @@
   }
  ],
  "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -1.878,
-   "low_time_local": "3:47 PM",
-   "window_local": "12:55 PM–7:00 PM",
-   "arrive_by_local": "2:47 PM",
-   "daylight_min": 233,
-   "score": 84,
-   "band": "Great",
-   "weekend_or_holiday": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fri",
@@ -1976,20 +1964,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-24",
-   "weekday": "Thu",
-   "low_ft": -1.878,
-   "low_time_local": "3:47 PM",
-   "window_local": "12:55 PM–7:00 PM",
-   "arrive_by_local": "2:47 PM",
-   "daylight_min": 233,
-   "score": 84,
-   "band": "Great",
-   "weekend_or_holiday": false,
-   "sun_azimuth_at_low": 233,
-   "min_to_sun_edge": 61
-  },
-  {
    "date": "2026-12-25",
    "weekday": "Fri",
    "low_ft": -1.715,
@@ -2058,22 +2032,36 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 235,
    "min_to_sun_edge": 62
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Sat",
+   "low_ft": -0.567,
+   "low_time_local": "4:25 PM",
+   "window_local": "2:00 PM–7:00 PM",
+   "arrive_by_local": "3:25 PM",
+   "daylight_min": 180,
+   "score": 67,
+   "band": "Good",
+   "weekend_or_holiday": true,
+   "sun_azimuth_at_low": 239,
+   "min_to_sun_edge": 35
   }
  ],
  "species_last60d_5km": [
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 65
-  },
-  {
-   "commonName": "Yellow Umbrella Slug",
-   "scientificName": "Tylodina fungina",
-   "count": 30
+   "count": 62
   },
   {
    "commonName": "Hunchback Doris",
    "scientificName": "Atagema alba",
+   "count": 33
+  },
+  {
+   "commonName": "Spanish Shawl",
+   "scientificName": "Flabellinopsis iodinea",
    "count": 30
   },
   {
@@ -2082,18 +2070,18 @@
    "count": 30
   },
   {
-   "commonName": "Spanish Shawl",
-   "scientificName": "Flabellinopsis iodinea",
-   "count": 23
-  },
-  {
-   "commonName": "Owl Limpet",
-   "scientificName": "Lottia gigantea",
-   "count": 22
-  },
-  {
    "commonName": "Lesser Two-spot Octopus",
    "scientificName": "Octopus bimaculoides",
+   "count": 26
+  },
+  {
+   "commonName": "Yellow Umbrella Slug",
+   "scientificName": "Tylodina fungina",
+   "count": 25
+  },
+  {
+   "commonName": "Salt-and-pepper Doris",
+   "scientificName": "Aegires albopunctatus",
    "count": 22
   },
   {
@@ -2102,14 +2090,14 @@
    "count": 22
   },
   {
-   "commonName": "Salt-and-pepper Doris",
-   "scientificName": "Aegires albopunctatus",
+   "commonName": "Leopard Dorid",
+   "scientificName": "Jorunna pardus",
    "count": 20
   },
   {
-   "commonName": "Speckled Tegula",
-   "scientificName": "Tegula gallina",
-   "count": 17
+   "commonName": "Owl Limpet",
+   "scientificName": "Lottia gigantea",
+   "count": 20
   }
  ]
 }
