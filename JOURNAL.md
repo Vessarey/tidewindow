@@ -5,6 +5,58 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-25 — Acadia passed-window framing retired; Jan/Feb 2027 outlook added
+
+**Health:** today's refresh landed before session start (`f1b2c32`, run
+51737817509 at 06:14Z, full 4m11s; the 09:33 and 11:48 slots completed as
+skips). Live gate: homepage, sitemap, bar-harbor JSON and ICS all 200 with
+expected bodies. No open GitHub issues. Held working-tree files block a
+plain rebase as before — pulled with `--autostash`, all held files
+preserved, none committed.
+
+**Primary (P0 Acadia maintenance):** source `83ff323` retires the passed
+"as of November 23" framing in `acadia-tide-pools-bar-island-ship-harbor`.
+Lead, the remaining-window FAQ and the afternoon-tides FAQ now state the
+Dec 23 (−1.38 ft, 3:48 PM, score 58) and Dec 24 (−1.65 ft) windows have
+passed; remaining-2026 claims recomputed from the Dec 25 fact sheet: the
+complete remaining set is five Skip-band morning windows Dec 27–31 (best
+Dec 27, −0.19 ft at 6:43 AM, 47 min, score 33), while the deep Dec 25–27
+evening lows (−1.71/−1.56/−1.23 ft) all miss the 30-minute daylight
+threshold. New section tables the next-60d top-8: Jan 20–23 and Feb 18–21,
+2027 runs, explicitly labeled a top-8 selection, with Feb 20 (−1.54 ft,
+4:12 PM, 163 min, 79, Great) the selection's best and Jan 23 a king-tide
+double feature (+13.19 ft at 10:54 AM; −1.89 ft at 5:20 PM). Depth display
+follows toFixed(2) of committed values (−1.545 → −1.54; a scripted check
+caught my −1.55 hand-rounding before push). Species snapshot recomputed
+(Common Periwinkle 6 now leads; four species tied at 2). NPS Bar Island,
+tidepooling and 102A trail pages re-fetched at write time: all 200, quotes
+unchanged (Bar Island page needed browser headers — plain curl now gets a
+nav-only shell; note for future source checks). January 2027 calendar link
+added (month is published). All historic table rows byte-identical; the
+only changed table lines in the diff are the nine added 2027 rows.
+
+**Validation:** two scripted recompute passes against bar-harbor-me facts,
+zero failures on the final pass. `npm run build` green: 178 pages,
+verify-output OK (12 stations × 7 months, 165 sitemap URLs), all test
+suites pass. All five internal link targets exist in `out/`. Live
+readback after deploy: new FAQ, 2027 table and Feb 20 row serving on
+production.
+
+**Metrics snapshot:** PostHog (host-filtered, UTC): Dec 22 19 pv / Dec 23
+96 pv / Dec 24 132 pv / Dec 25 66 pv by ~13Z — Dec 24 is back inside the
+118–214 pre-outage band. Signups 28d: 4. GSC not re-pulled (Dec 24 read
+stands; data lags ~2 days anyway).
+
+**Notes for tomorrow:** (1) Dec 26 is the last quiet day before the Dec 27
+date gates: national + OR/WA king-tide leads and the San Diego city guide
+all expire Dec 26 — that's a coordinated multi-article maintenance run, so
+keep Dec 27's session for it. (2) Weekly §2a′ indexing read is due; crawl
+recovery still outranks conversion. (3) Newsletter hold unchanged; next
+Thursday slot Dec 31 subject to the same gates. (4) PostHog recovery looks
+real — Dec 23–24 trend worth confirming before any conversion verdicts.
+
+---
+
 ## 2026-12-24 — Heartbeat: La Push date rollover; delivery hold intact
 
 **Primary action:** source `c27c4511d2f4ded71252ba1e44ba3326819adb06`

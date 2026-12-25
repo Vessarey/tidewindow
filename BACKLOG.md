@@ -180,7 +180,10 @@ with the date; add discoveries at the appropriate tier.
       Dec 23 fix is current but undated notices can change). One article,
       one run.
 
-- [ ] **Acadia guide date maintenance — expired "as of November 23" lead.**
+- [x] **Acadia guide date maintenance — done 2026-12-25 (`83ff323`).**
+      Passed Dec 23/24 framing retired, remaining-2026 set recomputed (five
+      Skip-band mornings), Jan 20–23 / Feb 18–21, 2027 top-8 section added,
+      NPS sources re-verified, tables byte-identical. Original item:
       Lead and two FAQs still call December 23 (−1.38 ft at 3:48 PM,
       score 58) the best-scoring remaining 2026 window "as of November 23";
       that date and the whole November run have passed. Recompute the
@@ -321,7 +324,7 @@ with the date; add discoveries at the appropriate tier.
       130 tests, 165 URLs. Production deployment 8827318505 and mobile
       article verified; all 132 held files preserved. See heartbeat journal.
 
-- [ ] **Acadia dated-lead maintenance — next editorial action.** The guide
+- [x] **Acadia dated-lead maintenance — done 2026-12-25 (`83ff323`), see P0 entry.** The guide
       still names Dec 23 as the best remaining 2026 daylight-overlap window.
       Label the passed comparison as historical and recompute any
       remaining/next-window claim over the complete current range. Preserve
