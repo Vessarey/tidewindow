@@ -5,6 +5,15 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 26 — release the held public-copy correction.** `8322fd8` is
+      live on Production deployment `8866886860`. Shared guide calendar
+      prompts and Tools copy separate modeled intervals/daylight from access;
+      article-specific signup forms disclose the hold. National Dec 24–25
+      minima are labeled past, preserving all 77 data rows and the anchor.
+      Fresh/committed-data builds, 130 tests, output gate, desktop/mobile and
+      live data/feed checks pass. Sender hold remains intact; no email.
+      This supersedes the Dec 25 local-only authentication blocker.
+
 - [x] **Dependency audit follow-up after Dec 22 Next patch — done 2026-12-23.**
       Lockfile-only commit `a7d934b`: dompurify 3.4.17 → 3.5.2 (via posthog-js)
       and semver 7.8.5 → 7.8.6 / 6.3.1 → 6.3.2 (via sharp and dev chains),
@@ -336,6 +345,9 @@ with the date; add discoveries at the appropriate tier.
       November/December examples without changing the historical data.
 
 - [ ] **Dec 27 — roll national and OR/WA king-tide leads to January.**
+      Dec 26 `8322fd8` already labels the national Dec 24–25 low minima
+      as past and keeps their fixed comparison historical. Preserve that
+      correction; the lead/first FAQ and hub feature work below is still due.
       Both hub features expire `2026-12-26`; both guides now lead with
       December. On the first run after Dec 26, refresh those leads/first
       FAQs and features together from current facts and official project

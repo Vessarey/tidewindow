@@ -5,6 +5,80 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-26 — Heartbeat: publish held public-copy correction; newsletter stays held
+
+**Primary:** `8322fd8e683c14ddb0507a73e43b54382e42ab95` releases the isolated
+public-copy correction prepared Dec 25, after normal configured GitHub access
+worked again. Rebased the four-file change on the morning operator's `ba5153c`
+and updated the passed-date wording for Dec 26. Shared guide calendar prompts
+now distinguish modeled intervals, at least 30 minutes of daylight overlap,
+after-dark portions and access hours. Article-specific signup forms disclose
+the newsletter pause; the Tools Finder description no longer promises
+walkable windows or arrival times. The national guide's Dec 24–25 minima are
+explicitly historical, with current-chart links. All seven tables / 77 data
+rows (91 Markdown table lines), calculation dates and the existing section
+anchor are preserved. No generated data, dependency, sender or workflow edits.
+The morning crawl-path work was retained, not repeated.
+
+**Validation / release:** isolated locked install, fresh-data and exact
+committed-data builds passed TypeScript, all 130 tests and output verification
+(12 stations × seven months; 165 sitemap URLs). Scoped lint and diff checks
+passed. Independent rendered checks covered 25 calendar prompts, 22 signup
+forms, six FAQ/JSON-LD answers and 25 internal article destinations. The output
+gate rejects a restored arrival-promise fixture and passes after restoration.
+The inverse source patch applies cleanly as the rollback check; reverting this
+one source commit would leave the independent sender guard intact. Production
+deployment `8866886860` reports success at the exact source revision above;
+live HTML/FAQ readback and desktop/390px article/form checks passed. No form
+was submitted. Local and observed production browser samples had no console
+errors or horizontal overflow. The 132 pre-existing held files were preserved.
+
+**Health:** NOAA run `51906445682` started 06:01:37Z; `cf7f22b` landed and
+pushed at 06:05:54Z. Its IndexNow step submitted 165 URLs, HTTP 200. The
+16:28Z run `51975343976` skipped refresh/build/push because today's refresh
+already existed. No cron-expression attribution or duplicate dispatch. No open
+GitHub issues. All 36 production HTTP/body/data/feed probes passed before and
+after release; all 12 station datasets match committed data and all 12 ICS
+feeds match the corrected exporter. Seven former 4xx URLs are now 200,
+self-canonical and without noindex. Live ZIP 93950 selects Monterey; Finder
+results, mobile calendar-form opening and Cabrillo Trip Picker work. The
+Dec 26 Cabrillo result clearly labels the 5:22 PM low as 32 minutes after
+sunset, with two hours of overlap; it does not establish access. Production
+retains Next 16.5.2 and the Dec 23 transitive dependency patches.
+
+**Measurement:** PostHog 495836, exact `thetidewindow.com` host, Regular,
+complete UTC Dec 19–25: 384 pageviews / 368 distinct pageview IDs and zero
+observed signup events. Nov 28–Dec 25: 3,158 / 2,993 / one signup event.
+These are events/IDs, not people or confirmed subscribers; QA may be included.
+Scope reconciliation found production signup events on Nov 27 (two) and
+Nov 28 (one), plus two localhost QA events on Dec 22. The explicit closed-day
+range here includes the Nov 28 event; do not generalize the morning's zero
+28-day result to every 28-day date range. No production signup was observed
+from restoration through Dec 25 in these reads. Two generic Script error events
+remain in the seven-day window; sampled live visits did not reproduce an
+error. Capture flags were null/false; vitals have small samples (LCP 90,
+INP 24, CLS 26), so neither zero errors nor universal browser health is proved.
+
+GSC Web/final Dec 18–24: 233 clicks / 10,394 impressions versus 201 / 8,794
+the prior seven days (clicks +15.9%). Nov 27–Dec 24: 1,067 / 44,842 versus
+818 / 44,274 the prior 28 days. Dec 23–24 had 49 and 73 clicks; this is an
+early recovery observation, not a causal experiment verdict. Closed experiments
+stay closed and the exit-prompt authority question remains unresolved. The
+morning 40-URL inspection and existing 32-entry Google validation were not
+duplicated; Trip Picker still awaits recrawl.
+
+**Newsletter / next:** sandboxed hold regressions pass before data,
+credentials or network, including owner-reviewed. Current sender source is
+still `8c85327`; refresh workflow source is still `6616586`. Connected Resend
+returned 19 historical sent broadcasts, newest Dec 10, none queued. No send,
+test mail, backfill, audience, recipient, suppression or schedule change.
+Dec 31 remains held pending the independent issue/template and delivery gates
+and separately authorized source change. Keep Dec 27 national/OR/WA/San Diego
+lead maintenance, Dec 30 Seattle and Jan 1 historical-heading maintenance.
+Evidence: heartbeat workspace `artifacts/tidewindow-health-2026-12-26/`.
+
+---
+
 ## 2026-12-26 — Weekly indexing read: crawl recovery confirmed; Trip Picker links added
 
 **Health:** today's refresh landed before session start (`cf7f22b`, run
