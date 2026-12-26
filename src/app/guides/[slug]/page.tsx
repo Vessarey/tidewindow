@@ -123,10 +123,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
       {gateStations && gateStations.length > 0 ? (
         <div className="mt-8" data-print-omit>
-          <p className="mb-3 text-[0.95rem] text-ink-soft">
+          <p className="mb-3 text-[0.95rem] text-ink-soft" data-calendar-prompt>
             Tide heights and times above come from NOAA predictions. Take yours with you: each station&apos;s calendar feed puts
-            every Good-or-better daylight window in your calendar app with its arrive-by time, and it updates itself
-            as new predictions land.
+            eligible Good-or-better modeled tide intervals in your calendar app, with at least 30 minutes of daylight overlap.
+            Intervals can extend after dark and are not access hours. The feed updates as new predictions land.
           </p>
           <MultiStationGate
             stations={gateStations.map((s) => ({ slug: s.slug, name: s.name }))}
@@ -135,10 +135,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         </div>
       ) : station ? (
         <div className="mt-8" data-print-omit>
-          <p className="mb-3 text-[0.95rem] text-ink-soft">
+          <p className="mb-3 text-[0.95rem] text-ink-soft" data-calendar-prompt>
             Tide heights and times above come from NOAA station {station.noaaId} predictions. Take them with you: the{" "}
-            {station.name} calendar feed puts every Good-or-better daylight window in your calendar app, and it
-            updates itself as new predictions land.
+            {station.name} calendar feed puts eligible Good-or-better modeled tide intervals in your calendar app,
+            with at least 30 minutes of daylight overlap. Intervals can extend after dark and are not access hours.
+            The feed updates as new predictions land.
           </p>
           <CalendarGate stationSlug={station.slug} stationName={station.name} source="article_gate" />
         </div>
@@ -154,8 +155,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       {a.endSignup && (station || (gateStations && gateStations.length > 0)) && (
         <EmailSignup
           source="end_article_gated"
-          headline={a.endSignup.headline}
-          blurb={a.endSignup.blurb}
+          headline="The Minus Tide Alert"
+          blurb="Modeled tide intervals, daylight overlap and recent sightings across our covered coasts. Delivery is paused for an accuracy review."
           cta="Join the list"
         />
       )}

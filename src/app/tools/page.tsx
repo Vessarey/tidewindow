@@ -12,7 +12,7 @@ const tools = [
   {
     href: "/tools/tide-window-finder/",
     name: "Tide Window Finder",
-    desc: "Your beach's next 30 days of walkable low-tide windows, scored and ranked — with arrive-by times.",
+    desc: "Compare the next 30 days of modeled low-tide intervals, with scores, daylight overlap and sunset. Predictions do not establish access.",
   },
   {
     href: "/tools/trip-picker/",

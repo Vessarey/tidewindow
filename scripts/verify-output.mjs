@@ -125,6 +125,18 @@ for (const slug of fs.readdirSync(path.join(OUT, "guides"))) {
   const file = path.join(OUT, "guides", slug, "index.html");
   if (!fs.existsSync(file)) continue;
   const html = stripComments(fs.readFileSync(file, "utf8"));
+  // Calendar descriptions and optional article-specific signups must agree with
+  // the corrected exporter and the independent newsletter delivery hold.
+  const calendarPrompt = html.match(/<p\b[^>]*data-calendar-prompt[^>]*>([\s\S]*?)<\/p>/)?.[1];
+  if (calendarPrompt) {
+    for (const text of ["modeled tide intervals", "30 minutes of daylight overlap", "not access hours"])
+      if (!calendarPrompt.includes(text)) fail(`${slug}: calendar prompt missing ${text}`);
+    if (/arrive.by|walkable/i.test(calendarPrompt)) fail(`${slug}: calendar prompt promises arrival or access`);
+  }
+  for (const signup of html.matchAll(/<div class="signup-box" data-signup-source="end_article(?:_gated)?">([\s\S]*?)<form/g)) {
+    if (!signup[1].includes("Delivery is paused for an accuracy review.")) fail(`${slug}: signup omits delivery hold`);
+    if (/each Thursday|every Thursday|arrive.by|walkable/i.test(signup[1])) fail(`${slug}: signup conflicts with hold or modeled intervals`);
+  }
   const hasPrintButton = /<button[^>]*>Print this schedule<\/button>/.test(html);
   if (hasPrintButton !== (slug === scheduleSlug)) fail(`${slug}: print opt-in drifted`);
   if (slug !== scheduleSlug) continue;
