@@ -170,7 +170,10 @@ with the date; add discoveries at the appropriate tier.
       47976669101 built the San Diego city-guide route and submitted the
       full 165-URL sitemap (HTTP 200); independently verified in heartbeat.
 
-- [ ] **La Push guide date maintenance — expired Dec 23 framing.** The
+- [x] **La Push guide date maintenance — done 2026-12-24 (`c27c451`); checkbox
+      reconciled 2026-12-26.** The Dec 24 heartbeat entry below records the
+      completed rollover (passed Dec 23 framing retired, Dec 24–31 recomputed,
+      NPS notices re-fetched); this item was left unticked. Original item: The
       article's FAQ and selected-table prose still present December 23
       (−1.97 ft, score 59) as the highest-scoring *remaining* 2026 window;
       it has passed, and (as at Newport) the remaining late-December lows

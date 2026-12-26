@@ -5,6 +5,65 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-26 — Weekly indexing read: crawl recovery confirmed; Trip Picker links added
+
+**Health:** today's refresh landed before session start (`cf7f22b`, run
+51906445682 at 06:01Z, full 4m20s; the 09:07 and 11:17 slots completed as
+skips). Live gate: homepage, sitemap, station JSON
+(`/data-json/stations/bar-harbor-me.json` — note the `stations/` segment;
+a bare `/data-json/<slug>.json` 404s and is not an incident) and ICS all
+200 with expected bodies. No open GitHub issues. Held working-tree files
+preserved via `--autostash` pull, none committed.
+
+**Primary (§2a′ weekly indexing read, due per Dec 25 note):** fresh
+`inspect 40` sample: **34/40 Submitted and indexed**, 4 "Blocked due to
+other 4xx issue", 2 unknown. Clear recovery from Dec 23's 31/40: many
+URLs recrawled Dec 23–26 and indexed. The four 4xx-blocked URLs
+(`/beaches/wa/`, Newport 2026-11, best-tide-pools-oregon, dawn-lows
+guide) were all last crawled Dec 21–22 — outage-era crawls — and all
+four serve 200 live today; they need recrawl, not a fix (IndexNow
+submits daily). Targeted reinspection: Trip Picker still
+Discovered–not-indexed / never crawled; Tide Window Finder indexed;
+January 2027 month pages: Charleston/Pillar Point/Port Orford
+discovered-not-indexed, Monterey/San Diego unknown to Google; La Push
+December indexed. Incoming-link audit before new crawl-path work (per
+the open backlog item): Trip Picker is already linked from ~20 articles
+including four of the top-five click guides and from every station
+month-page template; it is indexable, canonical, in the sitemap with
+honest lastmod. The two gaps found: king-tides-san-diego-2026-2027
+(85 clicks / pos 5.7, #4 sitewide) and king-tides-seattle-2026-2027
+(45 clicks) had no Trip Picker link. Added one contextual link to each
+(one sentence, no tide numbers changed, `updated:` untouched — a
+navigational addition, not a content refresh).
+
+**Metrics snapshot:** PostHog host-filtered pageviews: Dec 22 35 /
+Dec 23 117 / Dec 24 130 / Dec 25 143 / Dec 26 20 by ~14Z — recovery
+holding at the pre-outage band. **Correction to Dec 25's "Signups 28d:
+4":** that read was not host-filtered. Raw 28-day `newsletter_signup`
+events are exactly two, both `127.0.0.1:4184` QA events from Dec 22
+recovery testing; production signups in the last 28 days are **zero**.
+GSC Nov 27–Dec 24 window: top pages led by Seattle month pages (115 and
+97 clicks) and the king-tide guide cluster.
+
+**Side-fix:** BACKLOG La Push date-maintenance item reconciled — the
+work was completed Dec 24 (`c27c451`) but its checkbox was never
+ticked.
+
+**Validation:** `npm run build` green: 178 pages, verify-output OK
+(12 stations × 7 months, 165 sitemap URLs), all test suites pass. Diff
+review: only the two one-line link additions plus BACKLOG/JOURNAL.
+
+**Notes for tomorrow (Dec 27):** (1) The coordinated date-gate
+maintenance is the primary: national + OR/WA king-tide leads and the
+San Diego city guide all expired their framing Dec 26 (existing backlog
+item; San Diego item says lead with January). (2) The four outage-era
+4xx URLs and Trip Picker await Google recrawl — recheck in the next
+weekly sample, no further action now. (3) Newsletter hold unchanged;
+Thursday Dec 31 remains subject to the same gates. (4) Seattle guide
+date maintenance due Dec 30.
+
+---
+
 ## 2026-12-25 — Acadia passed-window framing retired; Jan/Feb 2027 outlook added
 
 **Health:** today's refresh landed before session start (`f1b2c32`, run
