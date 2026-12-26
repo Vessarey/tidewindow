@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-25",
+ "generated_on": "2026-12-26",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -37,18 +37,6 @@
    "arrive_by_local": "4:25 PM",
    "daylight_min": 159,
    "score": 80,
-   "band": "Great",
-   "weekend_or_holiday": true
-  },
-  {
-   "date": "2026-12-25",
-   "weekday": "Fri",
-   "low_ft": -1.712,
-   "low_time_local": "5:53 PM",
-   "window_local": "3:00 PM–9:00 PM",
-   "arrive_by_local": "4:53 PM",
-   "daylight_min": 118,
-   "score": 79,
    "band": "Great",
    "weekend_or_holiday": true
   },
@@ -109,6 +97,18 @@
    "arrive_by_local": "1:57 PM",
    "daylight_min": 335,
    "score": 71,
+   "band": "Good",
+   "weekend_or_holiday": false
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "low_ft": -1.129,
+   "low_time_local": "2:31 PM",
+   "window_local": "11:45 AM–5:35 PM",
+   "arrive_by_local": "1:31 PM",
+   "daylight_min": 335,
+   "score": 68,
    "band": "Good",
    "weekend_or_holiday": false
   }
@@ -369,18 +369,6 @@
   }
  ],
  "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fri",
-   "low_ft": -1.712,
-   "low_time_local": "5:53 PM",
-   "window_local": "3:00 PM–9:00 PM",
-   "arrive_by_local": "4:53 PM",
-   "daylight_min": 118,
-   "score": 79,
-   "band": "Great",
-   "weekend_or_holiday": true
-  },
   {
    "date": "2026-12-26",
    "weekday": "Sat",
@@ -1952,20 +1940,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-25",
-   "weekday": "Fri",
-   "low_ft": -1.712,
-   "low_time_local": "5:53 PM",
-   "window_local": "3:00 PM–9:00 PM",
-   "arrive_by_local": "4:53 PM",
-   "daylight_min": 118,
-   "score": 79,
-   "band": "Great",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 249,
-   "min_to_sun_edge": -55
-  },
-  {
    "date": "2027-01-05",
    "weekday": "Tue",
    "low_ft": -0.604,
@@ -2034,13 +2008,27 @@
    "weekend_or_holiday": true,
    "sun_azimuth_at_low": 249,
    "min_to_sun_edge": -42
+  },
+  {
+   "date": "2027-01-10",
+   "weekday": "Sun",
+   "low_ft": -0.255,
+   "low_time_local": "6:21 PM",
+   "window_local": "4:05 PM–8:40 PM",
+   "arrive_by_local": "5:21 PM",
+   "daylight_min": 66,
+   "score": 41,
+   "band": "Fair",
+   "weekend_or_holiday": true,
+   "sun_azimuth_at_low": 253,
+   "min_to_sun_edge": -70
   }
  ],
  "species_last60d_5km": [
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 59
+   "count": 58
   },
   {
    "commonName": "Blue Top Snail",
@@ -2050,7 +2038,7 @@
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 37
+   "count": 38
   },
   {
    "commonName": "California Seahare",
@@ -2063,29 +2051,29 @@
    "count": 31
   },
   {
-   "commonName": "Noble Dorid",
-   "scientificName": "Peltodoris nobilis",
-   "count": 30
-  },
-  {
-   "commonName": "White-speckled Dorid",
-   "scientificName": "Doriopsilla fulva",
-   "count": 29
-  },
-  {
    "commonName": "East Pacific Red Octopus",
    "scientificName": "Octopus rubescens",
    "count": 28
   },
   {
-   "commonName": "Black Tegula",
-   "scientificName": "Tegula funebralis",
+   "commonName": "Noble Dorid",
+   "scientificName": "Peltodoris nobilis",
+   "count": 27
+  },
+  {
+   "commonName": "White-speckled Dorid",
+   "scientificName": "Doriopsilla fulva",
+   "count": 26
+  },
+  {
+   "commonName": "Scaled Worm Snail",
+   "scientificName": "Thylacodes squamigerus",
    "count": 25
   },
   {
-   "commonName": "California Mussel",
-   "scientificName": "Mytilus californianus",
-   "count": 24
+   "commonName": "Veiled Chiton",
+   "scientificName": "Placiphorella velata",
+   "count": 22
   }
  ]
 }

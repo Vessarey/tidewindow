@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-25",
+ "generated_on": "2026-12-26",
  "source": "NOAA CO-OPS station 8413320 (Bar Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "bar-harbor-me",
@@ -2072,11 +2072,6 @@
   {
    "commonName": "Common Periwinkle",
    "scientificName": "Littorina littorea",
-   "count": 6
-  },
-  {
-   "commonName": "Atlantic Dogwhelk",
-   "scientificName": "Nucella lapillus",
    "count": 4
   },
   {
@@ -2095,19 +2090,9 @@
    "count": 2
   },
   {
-   "commonName": "Sea Lemon",
-   "scientificName": "Archidoris pseudoargus",
+   "commonName": "Atlantic Dogwhelk",
+   "scientificName": "Nucella lapillus",
    "count": 2
-  },
-  {
-   "commonName": "Red-fingered Coryphella",
-   "scientificName": "Coryphella verrucosa",
-   "count": 2
-  },
-  {
-   "commonName": "Barnacle-eating Dorid",
-   "scientificName": "Onchidoris bilamellata",
-   "count": 1
   },
   {
    "commonName": "Flat Periwinkle",
@@ -2117,6 +2102,21 @@
   {
    "commonName": "Rim-backed Nudibranch",
    "scientificName": "Palio dubia",
+   "count": 1
+  },
+  {
+   "commonName": "Sea Lemon",
+   "scientificName": "Archidoris pseudoargus",
+   "count": 1
+  },
+  {
+   "commonName": "Red-fingered Coryphella",
+   "scientificName": "Coryphella verrucosa",
+   "count": 1
+  },
+  {
+   "commonName": "Rocky Aeolid",
+   "scientificName": "Eubranchulus rupium",
    "count": 1
   }
  ]
