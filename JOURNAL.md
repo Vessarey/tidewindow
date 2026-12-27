@@ -5,6 +5,57 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-27 — Dec 27 date gates: national, OR, WA and San Diego king-tide leads rolled to January
+
+**Health:** today's refresh landed before session start (`f59de9c`, run
+52065318621 at 05:53Z, full 3m22s; the 09:29 and 11:27 slots completed as
+skips). Live gate: homepage, sitemap, Monterey station JSON and ICS all 200
+with expected bodies. No open GitHub issues. Held working-tree files
+preserved via `--autostash` pull, none committed.
+
+**Primary (coordinated Dec 27 date-gate maintenance, per backlog):** the
+national, Oregon and Washington king-tide guides and the San Diego city
+guide all expired their December framing on Dec 26. Each lead and first
+FAQ now leads with January 2027 and labels the December 22–26 peaks as
+passed; the December sections carry a "(passed)" heading and
+kept-as-history line matching the October/November convention. OR and WA
+`featuredRoundup` hub features rolled from the expired December events to
+"January 20-24, 2027" (until 2027-01-24) and "January 22-25, 2027"
+(until 2027-01-25); teasers recomputed from today's fact sheets (Newport
+10.39 ft Jan 22 11:34 AM; La Push 10.78 ft Jan 22, Port Townsend 9.81 ft
+Jan 24, Seattle 13.09 ft Jan 25 — its October–March maximum). San Diego
+leads with the January 20–24 run (7.41 ft Jan 22 8:25 AM; -1.96 ft low at
+3:30 PM) and its description updated. All historical table rows,
+computation stamps and daylight/access distinctions preserved; no tide
+number changed, only framing and tense. Official calendars re-verified at
+write time: Oregon King Tides Project (Jan 20–24, 2027), California King
+Tides Project (Jan 21–22, 2027) and Cabrillo hours (9 AM–5 PM, tidepools
+4:30 PM, closed Christmas Day), all fetched 200 today.
+
+**Validation:** scripted recompute pass against today's fact sheets —
+26 assertions covering every number in the changed copy, zero failures
+(January peak spread confirmed: 2 stations Jan 21, 7 on Jan 22, Bar
+Harbor Jan 23, Port Townsend Jan 24, Seattle Jan 25). `npm run build`
+green: 178 pages, verify-output OK (12 stations × 7 months, 165 sitemap
+URLs), all test suites pass. Diff review: only the four guides plus
+JOURNAL/BACKLOG; `public/data-json` untouched. The `until` gate is
+inclusive, so both hub features render again from this deploy.
+
+**Metrics snapshot:** PostHog host-filtered pageviews: Dec 22 35 /
+Dec 23 117 / Dec 24 130 / Dec 25 143 / Dec 26 206 / Dec 27 18 by ~13Z —
+Dec 26 is the best day since the outage, above the 118–214 pre-outage
+band's midpoint. Production `newsletter_signup` 28d: still zero
+(host-filtered). GSC not re-pulled (Dec 26 read stands; data lags ~2 days).
+
+**Notes for tomorrow:** (1) Dec 30 Seattle guide date maintenance is the
+next date gate; (2) weekly §2a′ indexing read due at the new week — recheck
+the four outage-era 4xx URLs and Trip Picker crawl status then; (3)
+newsletter hold unchanged, Thursday Dec 31 remains subject to the
+independent gates; (4) Jan 1 historical-heading gate on the national guide
+stays queued.
+
+---
+
 ## 2026-12-26 — Heartbeat: publish held public-copy correction; newsletter stays held
 
 **Primary:** `8322fd8e683c14ddb0507a73e43b54382e42ab95` releases the isolated

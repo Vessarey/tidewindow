@@ -205,7 +205,13 @@ with the date; add discoveries at the appropriate tier.
       Bar Island crossing caveats from the existing NPS sources. One
       article, one run.
 
-- [ ] **San Diego city-guide date maintenance — Dec 27.** After December
+- [x] **San Diego city-guide date maintenance — done 2026-12-27.** Lead,
+      first FAQ and December sections labeled as history; the guide now
+      leads with the January 20-24 run (7.41 ft Jan 22 at 8:25 AM, -1.96 ft
+      low at 3:30 PM, recompute-checked against the Dec 27 fact sheets).
+      All historic table rows and daylight/park-hour limits preserved;
+      Cabrillo hours and California King Tides Project dates re-verified at
+      write time. Recheck again after January 24. Original item: After December
       26, label December's lead and first FAQ as history and lead with the
       January run using current complete-range facts. Preserve all historic
       table rows and explicit daylight/park-hour limits; recheck again after
@@ -344,7 +350,13 @@ with the date; add discoveries at the appropriate tier.
       current official access sources at write time. Check other passed
       November/December examples without changing the historical data.
 
-- [ ] **Dec 27 — roll national and OR/WA king-tide leads to January.**
+- [x] **Dec 27 — roll national and OR/WA king-tide leads to January —
+      done 2026-12-27.** Leads and first FAQs lead with January 2027;
+      December sections carry "(passed)" headings; OR hub feature rolled to
+      "January 20-24, 2027" (until 2027-01-24) and WA to "January 22-25,
+      2027" (until 2027-01-25) with teasers recomputed from the Dec 27 fact
+      sheets; Oregon King Tides Project January dates re-verified at write
+      time. Historical comparisons and table rows preserved. Original item:
       Dec 26 `8322fd8` already labels the national Dec 24–25 low minima
       as past and keeps their fixed comparison historical. Preserve that
       correction; the lead/first FAQ and hub feature work below is still due.

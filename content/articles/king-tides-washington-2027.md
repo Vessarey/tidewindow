@@ -2,21 +2,21 @@
 title: "King Tides Washington 2026 & 2027: Dates for Seattle, Port Townsend and La Push — and Where the Lows Go"
 description: "Washington king tide dates 2026-27: a 13.09 ft Seattle high on Jan 25, Christmas-week peaks at La Push, and why Puget Sound's deep lows land at night."
 date: "2026-09-04"
-updated: "2026-11-28"
+updated: "2026-12-27"
 category: "king-tides"
 gateStations: ["seattle-wa", "port-townsend-wa", "la-push-wa"]
 featuredRoundup:
   states: ["wa"]
-  event: "December 24-26, 2026"
-  until: "2026-12-26"
-  teaser: "La Push tops its October-March season at 11.01 ft on December 24 and Port Townsend at 9.96 ft on December 26; Seattle's own maximum waits for January 25. Compare station times and the separate Long Beach Peninsula sources."
+  event: "January 22-25, 2027"
+  until: "2027-01-25"
+  teaser: "January's peaks come one per station: La Push crests at 10.78 ft on January 22 near midday, Port Townsend at 9.81 ft on January 24 and Seattle at 13.09 ft on January 25 - its October-March maximum. Compare station times and the separate Long Beach Peninsula sources."
 endSignup:
   headline: "Get the weekly Minus Tide Alert"
   blurb: "One email each Thursday with predicted daylight low-tide windows across our covered coasts, plus a quiet-week note when none reaches Good."
 tags: ["king tides washington 2026", "king tides washington 2027", "king tides seattle", "king tide dates washington", "perigean spring tide", "puget sound tides", "la push", "port townsend", "winter tidepooling"]
 faq:
   - q: "When are the king tides in Washington in 2026 and 2027?"
-    a: "The December 2026 monthly peaks are 11.01 ft MLLW at La Push (NOAA 9442396) on December 24 at 11:43 AM, 13.01 ft at Seattle (9447130) on December 26 at 7:22 AM, and 9.96 ft at Port Townsend (9444900) on December 26 at 7:08 AM Pacific. Within the October 2026–March 2027 comparison, La Push and Port Townsend peak on those December dates, while Seattle peaks on January 25. These are predictions for three stations, not one statewide tide time."
+    a: "The remaining monthly peaks are in January 2027: 10.78 ft MLLW at La Push (NOAA 9442396) on January 22 at 11:39 AM, 9.81 ft at Port Townsend (9444900) on January 24 at 6:22 AM, and 13.09 ft at Seattle (9447130) on January 25 at 7:16 AM Pacific — Seattle's October 2026–March 2027 maximum. The December 2026 peaks have passed: 11.01 ft at La Push on December 24, and 13.01 ft at Seattle and 9.96 ft at Port Townsend on December 26. These are predictions for three stations, not one statewide tide time."
   - q: "Can you go tide pooling during Washington's king tides?"
     a: "High-tide dates are separate from low-tide windows. At Seattle and Port Townsend, November and December 2026 have no modeled windows with at least 30 minutes of daylight overlap. La Push retains daylight-overlapping windows, including November 24's -1.84 ft low at 6:14 PM, but that low is after the 4:32 PM sunset; only 32 minutes of its window are in daylight. Predictions do not establish beach access or suitable conditions."
   - q: "What is the deepest low with a daylight window in Washington's 2026-27 king tide season?"
@@ -37,11 +37,11 @@ sources:
   - "https://tidesandcurrents.noaa.gov/stationhome.html?id=9442396"
 ---
 
-**Washington's December 2026 high-tide peaks differ by station: La Push (NOAA 9442396) reaches 11.01 ft MLLW on December 24 at 11:43 AM; Seattle (9447130) reaches 13.01 ft on December 26 at 7:22 AM, and Port Townsend (9444900) reaches 9.96 ft that morning at 7:08 AM Pacific. November's peaks have passed. These are NOAA predictions for three reference stations, not a statewide tide time or a Long Beach Peninsula forecast.**
+**Washington's November and December 2026 king-tide peaks have passed. January 2027 brings one peak per station: La Push (NOAA 9442396) reaches 10.78 ft MLLW on January 22 at 11:39 AM; Port Townsend (9444900) reaches 9.81 ft on January 24 at 6:22 AM, and Seattle (9447130) tops its whole October–March season at 13.09 ft on January 25 at 7:16 AM Pacific. These are NOAA predictions for three reference stations, not a statewide tide time or a Long Beach Peninsula forecast.**
 
-## December 2026: coastal and Puget Sound peak dates
+## December 2026: coastal and Puget Sound peak dates (passed)
 
-December's highest predicted tides fall on December 24 at La Push and December 26 at Seattle and Port Townsend. These are each station's maxima across the complete December 1–31 month, not a shared statewide event time.
+December's dates have passed; the table is kept as dated history of the predictions. The month's highest predicted tides fell on December 24 at La Push and December 26 at Seattle and Port Townsend. These were each station's maxima across the complete December 1–31 month, not a shared statewide event time.
 
 | Station (NOAA id) | Highest predicted high in December | Date | Local time |
 |---|---|---|---|
@@ -51,7 +51,7 @@ December's highest predicted tides fall on December 24 at La Push and December 2
 
 *Computed November 28, 2026 from NOAA predictions in the current fact sheets, checking all 60 December highs at La Push and 59 each at Seattle and Port Townsend across all 31 days. Heights are feet above each station's local MLLW datum, rounded after ranking the unrounded predictions; times are Pacific Standard Time. Predictions do not establish observed water levels, flood depths or shoreline access.*
 
-La Push and Port Townsend also reach their October–March seasonal maxima on these December dates. Seattle's seasonal maximum is higher and later: 13.09 ft on January 25, 2027 at 7:16 AM.
+La Push and Port Townsend also reached their October–March seasonal maxima on these December dates. Seattle's seasonal maximum is higher and still ahead: 13.09 ft on January 25, 2027 at 7:16 AM.
 
 ## November 2026: La Push peaks first, Puget Sound follows
 

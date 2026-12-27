@@ -2,21 +2,21 @@
 title: "Oregon Coast King Tides 2026 & 2027: Official Dates, Highs and Low-Tide Windows"
 description: "Oregon king tide dates: Nov 23–27 and Dec 22–26, 2026; Jan 20–24, 2027. Compare official photo dates, NOAA high tides and daylight low-tide windows."
 date: "2026-09-02"
-updated: "2026-12-09"
+updated: "2026-12-27"
 category: "king-tides"
 gateStations: ["port-orford-or", "charleston-or", "newport-or", "garibaldi-or"]
 featuredRoundup:
   states: ["or"]
-  event: "December 22-26, 2026"
-  until: "2026-12-26"
-  teaser: "Oregon's December king-tide photo series peaks December 24: all four covered stations post their October-March maximum that midday, topping out at 10.58 ft MLLW at Newport at 11:39 AM. Compare official dates, high-water peaks and low-tide windows."
+  event: "January 20-24, 2027"
+  until: "2027-01-24"
+  teaser: "Oregon's January 20-24 king-tide photo series closes the project's 2026-27 schedule. Every covered station's highest predicted January tide lands Friday, January 22, topping out at 10.39 ft MLLW at Newport at 11:34 AM. Compare official dates, high-water peaks and low-tide windows."
 endSignup:
   headline: "Get the weekly Minus Tide Alert"
   blurb: "One email each Thursday with predicted daylight low-tide windows across our covered coasts, plus a quiet-week note when none reaches Good."
 tags: ["king tides oregon 2027", "king tides oregon 2026", "king tides oregon coast", "oregon king tides", "king tide dates 2027", "perigean spring tide", "winter tidepooling", "port orford", "charleston", "newport", "garibaldi"]
 faq:
   - q: "When are the Oregon coast king tides in 2026 and 2027?"
-    a: "The Oregon King Tides Project's remaining 2026–27 photo series are December 22–26, 2026 and January 20–24, 2027, re-checked November 28, 2026. Its November 23–27 series has passed. These are official project dates, not identical high-water times at every beach. Tidewindow's four Oregon NOAA stations have their highest predicted October–March tide on December 24, 2026."
+    a: "The Oregon King Tides Project's remaining 2026–27 photo series is January 20–24, 2027, re-checked December 27, 2026. Its November 23–27 and December 22–26, 2026 series have passed. These are official project dates, not identical high-water times at every beach. Each covered Oregon NOAA station's highest predicted January 2027 tide falls on Friday, January 22; the season's higher December 24, 2026 peaks have passed."
   - q: "What is the highest predicted king tide at Oregon's covered stations?"
     a: "Among Tidewindow's four Oregon stations, Newport (NOAA 9435380) has the largest October 2026–March 2027 predicted high: 10.58 ft above local Mean Lower Low Water on December 24, 2026 at 11:39 AM Pacific. Within November 2026, every covered station's highest predicted high falls on November 25 instead, topping out at 10.27 ft at Newport at 11:52 AM. Heights are relative to a local datum, not predicted flood depths or a beach-access assessment."
   - q: "Are the lowest Oregon king tides visible in daylight?"
@@ -37,11 +37,11 @@ sources:
   - "https://tidesandcurrents.noaa.gov/stationhome.html?id=9431647"
 ---
 
-**Oregon's next official king-tide photo series is December 22–26, 2026, followed by January 20–24, 2027; the November series has passed. All four covered Oregon NOAA stations reach their highest predicted October–March tide on December 24, led by Newport (9435380) at 10.58 ft MLLW at 11:39 AM Pacific. High-water photo dates and low-tide daylight windows answer different questions: most of the listed low tides occur after sunset.**
+**Oregon's next official king-tide photo series is January 20–24, 2027, the last in the project's 2026–27 schedule; the November and December 2026 series have passed. Every covered Oregon NOAA station's highest predicted January tide falls on Friday, January 22, led by Newport (9435380) at 10.39 ft MLLW at 11:34 AM Pacific. The season's overall maxima came on December 24, 2026, now passed. High-water photo dates and low-tide daylight windows answer different questions: most of the listed low tides occur after sunset.**
 
 ## Official Oregon king tide dates for 2026–27
 
-The [Oregon King Tides Project](https://www.oregonkingtides.net/) lists these dates for its current photo series, re-checked November 28, 2026. The November series has ended; December and January remain ahead:
+The [Oregon King Tides Project](https://www.oregonkingtides.net/) lists these dates for its current photo series, re-checked December 27, 2026. The November and December series have ended; only January remains ahead:
 
 | Photo series | Official dates |
 |---|---|
@@ -64,11 +64,11 @@ The November 23–27 photo series has passed. For comparison, it contained the m
 
 *Computed November 14, 2026 from the complete set of predicted November highs in the current fact sheets. Heights are feet above each station's local MLLW datum, not flood depths; times are Pacific. A predicted high is not a flooding forecast and says nothing about conditions or access at a particular beach.*
 
-November 25 was the November peak in these predictions; every one of these stations has a higher October–March maximum on December 24, 2026 (next section). The project's [participation pages](https://www.oregonkingtides.net/) explain how to take part in the December and January series.
+November 25 was the November peak in these predictions; every one of these stations had a higher October–March maximum on December 24, 2026 (next section). The project's [participation pages](https://www.oregonkingtides.net/) explain how to take part in the January series.
 
 ## The highest predicted tides at four Oregon stations
 
-At all four covered Oregon stations, the highest predicted tide of **October 1, 2026 through March 31, 2027** falls on December 24, 2026. The clock is not the same along the coast: Port Orford's peak is at 10:54 AM, while Garibaldi's is at 12:11 PM.
+At all four covered Oregon stations, the highest predicted tide of **October 1, 2026 through March 31, 2027** fell on December 24, 2026 — that date has passed, and the table is kept as dated history of the predictions. The clock was not the same along the coast: Port Orford's peak came at 10:54 AM, while Garibaldi's came at 12:11 PM.
 
 | Station (NOAA id) | Highest predicted high | Date | Time of high |
 |---|---|---|---|

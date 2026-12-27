@@ -2,7 +2,7 @@
 title: "King Tides 2026 & 2027 Dates: High-Tide Schedule and Low-Tide Windows"
 description: "King tide dates for 12 NOAA stations: October 2026–January 2027 monthly high-tide peaks, plus low-tide windows through March 2027. Local times and heights."
 date: "2026-07-03"
-updated: "2026-12-26"
+updated: "2026-12-27"
 category: "king-tides"
 gateStations: ["la-jolla-ca", "newport-or", "bar-harbor-me", "seattle-wa"]
 endSignup:
@@ -11,7 +11,7 @@ endSignup:
 tags: ["king tides 2027", "king tides 2026", "king tide dates", "king tide schedule", "perigean spring tide", "minus tide", "winter tidepooling", "2026-2027 season"]
 faq:
   - q: "When are the king tides in late 2026 and January 2027?"
-    a: "There is no single national king-tide date. Across Tidewindow's 12 NOAA stations, December's highest predicted tides fall December 24–26, 2026, followed by January 21–25, 2027: Monterey and Pillar Point Harbor peak January 21, seven stations January 22, Bar Harbor January 23, Port Townsend January 24 and Seattle January 25. October and November's peaks are retained below as history. These are computed monthly maxima, not an official king-tide event calendar or a flooding forecast. Check the station rows for the exact local time."
+    a: "There is no single national king-tide date. Across Tidewindow's 12 NOAA stations, the remaining monthly peaks fall January 21–25, 2027: Monterey and Pillar Point Harbor peak January 21, seven stations January 22, Bar Harbor January 23, Port Townsend January 24 and Seattle January 25. December's peaks (December 24–26, 2026) have passed; October through December are retained below as history. These are computed monthly maxima, not an official king-tide event calendar or a flooding forecast. Check the station rows for the exact local time."
   - q: "What is a king tide?"
     a: "King tide is an informal name for an exceptionally high tide. A perigean spring tide occurs when a new or full moon aligns near the moon's closest approach to Earth. NOAA explains that local tidal patterns and seasonal conditions also influence high water; an unusually high tide does not by itself identify a perigean event."
   - q: "Do the high-tide dates also give the lowest tides?"
@@ -42,7 +42,7 @@ sources:
   - "https://tidesandcurrents.noaa.gov/stationhome.html?id=8413320"
 ---
 
-**December's monthly high-tide peaks fall December 24–26, 2026 across our 12 NOAA stations. Seattle (9447130) peaks at +13.01 ft MLLW on December 26 at 7:22 AM; La Push (9442396) reaches +11.01 ft on December 24 at 11:43 AM. January's peaks fall January 21–25, 2027. These are station predictions, not official event dates or flooding forecasts. October and November are kept below as history, alongside the separate low-tide and daylight comparisons.**
+**January's monthly high-tide peaks fall January 21–25, 2027 across our 12 NOAA stations. Seattle (9447130) peaks at +13.09 ft MLLW on January 25 at 7:16 AM — its October–March maximum; Bar Harbor (8413320) reaches +13.19 ft on January 23 at 10:54 AM. December's peaks fell December 24–26, 2026 and have passed. These are station predictions, not official event dates or flooding forecasts. October through December are kept below as history, alongside the separate low-tide and daylight comparisons.**
 
 Looking for one state? The [Washington king tides 2026–27 guide](/guides/king-tides-washington-2027/) covers Seattle, Port Townsend and La Push; the [Oregon coast king tides 2026–27 guide](/guides/king-tides-oregon-2027/) covers Garibaldi through Port Orford. The [California king tides 2026–27 guide](/guides/king-tides-california-2027/) compares official project dates with local high-water times from San Diego to Pillar Point. All twelve stations, including Maine, appear in the tables on this page.
 
@@ -71,7 +71,7 @@ October's dates have passed; the table is kept as dated history of the predictio
 | [San Diego (Cabrillo), CA](/beaches/ca/san-diego-ca/) (9410170) | Tue, Oct 27, 2026 | +7.10 | 9:51 AM |
 | [Bar Harbor (Acadia), ME](/beaches/me/bar-harbor-me/) (8413320) | Wed, Oct 28, 2026 | +12.78 | 12:34 PM |
 
-### November 2026: monthly high-tide peaks
+### November 2026: monthly high-tide peaks (passed)
 
 November's dates have passed; the table is kept as dated history of the predictions.
 
@@ -90,7 +90,9 @@ November's dates have passed; the table is kept as dated history of the predicti
 | [San Diego (Cabrillo), CA](/beaches/ca/san-diego-ca/) (9410170) | Wed, Nov 25, 2026 | +7.45 | 8:34 AM |
 | [Bar Harbor (Acadia), ME](/beaches/me/bar-harbor-me/) (8413320) | Thu, Nov 26, 2026 | +13.08 | 11:17 AM |
 
-### December 2026: monthly high-tide peaks
+### December 2026: monthly high-tide peaks (passed)
+
+December's dates have passed; the table is kept as dated history of the predictions.
 
 | Station (NOAA id) | Date | High (ft MLLW) | Local time |
 |---|---|---|---|
@@ -188,7 +190,7 @@ Read the clocks before reading the depths. Both Puget Sound entries bottom out l
 
 ## Puget Sound: high-water dates are not daylight low-water dates
 
-[Seattle](/beaches/wa/seattle-wa/) has a December high of +13.01 ft on December 26 at 7:22 AM. Yet both Seattle and [Port Townsend](/beaches/wa/port-townsend-wa/) have **zero qualifying daylight low-tide windows in November and December 2026**. A striking high-water date does not supply a corresponding daytime low-water outing.
+[Seattle](/beaches/wa/seattle-wa/) had a December high of +13.01 ft on December 26 at 7:22 AM. Yet both Seattle and [Port Townsend](/beaches/wa/port-townsend-wa/) have **zero qualifying daylight low-tide windows in November and December 2026**. A striking high-water date does not supply a corresponding daytime low-water outing.
 
 Seattle's lowest qualifying low in the October–March comparison is -0.65 ft on March 25, 2027 at 1:45 PM. Port Townsend's is -1.64 ft on February 17 at 7:06 PM, with just 57 minutes of daylight elsewhere in its window. The [Washington king-tides guide](/guides/king-tides-washington-2027/) separates Puget Sound from the Olympic coast; those stations should not be treated as interchangeable.
 
