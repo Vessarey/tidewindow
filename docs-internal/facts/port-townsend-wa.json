@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-26",
+ "generated_on": "2026-12-27",
  "source": "NOAA CO-OPS station 9444900 (Port Townsend) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "port-townsend-wa",
@@ -1971,14 +1971,14 @@
  ],
  "species_last60d_5km": [
   {
+   "commonName": "Monterey Dorid",
+   "scientificName": "Doris montereyensis",
+   "count": 5
+  },
+  {
    "commonName": "Mossy Chiton",
    "scientificName": "Mopalia muscosa",
    "count": 3
-  },
-  {
-   "commonName": "Monterey Dorid",
-   "scientificName": "Doris montereyensis",
-   "count": 2
   },
   {
    "commonName": "White-lined Dirona",
@@ -1998,6 +1998,11 @@
   {
    "commonName": "Northwest Ugly Clam",
    "scientificName": "Entodesma navicula",
+   "count": 1
+  },
+  {
+   "commonName": "Lewis's Moon Snail",
+   "scientificName": "Neverita lewisii",
    "count": 1
   },
   {

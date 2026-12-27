@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-26",
+ "generated_on": "2026-12-27",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -368,20 +368,7 @@
    "weekend_or_holiday": false
   }
  ],
- "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Sat",
-   "low_ft": -1.315,
-   "low_time_local": "6:45 PM",
-   "window_local": "4:05 PM–9:40 PM",
-   "arrive_by_local": "5:45 PM",
-   "daylight_min": 53,
-   "score": 60,
-   "band": "Good",
-   "weekend_or_holiday": true
-  }
- ],
+ "deepest_2026_daylight_lows_remaining_top8": [],
  "king_season_oct26_mar27_lowest5_daylight": [
   {
    "date": "2026-12-24",
@@ -2028,7 +2015,7 @@
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 292
+   "count": 293
   },
   {
    "commonName": "Gumboot Chiton",
@@ -2043,22 +2030,22 @@
   {
    "commonName": "Monterey Dorid",
    "scientificName": "Doris montereyensis",
-   "count": 77
+   "count": 76
   },
   {
    "commonName": "Noble Dorid",
    "scientificName": "Peltodoris nobilis",
-   "count": 69
+   "count": 70
   },
   {
    "commonName": "San Diego Dorid",
    "scientificName": "Diaulula sandiegensis",
-   "count": 61
+   "count": 60
   },
   {
    "commonName": "Hilton's Aeolid",
    "scientificName": "Phidiana hiltoni",
-   "count": 52
+   "count": 53
   },
   {
    "commonName": "Mossy Chiton",

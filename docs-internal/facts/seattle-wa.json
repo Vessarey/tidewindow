@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-26",
+ "generated_on": "2026-12-27",
  "source": "NOAA CO-OPS station 9447130 (Seattle) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "seattle-wa",
@@ -1928,6 +1928,11 @@
    "count": 2
   },
   {
+   "commonName": "Nanaimo Dorid",
+   "scientificName": "Acanthodoris nanaimoensis",
+   "count": 2
+  },
+  {
    "commonName": "Barnacle-eating Dorid",
    "scientificName": "Onchidoris bilamellata",
    "count": 2
@@ -1945,11 +1950,6 @@
   {
    "commonName": null,
    "scientificName": "Aeolidia",
-   "count": 1
-  },
-  {
-   "commonName": "Nanaimo Dorid",
-   "scientificName": "Acanthodoris nanaimoensis",
    "count": 1
   },
   {
