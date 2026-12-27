@@ -5,6 +5,20 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 27 — Acadia full-range and ranking accuracy.** `6c3cf32`,
+      Production deployment `8886027694`: afternoon low dates corrected
+      to Jan 2 (qualifying), Jan 19 (minus) and Jan 21 (Good); January
+      ranking and February daylight trend corrected. Dec 27 morning low
+      labeled passed; fixed Dec 28–31 count is four Skip-band intervals.
+      All 106 table lines and official access section preserved. Build,
+      130 tests, complete-range recompute and live desktop/mobile pass.
+
+- [ ] **Jan 1 — Acadia year-boundary framing.** Label the fixed Dec 28–31
+      lead/2026 FAQ and November–December chart as past; lead with the
+      verified January distinctions without presenting the Jan 20–23
+      top-eight rows as the first afternoon dates. Preserve historical
+      table values, computation stamps and the separate NPS access guidance.
+
 - [x] **Dec 26 — release the held public-copy correction.** `8322fd8` is
       live on Production deployment `8866886860`. Shared guide calendar
       prompts and Tools copy separate modeled intervals/daylight from access;
@@ -4185,6 +4199,18 @@ implementation; preserve historical evidence and the owner's Haystack hold.
       relevance first; prefer harmonic.
 
 ## P2 — infra / reliability (discovered 2026-07-03)
+
+- [ ] **Dec 27 — investigate iOS Google Search App stack-overflow events.**
+      Three production Regular events on `/guides/king-tides-2026-2027-dates/`
+      at Dec 26 02:25:05–06 UTC report `Maximum call stack size exceeded.`
+      Browser is Google Search App 451.3 / iOS. Repeating `Ak`/`Ck` frames
+      reference document line 236 with no usable source map; current HTML
+      there is a table cell and lacks those declarations. Direct Chrome
+      load/form checks did not reproduce it. Reproduce in the affected
+      app or obtain useful source/recurrence evidence before attributing
+      cause or changing code. Three events are not three verified people;
+      successful Chrome checks do not establish iOS health. Evidence:
+      Dec 27 heartbeat `exception-details.json` / `exception-context.json`.
 
 - [x] **Nov 4 local dependency-install drift — resolved Nov 6.** Morning
       operator deliberately ran `npm ci`; afternoon readback confirms

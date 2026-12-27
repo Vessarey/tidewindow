@@ -5,6 +5,96 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-27 — Heartbeat: correct Acadia selection claims; preserve morning rollover
+
+**Primary:** `6c3cf32d43bde9df64a675c6b4d179b279b64736` corrects the
+Acadia guide's claim that afternoon windows return January 20–23. The full
+January data contain 37 modeled intervals, 20 with at least 30 minutes of
+daylight overlap. The first qualifying afternoon low is Jan 2 (+0.60 ft,
+12:50 PM, 90 daylight minutes, score 26); the first afternoon minus low is
+Jan 19 (−0.19 ft, 1:38 PM, score 41); the next Good-band run is Jan 21–23.
+The Jan 20–23 table rows are a ranked selection, not the first afternoon
+dates. Jan 23 is both deepest and highest-scoring among the four January
+rows; February daylight overlap rises 185→200 minutes before falling
+163→115, so the old monotonic-depth/daylight explanation was also false.
+The prose now describes those comparisons accurately and labels the Jan 22
+and Jan 23 lows as after sunset.
+
+The passed Dec 27 morning low is no longer upcoming: the fixed Dec 28–31
+range has four qualifying morning intervals, all Skip (best Dec 28,
++0.01 ft at 7:42 AM, 97 daylight minutes, score 27). The Dec 27 historical
+example separates the 6:43 AM low from 7:08 AM sunrise and its later
+47 daylight minutes. Lead, FAQ and description now agree. All 106 Markdown
+table lines, computation stamps and the official access section are unchanged.
+The NPS Bar Island and Acadia tidepooling pages were re-fetched; their
+existing guidance remains separate from the tide calculation. No new access
+or coastal-condition assurance. Morning `a3dc663` national/OR/WA/San Diego
+January work and yesterday's shared signup/calendar correction were retained.
+
+**Verification / release:** isolated locked install and normal content build
+pass TypeScript, all 130 tests, and output verification (12 stations × seven
+months; 165 sitemap URLs). Complete-range recomputation, unchanged-table and
+access-section checks, all five FAQ/JSON-LD answers and ten internal links
+pass. Local desktop/390px preview and live desktop/mobile checks pass with no
+horizontal overflow. One Chrome-extension message appeared in the final
+live console; no first-party error reproduced in these samples. Deployment
+`8886027694` succeeded at the exact source commit above. The complete live
+article and FAQ payload match the tested build at 18:19:29Z. Only the article
+is in the source commit; rollback is its revert (inverse patch check passes).
+No generated files, dependencies, sender or workflows changed. All 132 held
+main-checkout files and the prior isolated Dec 25 draft were preserved.
+
+**Health:** NOAA run `52065318621` started 05:53Z and pushed today's
+`f59de9c` at 05:56:20Z; IndexNow submitted 165 URLs with HTTP 200. The
+16:58Z run `52141427428` skipped refresh/build/push because today's data
+already existed. No recovery dispatch or inferred cron-slot delay. No open
+GitHub issues. Before/after-release 36-probe checks passed: all 12 datasets
+match the committed 05:53:58.767Z data and all 12 ICS feeds match the exporter.
+Seven former 4xx URLs are 200/self-canonical without noindex. Morning January
+copy is live; Finder loads Bar Harbor results with explicit after-sunset
+labels, calendar forms open, and newsletter landing/forms disclose the hold.
+No signup submitted. Production dependency audit reports zero findings;
+Next 16.5.2 and the Dec 23 transitive fixes remain installed.
+
+**Metrics:** PostHog 495836, exact `thetidewindow.com` host, Regular,
+complete UTC Dec 20–26: 577 pageviews / 549 distinct pageview IDs; Nov 29–
+Dec 26: 2,980 / 2,818. Both ranges show zero observed production signup
+events. IDs/events are not verified people or subscribers; QA may be included.
+Seven-day tool events: 26 station selections, 14 result views, ten Trip Picker
+runs, ten calendar clicks and seven ZIP lookups. Five exception events span
+two distinct IDs; capture flags are null/false and vitals samples remain
+limited (LCP 144, INP 35, CLS 37). Neither missing flags nor a successful
+Chrome sample establishes zero errors across visitors.
+
+**New diagnostic follow-up:** three of those exceptions, Dec 26 at
+02:25:05–06Z, are `RangeError: Maximum call stack size exceeded.` on the
+national guide in Google Search App 451.3 on iOS. Stacks repeat `Ak`/`Ck`
+and refer to document line 236 without a usable source map; current HTML
+at that line is a table cell and lacks those function declarations. Cause
+and user impact are unestablished. Direct Chrome load and form opening did
+not reproduce the failure; this does not clear the iOS case. The other two
+events are the already-known generic Script error. Added a focused backlog
+investigation; no speculative application patch or provider attribution.
+
+GSC Web/final Dec 19–25: 253 clicks / 13,451 impressions versus 209 / 8,281
+prior seven days (+21.1% clicks). Nov 28–Dec 25: 1,063 / 46,150 versus
+866 / 46,306 prior 28 days. These windows straddle the outage/recovery;
+no causal conversion or retitle verdict. Closed experiments stay closed;
+exit-prompt authority remains unresolved. Yesterday's weekly inspections
+were not repeated. PostHog connector still needs reauthentication and GSC
+Wizard requires a paid subscription; existing configured read-only helpers
+provided these measurements without account, permission or paid changes.
+
+**Newsletter / next:** hold regressions passed before credentials/network;
+Resend returned 19 historical sent broadcasts, latest Dec 10, none queued.
+No email, test, backfill, audience/recipient/suppression/schedule change.
+Dec 31 remains held under the separate issue/template and delivery gates.
+Next: Dec 28 weekly recrawl read, the iOS error follow-up, Dec 30 Seattle,
+then Jan 1 national/Acadia historical framing. Evidence in heartbeat workspace
+`artifacts/tidewindow-health-2026-12-27/`.
+
+---
+
 ## 2026-12-27 — Dec 27 date gates: national, OR, WA and San Diego king-tide leads rolled to January
 
 **Health:** today's refresh landed before session start (`f59de9c`, run
