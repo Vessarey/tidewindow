@@ -5,6 +5,14 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 28 — held newsletter year-boundary labels corrected.**
+      Source `cc029c6`, Production deployment `8910740190`: Dec 31–Jan 6
+      HTML/plain headings and subject now distinguish 2026 from 2027.
+      Same-year output unchanged. Red/green regression, fresh and committed
+      builds, 131 tests, six-interval recompute, eight links and desktop/mobile
+      preview pass. All 132 held files preserved. Delivery remains held;
+      this correction does not authorize the Dec 31 issue or a test email.
+
 - [x] **Dec 27 — Acadia full-range and ranking accuracy.** `6c3cf32`,
       Production deployment `8886027694`: afternoon low dates corrected
       to Jan 2 (qualifying), Jan 19 (minus) and Jan 21 (Good); January

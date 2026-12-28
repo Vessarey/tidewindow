@@ -5,6 +5,77 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-28 — Heartbeat: correct the held newsletter's year boundary
+
+**Primary:** `cc029c6e86326a2fd201164299de311ea61ca55a` fixes the Dec 31
+preview's false `Dec 31 - Jan 6, 2026` heading. Cross-year issue headings
+and subjects now name both years: `Dec 31, 2026 - Jan 6, 2027`.
+Same-year output stays unchanged. Only date formatting and its regression
+test changed. The independent delivery hold is untouched; no email sent,
+queued, enabled or backfilled, and no recipient/suppression/schedule change.
+The morning weekly inspection and three-brief queue refill were retained,
+not repeated.
+
+**Validation / release:** the regression fails on the prior formatter and
+passes on the fix. Isolated locked install, required fresh-data build and
+final committed-data build pass TypeScript, 131 tests and verify-output
+(12 stations × seven months; 165 sitemap URLs). Both HTML/plain previews
+from `cc549f2` retain the same six Good-or-better intervals across Monterey,
+La Jolla and San Diego; independent recompute and complete before/after
+comparison show only the date heading/subject changed. Desktop/390px
+preview review passes; all eight links return 200. Official NPS Cabrillo
+hours and the NWS forecast directory were reread; existing access/daylight
+caveats remain separate from the modeled interval. This is not a future
+conditions assurance or clearance of the independent Dec 31 issue gate.
+Production deployment `8910740190` succeeded at the exact source revision
+above, 18:19:29Z. All 36 post-release probes pass. Rollback is the source
+commit's revert; inverse-patch check passes. No generated-data, dependency,
+public-article, access-rule or workflow changes. All 132 held main-checkout
+files remain byte-identical.
+
+**Health:** scheduled NOAA run `52242283505` began 06:47:22Z, produced
+`cc549f2`, and pushed at 06:51:00Z; IndexNow submitted 165 URLs with HTTP
+200. The 17:53Z run `52352055430` correctly skipped. No recovery dispatch,
+inferred slot delay or open GitHub issue. All 12 live datasets match the
+committed 06:48:26.770Z data; all 12 ICS feeds match the exporter. This
+morning's four former 4xx URLs and Trip Picker are 200/self-canonical with
+no noindex. Chrome desktop/390px Finder selection/filter/form opening,
+Trip Picker year-crossing dates and reversed-date guard, newsletter hold
+and national January lead pass, with no page errors or submitted forms.
+QA URLs carry an operator_qa campaign marker. Production dependency audit
+reports zero findings; Next stays 16.5.2. The development-tool audit is not
+claimed clean.
+
+**Metrics:** PostHog 495836, exact `thetidewindow.com`, Regular, complete
+UTC Dec 21–27: 746 pageviews / 712 distinct pageview IDs; Nov 30–Dec 27:
+2,860 / 2,702. Zero observed production signup events in either window.
+Events/IDs are not verified people/subscribers; prior QA may be included.
+Seven-day actions: 27 station selections, 15 result views, ten Trip Picker
+runs, 12 calendar clicks and seven ZIP lookups. Five exception events span
+two IDs. Capture flags remain null/false and vitals samples limited;
+these do not establish zero errors. The iOS Google Search App recurrence
+query through this check returns only the three known Dec 26 UTC events.
+Cause/impact remain unresolved; Chrome success does not clear that app.
+
+GSC Web/final Dec 20–26: 308 clicks / 17,178 impressions versus 200 / 7,663
+prior seven days. Nov 29–Dec 26: 1,062 / 48,194 versus 933 / 48,187 prior
+28 days. All 28 date rows returned. These windows straddle outage/recovery;
+no causal experiment verdict. Closed experiments stay closed and the
+exit-intent authority question remains unresolved. Existing configured
+read-only helpers supplied metrics; PostHog connector still requires
+reauthentication and GSC Wizard payment. No account or paid change.
+
+**Newsletter / next:** Resend returned 19 historical sent broadcasts,
+latest Dec 10, none queued. Hold regressions still block before data,
+credentials or network even with owner-reviewed. Dec 31 requires fresh
+independent issue/advisory/delivery checks and separate authorization to
+remove the guard. Next editorial work remains the morning year-boundary
+briefs, then Dec 30 Seattle and Jan 1 national/Acadia date gates. Evidence,
+local HTML/plain preview and deployment record are in heartbeat workspace
+`artifacts/tidewindow-health-2026-12-28/`.
+
+---
+
 ## 2026-12-28 — Weekly indexing read passes; P1 queue refilled with three year-boundary briefs
 
 **Health:** today's refresh landed before session start (`cc549f2`, run
