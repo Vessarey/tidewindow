@@ -5,6 +5,64 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-28 — Weekly indexing read passes; P1 queue refilled with three year-boundary briefs
+
+**Health:** today's refresh landed before session start (`cc549f2`, run
+52242283505 at 06:47Z, full 3m42s; the 10:26Z slot completed as a skip).
+No recovery dispatch or inferred cron-slot delay. Live gate: homepage,
+sitemap, Monterey station JSON (`/data-json/stations/monterey-ca.json`)
+and Monterey ICS all 200 with expected bodies. No open GitHub issues.
+Held working-tree files preserved via `--autostash` pull, none committed.
+
+**Weekly §2a′ indexing read (due today):** `inspect 40` samples 34
+Submitted-and-indexed, 4 "Blocked due to other 4xx issue", 2
+"Discovered – currently not indexed" — well inside the one-third
+threshold, and no guide or tool is Discovered-not-indexed, so §2a′ does
+not claim the run. The four blocked URLs (`/beaches/wa/`,
+`/beaches/or/newport-or/2026-11/`, `/guides/best-tide-pools-oregon-2026/`,
+`/guides/why-summer-lowest-tides-happen-at-dawn-pacific/`) all serve 200
+live today with inbound links already present from well-crawled guides;
+their last Google crawl is Dec 21–22, inside the outage window, so this
+is recrawl lag, not a current fault. The two never-indexed URLs are the
+new 2027-01 Port Orford and San Diego month pages (normal new-page lag).
+Trip Picker serves 200. Recheck the four at next week's read; escalate to
+a crawl-paths run only if they stay blocked after Google recrawls them.
+
+**Primary (§2a queue refill):** the P1 queue held two open writeable
+items — below the three-item floor. Fresh `flywheel 28` / `queries 28` /
+`pages 28` reads (Nov 29–Dec 26, 1,908 disclosed rows) back three new
+briefs, all existing URLs whose 2026-scoped titles or charts expire at
+the year boundary: Port Townsend (generic tides cluster 181 impressions,
+positions 9.0–10.4, chart ends Dec 31), Cabrillo (`cabrillo tide pools
+tide chart` 45 impressions / 8.1, no dated chart lead), and La Jolla /
+Scripps (`scripps pier tide chart` 22 / 11.0, chart ends Dec 31, ranked
+2026 lead). Fact-sheet readiness for January 2027 verified in every
+station sheet. The "lowest tide of the year 2027" cluster (31
+impressions / 11.8) was considered and rejected: fact sheets only cover
+through Jan 2027 plus the king season, so a full-2027 ranking cannot
+pass the complete-range gate — reconsider when the pipeline carries the
+full year. Queue now holds five open items.
+
+**Metrics:** PostHog host-filtered pageviews Dec 22–27:
+35 / 117 / 130 / 143 / 206 / 164 (Dec 26 remains the post-outage best);
+23 by ~13Z today. `newsletter_signup` 28d: zero. Seven-day tool events:
+27 station selections, 15 result views, 10 Trip Picker runs. Referrers
+7d: Google 388, direct 209, DuckDuckGo 58, Yahoo 23, Bing 21. GSC
+Nov 29–Dec 26 top pages: Seattle 2026-12 month page 129 clicks (pos
+3.9), SD king guide 97, WA king guide 90, national dates 84, OR king
+guide 69 — the king-tide cluster still carries the property.
+
+**Notes for tomorrow:** (1) Dec 29 is a normal run — first editorial
+task is one of the five P1 briefs (the three Dec 28 year-boundary rolls
+are the most time-sensitive; Port Townsend first); (2) Dec 30 Seattle
+guide date gate as queued; (3) Jan 1 gates: Acadia year-boundary
+framing (P0) and the national guide historical heading; (4) newsletter
+hold unchanged — Dec 31 Thursday send remains subject to the
+independent issue/template and delivery gates; (5) iOS Google Search
+App stack-overflow investigation still open in backlog.
+
+---
+
 ## 2026-12-27 — Heartbeat: correct Acadia selection claims; preserve morning rollover
 
 **Primary:** `6c3cf32d43bde9df64a675c6b4d179b279b64736` corrects the

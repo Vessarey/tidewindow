@@ -1206,6 +1206,76 @@ with the date; add discoveries at the appropriate tier.
 
 ## P1 — content queue (one per day max; ≤5/week)
 
+<!-- operator-2026-12-28-refill:start -->
+**Dec 28 operator refill — three ready assignments.** The queue held two
+open writeable items (Pacific Grove, Pillar Point), below §2a's three-item
+floor. Fresh `flywheel 28` / `queries 28` / `pages 28` reads cover
+**Nov 29–Dec 26 inclusive Pacific dates, Web/final** (1,908 disclosed API
+rows; displayed rows are top-40 per report, so absent rows are not proof of
+zero). All three targets are existing URLs whose 2026-scoped titles, leads
+or charts expire at the year boundary (Jan 1, four days out); no new
+competing URL, no title/conversion experiment beyond honest year-scope
+maintenance. Selected query subtotals are property-wide, not query-by-page
+attribution. Small totals do not predict a traffic gain. Fact-sheet
+readiness verified Dec 28: every station sheet carries `jan_2027`,
+`daily_extremes_current_and_next_month` and the Oct26–Mar27 king-season
+fields, so each brief is writeable this week without pipeline changes.
+Owner-held working-tree files remain excluded as targets.
+
+- [ ] **Port Townsend — roll the 2026 chart promise into January 2027.**
+      Target existing `port-townsend-fort-worden-tide-pools-2026` (title
+      "Port Townsend Tide Chart 2026…"; Dec 4 refresh charts Dec 4–31
+      only). Flywheel cluster, all zero clicks: `port townsend tides`
+      **107 impressions / position 10.4**; `tides port townsend`
+      **52 / 9.0**; `low tide port townsend` **22 / 9.1**. Subtotal
+      **0 clicks / 181 impressions**. Guide absent from the top-40 page
+      rows; month pages 2026-12 **4 / 54 / 3.1** and 2027-01
+      **4 / 62 / 4.7**. From Jan 1 both the promised complete chart and
+      the title year are past. Add the complete January 2027 H/L chart
+      from Port Townsend 9444900 facts (keep Sep–Oct and December tables
+      as labeled history), roll the title/description year scope honestly
+      (maintenance, not a retitle experiment — still record the baseline
+      above for §5), re-verify the zero-daylight and first-Good-2027
+      claims over the complete committed range, re-fetch Fort Worden /
+      county / Discover Pass sources at write time, and update the Glass
+      Beach companion description where it names the chart's end date.
+
+- [ ] **Cabrillo — answer the tide-chart intent and roll to 2027.**
+      Target existing `cabrillo-tide-pools-2026` (title "…in 2026…",
+      updated Nov 21). Queries: `cabrillo tide pools tide chart`
+      **0 / 45 / 8.1** (flywheel); `cabrillo tide pools san diego`
+      **2 / 4 / 11.5**. The guide's gate-hours framing is its strength;
+      the chart intent asks for dated rows it does not currently lead
+      with. Add a complete current-plus-January-2027 in-hours low-tide
+      chart from San Diego 9410170 facts intersected with Cabrillo NM
+      hours re-fetched at write time (last verified Dec 27: 9 AM–5 PM,
+      tidepools 4:30 PM), roll the lead/FAQ year framing, keep passed
+      2026 selections as labeled history, and keep the existing SD
+      king-tides guide link as the high-water destination. Posted hours
+      and tide predictions do not establish access; preserve the
+      station-versus-shore distinction and no-take rules.
+
+- [ ] **La Jolla / Scripps — extend the chart past its Dec 31 cliff.**
+      Target existing `la-jolla-tide-pools-best-dates-2026` (title "The
+      Best Dates of 2026, Ranked", updated Nov 18; chart covers Nov 18–
+      Dec 31; Scripps Pier naming already present). Queries:
+      `scripps pier tide chart` **0 / 22 / 11.0** (flywheel); page
+      baseline **6 clicks / 448 impressions / position 7.1** (28d).
+      Month pages: 2026-12 **15 / 1,215 / 4.2**, 2027-01
+      **4 / 196 / 5.3**. The ranked-2026 lead and the Dec 22–25 framing
+      expire Jan 1 and the chart promise goes stale. Recompute the
+      remaining selection and a January 2027 chart from La Jolla 9410230
+      facts, label the 2026 ranked tables as history with their computed
+      dates, roll lead/description/FAQ year framing honestly, and
+      re-fetch the existing access/parks sources at write time. Keep
+      daylight-overlap, daylight-at-the-low and access claims distinct.
+
+Caps and rules as always: one article per day, ≤5/week, recompute from
+same-day facts at implementation, preserve slugs and original dates, set
+`updated:` only for real edits, complete-range checks before any
+"first/only/deepest/last" claim, and the normal build + number/link gates.
+<!-- operator-2026-12-28-refill:end -->
+
 <!-- heartbeat-2026-12-09-refill:start -->
 **Dec 9 heartbeat refill — five ready assignments.** Morning sneaker-wave
 work left only sea-glass and Sunset Bay, below §2a's three-item floor.
