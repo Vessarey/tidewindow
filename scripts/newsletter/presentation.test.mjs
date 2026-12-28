@@ -117,3 +117,23 @@ test("missing species names and solar data never become null labels", () => {
   assert.equal(speciesLabel({ commonName: " ", scientificName: null }), "Unidentified taxon");
   assert.match(windowDetails({ windowStartLocal: "1 PM", windowEndLocal: "3 PM", daylightMin: 0, sunset: null }), /Sunset unavailable/);
 });
+
+test("issue headings and subjects distinguish both years across New Year", t => {
+  const dir = sandbox(t);
+  fs.mkdirSync(path.join(dir, "public/data-json/stations"), { recursive: true });
+  fs.writeFileSync(path.join(dir, "public/data-json/index.json"), JSON.stringify({ stations: [] }));
+  for (const [start, range, subjectRange] of [
+    ["2026-12-24", "Dec 24 - Dec 30, 2026", "Dec 24-Dec 30"],
+    ["2026-12-31", "Dec 31, 2026 - Jan 6, 2027", "Dec 31, 2026 - Jan 6, 2027"],
+    ["2027-01-01", "Jan 1 - Jan 7, 2027", "Jan 1-Jan 7"],
+  ]) {
+    const r = run(dir, "--dry-run", `--start=${start}`);
+    assert.equal(r.status, 0, r.stderr);
+    assert.ok(r.stdout.includes(`Issue range: ${range}`));
+    for (const ext of ["html", "txt"]) {
+      const output = fs.readFileSync(path.join(dir, `docs-internal/newsletter-drafts/${start}-minus-tide-alert.${ext}`), "utf8");
+      assert.ok(output.includes(`Tide intervals for ${range}`), `${start} ${ext} heading`);
+      assert.ok(output.includes(`Minus Tide Alert, ${subjectRange}:`), `${start} ${ext} subject`);
+    }
+  }
+});

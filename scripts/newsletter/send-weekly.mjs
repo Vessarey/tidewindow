@@ -89,7 +89,11 @@ function fmtDay(dateStr) {
   return `${MONTHS[m - 1]} ${d}`;
 }
 const end = addDays(start, 6);
-const rangeLabel = `${fmtDay(start)} - ${fmtDay(end)}, ${start.slice(0, 4)}`;
+const crossesYear = start.slice(0, 4) !== end.slice(0, 4);
+const rangeLabel = crossesYear
+  ? `${fmtDay(start)}, ${start.slice(0, 4)} - ${fmtDay(end)}, ${end.slice(0, 4)}`
+  : `${fmtDay(start)} - ${fmtDay(end)}, ${start.slice(0, 4)}`;
+const subjectRange = crossesYear ? rangeLabel : `${fmtDay(start)}-${fmtDay(end)}`;
 
 // ------------------------------------------------------------- select data
 
@@ -153,8 +157,8 @@ function accessText(meta) {
 }
 
 const subject = bestOverall
-  ? `Minus Tide Alert, ${fmtDay(start)}-${fmtDay(end)}: ${bestOverall.meta.officialName} hits ${bestOverall.best.lowHeight.toFixed(2)} ft ${bestOverall.best.weekday}`
-  : `Minus Tide Alert, ${fmtDay(start)}-${fmtDay(end)}: a quiet week on the coast`;
+  ? `Minus Tide Alert, ${subjectRange}: ${bestOverall.meta.officialName} hits ${bestOverall.best.lowHeight.toFixed(2)} ft ${bestOverall.best.weekday}`
+  : `Minus Tide Alert, ${subjectRange}: a quiet week on the coast`;
 
 const muted = "color:#5c6f76;font-size:13px;line-height:1.5;";
 const htmlParts = [];
