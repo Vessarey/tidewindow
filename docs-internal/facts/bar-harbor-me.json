@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-27",
+ "generated_on": "2026-12-28",
  "source": "NOAA CO-OPS station 8413320 (Bar Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "bar-harbor-me",
@@ -369,18 +369,6 @@
   }
  ],
  "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Sun",
-   "low_ft": -0.194,
-   "low_time_local": "6:43 AM",
-   "window_local": "5:30 AM–7:55 AM",
-   "arrive_by_local": "5:43 AM",
-   "daylight_min": 47,
-   "score": 33,
-   "band": "Skip",
-   "weekend_or_holiday": true
-  },
   {
    "date": "2026-12-28",
    "weekday": "Mon",
@@ -1984,20 +1972,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-27",
-   "weekday": "Sun",
-   "low_ft": -0.194,
-   "low_time_local": "6:43 AM",
-   "window_local": "5:30 AM–7:55 AM",
-   "arrive_by_local": "5:43 AM",
-   "daylight_min": 47,
-   "score": 33,
-   "band": "Skip",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 118,
-   "min_to_sun_edge": -25
-  },
-  {
    "date": "2026-12-28",
    "weekday": "Mon",
    "low_ft": 0.013,
@@ -2066,6 +2040,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 244,
    "min_to_sun_edge": -33
+  },
+  {
+   "date": "2027-01-21",
+   "weekday": "Thu",
+   "low_ft": -1.332,
+   "low_time_local": "3:35 PM",
+   "window_local": "1:50 PM–5:15 PM",
+   "arrive_by_local": "2:35 PM",
+   "daylight_min": 157,
+   "score": 64,
+   "band": "Good",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 233,
+   "min_to_sun_edge": 52
   }
  ],
  "species_last60d_5km": [
@@ -2080,11 +2068,6 @@
    "count": 4
   },
   {
-   "commonName": "Fuzzy Onchidoris",
-   "scientificName": "Onchidoris muricata",
-   "count": 2
-  },
-  {
    "commonName": "Northern Lacuna",
    "scientificName": "Lacuna vincta",
    "count": 2
@@ -2093,6 +2076,11 @@
    "commonName": "Atlantic Dogwhelk",
    "scientificName": "Nucella lapillus",
    "count": 2
+  },
+  {
+   "commonName": "Fuzzy Onchidoris",
+   "scientificName": "Onchidoris muricata",
+   "count": 1
   },
   {
    "commonName": "Flat Periwinkle",
@@ -2107,11 +2095,6 @@
   {
    "commonName": "Sea Lemon",
    "scientificName": "Archidoris pseudoargus",
-   "count": 1
-  },
-  {
-   "commonName": "Red-fingered Coryphella",
-   "scientificName": "Coryphella verrucosa",
    "count": 1
   },
   {

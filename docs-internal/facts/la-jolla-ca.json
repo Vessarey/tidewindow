@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-27",
+ "generated_on": "2026-12-28",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -368,20 +368,7 @@
    "weekend_or_holiday": false
   }
  ],
- "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Sun",
-   "low_ft": -0.818,
-   "low_time_local": "6:04 PM",
-   "window_local": "3:35 PM–8:45 PM",
-   "arrive_by_local": "5:04 PM",
-   "daylight_min": 75,
-   "score": 55,
-   "band": "Fair",
-   "weekend_or_holiday": true
-  }
- ],
+ "deepest_2026_daylight_lows_remaining_top8": [],
  "king_season_oct26_mar27_lowest5_daylight": [
   {
    "date": "2027-01-21",
@@ -1940,20 +1927,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-27",
-   "weekday": "Sun",
-   "low_ft": -0.818,
-   "low_time_local": "6:04 PM",
-   "window_local": "3:35 PM–8:45 PM",
-   "arrive_by_local": "5:04 PM",
-   "daylight_min": 75,
-   "score": 55,
-   "band": "Fair",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 252,
-   "min_to_sun_edge": -74
-  },
-  {
    "date": "2027-01-07",
    "weekday": "Thu",
    "low_ft": -0.782,
@@ -2022,13 +1995,27 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 247,
    "min_to_sun_edge": -16
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "Tue",
+   "low_ft": 0.35,
+   "low_time_local": "5:44 PM",
+   "window_local": "4:00 PM–7:30 PM",
+   "arrive_by_local": "4:44 PM",
+   "daylight_min": 63,
+   "score": 20,
+   "band": "Skip",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 250,
+   "min_to_sun_edge": -41
   }
  ],
  "species_last60d_5km": [
   {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
-   "count": 60
+   "count": 58
   },
   {
    "commonName": "Leopard Dorid",
@@ -2038,22 +2025,22 @@
   {
    "commonName": "Hunchback Doris",
    "scientificName": "Atagema alba",
-   "count": 38
-  },
-  {
-   "commonName": "Spanish Shawl",
-   "scientificName": "Flabellinopsis iodinea",
-   "count": 30
+   "count": 40
   },
   {
    "commonName": null,
    "scientificName": "Luisella telja",
-   "count": 30
+   "count": 31
+  },
+  {
+   "commonName": "Spanish Shawl",
+   "scientificName": "Flabellinopsis iodinea",
+   "count": 29
   },
   {
    "commonName": "Lesser Two-spot Octopus",
    "scientificName": "Octopus bimaculoides",
-   "count": 24
+   "count": 23
   },
   {
    "commonName": null,
@@ -2061,19 +2048,19 @@
    "count": 23
   },
   {
+   "commonName": "Verrill's Two-spot Octopus",
+   "scientificName": "Octopus bimaculatus",
+   "count": 22
+  },
+  {
    "commonName": "Salt-and-pepper Doris",
    "scientificName": "Aegires albopunctatus",
-   "count": 22
+   "count": 20
   },
   {
    "commonName": "Yellow Umbrella Slug",
    "scientificName": "Tylodina fungina",
-   "count": 22
-  },
-  {
-   "commonName": "Verrill's Two-spot Octopus",
-   "scientificName": "Octopus bimaculatus",
-   "count": 22
+   "count": 19
   }
  ]
 }

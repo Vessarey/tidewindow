@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-27",
+ "generated_on": "2026-12-28",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2035,7 +2035,7 @@
   {
    "commonName": "Leafy Hornmouth",
    "scientificName": "Ceratostoma foliatum",
-   "count": 31
+   "count": 32
   },
   {
    "commonName": "East Pacific Red Octopus",
@@ -2055,7 +2055,7 @@
   {
    "commonName": "White-speckled Dorid",
    "scientificName": "Doriopsilla fulva",
-   "count": 24
+   "count": 23
   },
   {
    "commonName": "Veiled Chiton",

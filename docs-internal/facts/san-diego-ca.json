@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-27",
+ "generated_on": "2026-12-28",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -368,20 +368,7 @@
    "weekend_or_holiday": false
   }
  ],
- "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Sun",
-   "low_ft": -0.789,
-   "low_time_local": "6:07 PM",
-   "window_local": "3:45 PM–8:40 PM",
-   "arrive_by_local": "5:07 PM",
-   "daylight_min": 65,
-   "score": 53,
-   "band": "Fair",
-   "weekend_or_holiday": true
-  }
- ],
+ "deepest_2026_daylight_lows_remaining_top8": [],
  "king_season_oct26_mar27_lowest5_daylight": [
   {
    "date": "2027-01-21",
@@ -1940,20 +1927,6 @@
  },
  "golden_hour_overlaps_next120d_top6": [
   {
-   "date": "2026-12-27",
-   "weekday": "Sun",
-   "low_ft": -0.789,
-   "low_time_local": "6:07 PM",
-   "window_local": "3:45 PM–8:40 PM",
-   "arrive_by_local": "5:07 PM",
-   "daylight_min": 65,
-   "score": 53,
-   "band": "Fair",
-   "weekend_or_holiday": true,
-   "sun_azimuth_at_low": 252,
-   "min_to_sun_edge": -77
-  },
-  {
    "date": "2027-01-07",
    "weekday": "Thu",
    "low_ft": -0.74,
@@ -2022,6 +1995,20 @@
    "weekend_or_holiday": false,
    "sun_azimuth_at_low": 247,
    "min_to_sun_edge": -20
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "Tue",
+   "low_ft": 0.401,
+   "low_time_local": "5:48 PM",
+   "window_local": "4:10 PM–7:20 PM",
+   "arrive_by_local": "4:48 PM",
+   "daylight_min": 53,
+   "score": 17,
+   "band": "Skip",
+   "weekend_or_holiday": false,
+   "sun_azimuth_at_low": 251,
+   "min_to_sun_edge": -45
   }
  ],
  "species_last60d_5km": [
@@ -2071,8 +2058,8 @@
    "count": 1
   },
   {
-   "commonName": "File Limpet",
-   "scientificName": "Lottia limatula",
+   "commonName": "Pismo Clam",
+   "scientificName": "Tivela stultorum",
    "count": 1
   }
  ]
