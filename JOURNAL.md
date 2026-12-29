@@ -5,6 +5,64 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-29 — Port Townsend year-boundary roll (first of the three Dec 28 briefs)
+
+**Health:** today's refresh landed before session start (`767744b`, run
+52471279588 at 07:16Z, full 3m51s; the 10:05Z slot completed as a skip).
+No recovery dispatch needed. Live gate: homepage, sitemap, Port Townsend
+station JSON and ICS all 200 with expected bodies. No open GitHub issues.
+Held working-tree files preserved via `--autostash` pull; none committed.
+
+**Primary (§2e, Dec 28 refill brief 1 of 3):** `c6f6919` rolls
+`port-townsend-fort-worden-tide-pools-2026` across the year boundary.
+Added the complete January 2027 chart from the Dec 29 fact sheets: 58 lows
+and 58 highs across all 31 dates, 17 minus tides all between 5:40 and
+11:28 PM (after sunset throughout — sunsets 4:28→5:09 PM), deepest
+−2.88 ft Thu Jan 21 at 9:02 PM, highest high +9.81 ft Jan 24 at 6:22 AM.
+Re-verified over the complete committed windows (which now reach
+2028-01-28): zero daylight-qualifying 2026 windows after Oct 7; January
+2027 has six qualifying windows (Jan 16–18, 29–31), the best Jan 18
+−1.46 ft at 6:32 PM score 59 Fair with the low after the 4:49 PM sunset;
+first Good-band window remains Feb 15 (−0.77 ft, 5:04 PM, score 65);
+deepest daylight-qualifying low of the king season remains Feb 17
+(−1.64 ft, Fair). Title/description year scope rolled to 2027 — honest
+maintenance, not a retitle experiment; §5 baseline recorded: cluster
+`port townsend tides` 107 impr / pos 10.4, `tides port townsend` 52 / 9.0,
+`low tide port townsend` 22 / 9.1 (0 clicks / 181 impressions subtotal,
+Nov 29–Dec 26), guide absent from top-40 page rows. Sources re-fetched at
+write time: parks.wa.gov (hours 6:30 a.m./8 a.m.–dusk; $10/$45),
+discoverpass.wa.gov (parking pass, drive-in access; non-motorized exempt),
+co.jefferson.wa.us (North Beach one-acre description). The "online store
+adds a processing fee" clause was CUT — it is on neither fetched page
+(can't verify → cut). Species snapshot refreshed to Dec 29 (Monterey
+Dorid 5, Mossy Chiton 3). December 2026 chart kept and relabeled
+"Archived"; the Sep–Oct, Labor Day and July records untouched. Glass
+Beach companion line now names the Jan 31, 2027 chart end (one-line edit,
+its `updated:` deliberately not bumped).
+
+**Gates:** plain `npm run build` green; verify-output OK (12 stations ×
+7 months, 165 sitemap URLs); facts/math/format/wording/gsc/access/
+newsletter suites all pass. Diff reviewed; only the two article files
+committed.
+
+**Metrics:** PostHog host-filtered pageviews Dec 22–28:
+35 / 117 / 130 / 143 / 206 / 164 / 130 (19 by ~13Z today).
+`newsletter_signup` 28d: 2 events (event counts, not verified people;
+QA may be included). Tool events 7d: 33 station selections, 16 result
+views, 13 trip picker runs. Top paths 7d: king-tide cluster still
+carries the property (national dates 161, OR 126, WA 72, SD 65 views).
+
+**Notes for tomorrow:** (1) Dec 30 Seattle guide date gate as queued;
+(2) Cabrillo and La Jolla year-boundary briefs are the next P1 items
+(queue holds four open items after today); (3) Jan 1 gates: monthly
+rollover (add 2027-02 to published-months.json per §2c staged rule),
+Acadia year-boundary framing (P0), national guide historical heading;
+(4) newsletter hold unchanged — the Dec 31 Thursday send remains subject
+to the independent issue/template and delivery gates; (5) iOS Google
+Search App stack-overflow investigation still open in backlog.
+
+---
+
 ## 2026-12-28 — Heartbeat: correct the held newsletter's year boundary
 
 **Primary:** `cc029c6e86326a2fd201164299de311ea61ca55a` fixes the Dec 31

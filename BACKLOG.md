@@ -1230,7 +1230,18 @@ readiness verified Dec 28: every station sheet carries `jan_2027`,
 fields, so each brief is writeable this week without pipeline changes.
 Owner-held working-tree files remain excluded as targets.
 
-- [ ] **Port Townsend — roll the 2026 chart promise into January 2027.**
+- [x] **Port Townsend — DONE 2026-12-29** (`c6f6919`): complete January
+      2027 chart added from same-day facts (58 lows/58 highs, 17
+      after-sunset minus tides, deepest −2.88 ft Jan 21), title/
+      description rolled to 2027 with the §5 baseline recorded in the
+      journal, zero-daylight-2026 and first-Good-2027 (Feb 15) claims
+      re-verified over the complete committed range, Fort Worden /
+      Discover Pass / Jefferson County sources re-fetched (unverifiable
+      processing-fee clause cut), December chart archived in place, and
+      the Glass Beach companion line updated to the Jan 31, 2027 end
+      date. Original brief follows.
+
+      **Port Townsend — roll the 2026 chart promise into January 2027.**
       Target existing `port-townsend-fort-worden-tide-pools-2026` (title
       "Port Townsend Tide Chart 2026…"; Dec 4 refresh charts Dec 4–31
       only). Flywheel cluster, all zero clicks: `port townsend tides`
