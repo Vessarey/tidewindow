@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-28",
+ "generated_on": "2026-12-29",
  "source": "NOAA CO-OPS station 9447130 (Seattle) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "seattle-wa",
@@ -51,6 +51,18 @@
    "score": 27,
    "band": "Skip",
    "weekend_or_holiday": true
+  },
+  {
+   "date": "2027-02-26",
+   "weekday": "Fri",
+   "low_ft": 0.6,
+   "low_time_local": "2:58 PM",
+   "window_local": "2:15 PM–3:40 PM",
+   "arrive_by_local": "1:58 PM",
+   "daylight_min": 85,
+   "score": 22,
+   "band": "Skip",
+   "weekend_or_holiday": false
   },
   {
    "date": "2027-02-25",
