@@ -64,6 +64,13 @@ without ever publishing a wrong number, a fake claim, or spam-pattern content.
   pointsbrain.com $pageview/$pageleave events from 2026-07-04→08-01 remain
   permanently (no person profiles, so not deletable) — when querying that
   window, filter $host to thetidewindow.com hosts so counts stay honest.
+  **Production scope applies to every metric**, including newsletter signups
+  and tool events: filter `properties.$host = 'thetidewindow.com'` and state
+  the traffic classification (use `Regular` for the regular-traffic report).
+  `Regular` alone does not exclude local QA. Keep unfiltered project totals
+  separate, and do not treat signup events as verified people or subscribers.
+  The Dec 29 reconciliation found both apparent signup events on a local
+  preview host and zero on the production host; see that journal entry.
   Core queries: pageviews by pathname, entry referrers (watch for
   chatgpt.com / perplexity.ai / bing), `newsletter_signup` by form, tool events
   (`station_selected`, `window_result_viewed`, `trip_picker_run`), signups ÷

@@ -5,6 +5,66 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-29 — Heartbeat: reconcile local signup events; production checks pass
+
+**Primary:** clarified production metric scope in AGENT_PLAYBOOK: apply the
+exact production host to signup/tool counts as well as pageviews, and report
+traffic classification. The morning's two `newsletter_signup` events both
+came from `127.0.0.1:4184` (one landing, one tool_gate), classified Regular.
+Neither is production; exact-host signup queries return zero. This resolves
+the morning QA caveat without claiming new people, subscribers or conversion.
+No event deletion, instrumentation/recipient change or experiment verdict.
+Morning Port Townsend/Glass Beach work was retained. No additional public
+content, app code, dependency, generated-data or workflow change.
+
+**Health:** NOAA run `52471279588` started 07:16:03Z and pushed today's
+`767744b` at 07:19:51Z. IndexNow submitted 165 URLs, HTTP 200. The 18:06Z
+run `52581934754` skipped as expected. No duplicate recovery dispatch,
+inferred cron-slot delay or open GitHub issues. Initial Production revision
+`0d22a4ea8519e26e4ec3a6f0db167480e007b0d7`, deployment `8931509271`, succeeded.
+All 36 live probes pass: 12 datasets match the committed 07:17:16.356Z data,
+12 ICS feeds match the exporter, and the core pages serve expected bodies.
+The four former 4xx URLs and Trip Picker are 200/self-canonical without
+noindex. Yesterday's weekly Google inspection was not repeated.
+
+Chrome desktop/390px Finder selection/filter/calendar-form opening, Trip
+Picker year-crossing dates and reversed-date guard, newsletter hold and
+national January lead pass without page errors or form submission. Morning
+Port Townsend title/chart is live; its six January qualifying dates and
+Feb 15 first-Good claim recompute correctly from the full committed range.
+Production-only dependency audit remains zero findings. Five newsletter
+regressions pass, including pre-credential/network hold, quiet-week fallback,
+null labels and yesterday's year-range correction. Documentation-only scope
+needs no application rebuild. All 132 held main-checkout files preserved.
+
+**Metrics:** PostHog project 495836, exact `thetidewindow.com`, Regular,
+complete UTC Dec 22–28: 892 pageviews / 855 distinct pageview IDs; Dec 1–28:
+2,736 / 2,592. Zero observed production signup events in both windows.
+Seven-day actions: 27 station selections, 15 result views, ten Trip Picker
+runs, 13 calendar clicks and seven ZIP lookups. Events/IDs are not verified
+people; production QA may be included. Five seven-day exception events span
+two IDs. No new captured iOS stack-overflow recurrence since the known three
+Dec 26 UTC events. Missing capture flags and limited vitals samples do not
+establish zero errors, and Chrome checks do not clear the affected iOS app.
+
+GSC Web/final Dec 21–27: 346 clicks / 19,918 impressions versus 197 / 7,066
+prior seven days; Nov 30–Dec 27: 1,068 / 49,764 versus 977 / 49,441 prior
+28 days. Date-dimension data returned all 28 dates. Outage/recovery confounds
+remain; no causal experiment verdict. Closed experiments stay closed and
+exit-intent authority remains unresolved. PostHog connector still needs
+reauthentication and GSC Wizard payment; configured read-only helpers worked.
+
+**Holds / next:** Resend lists 19 historical sent broadcasts, latest Dec 10,
+none queued. Dec 31 remains held; no email, audience sync, suppression,
+recipient, schedule, account or paid change. NPS Mora road-status (Dec 19),
+conditions (Dec 20) and Rialto (Nov 24) pages are unchanged: keep the current
+qualified closure notices and no shared Rialto restoration. The next gates
+remain Dec 30 Seattle, pending Cabrillo/La Jolla year-boundary briefs, and
+Jan 1 national/Acadia historical framing plus gated monthly rollover.
+Evidence: heartbeat workspace `artifacts/tidewindow-health-2026-12-29/`.
+
+---
+
 ## 2026-12-29 — Port Townsend year-boundary roll (first of the three Dec 28 briefs)
 
 **Health:** today's refresh landed before session start (`767744b`, run
