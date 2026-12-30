@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-29",
+ "generated_on": "2026-12-30",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -2020,12 +2020,12 @@
   {
    "commonName": "Leopard Dorid",
    "scientificName": "Jorunna pardus",
-   "count": 44
+   "count": 46
   },
   {
    "commonName": "Hunchback Doris",
    "scientificName": "Atagema alba",
-   "count": 40
+   "count": 41
   },
   {
    "commonName": null,
@@ -2035,12 +2035,12 @@
   {
    "commonName": "Spanish Shawl",
    "scientificName": "Flabellinopsis iodinea",
-   "count": 29
+   "count": 30
   },
   {
    "commonName": null,
    "scientificName": "Aplysia hooveri",
-   "count": 26
+   "count": 27
   },
   {
    "commonName": "Lesser Two-spot Octopus",
@@ -2055,12 +2055,12 @@
   {
    "commonName": "Salt-and-pepper Doris",
    "scientificName": "Aegires albopunctatus",
-   "count": 19
+   "count": 20
   },
   {
    "commonName": "Yellow Umbrella Slug",
    "scientificName": "Tylodina fungina",
-   "count": 19
+   "count": 20
   }
  ]
 }

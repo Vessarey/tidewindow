@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-29",
+ "generated_on": "2026-12-30",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -2025,7 +2025,7 @@
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 40
+   "count": 38
   },
   {
    "commonName": "California Seahare",
@@ -2048,19 +2048,19 @@
    "count": 27
   },
   {
-   "commonName": "Mossy Chiton",
-   "scientificName": "Mopalia muscosa",
-   "count": 26
-  },
-  {
    "commonName": "White-speckled Dorid",
    "scientificName": "Doriopsilla fulva",
-   "count": 26
+   "count": 27
   },
   {
    "commonName": "Scaled Worm Snail",
    "scientificName": "Thylacodes squamigerus",
    "count": 25
+  },
+  {
+   "commonName": "Veiled Chiton",
+   "scientificName": "Placiphorella velata",
+   "count": 22
   }
  ]
 }
