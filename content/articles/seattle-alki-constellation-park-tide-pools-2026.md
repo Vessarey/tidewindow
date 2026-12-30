@@ -1,20 +1,20 @@
 ---
 title: "Constellation Park Tide Pools 2026: Seattle & Alki Point Low-Tide Guide"
-description: "Full December 2026 Seattle tide chart (NOAA 9447130), every high and low — and why daylight minus tides don't return until March 12, 2027."
+description: "Seattle & Alki Point guide (NOAA 9447130): January 2027's 16 minus tides all land after dark — daylight minus tides return March 12, 2027."
 date: "2026-07-12"
-updated: "2026-12-02"
+updated: "2026-12-30"
 category: "station-guides"
 station: "seattle-wa"
 tags: ["constellation park tide pools", "seattle tide pools", "alki beach", "puget sound low tide", "west seattle tide pooling", "beach naturalists"]
 faq:
+  - q: "When do good low tides come back to Seattle after 2026?"
+    a: "Not until 2027, going by NOAA station 9447130 predictions. The first minus-tide window with daylight in it is February 15, 2027 — a −0.47 ft low at 5:52 PM, about 19 minutes after the 5:32 PM sunset, so the window's 78 daylight minutes all come earlier, while the water is still dropping. The first minus tide to bottom out in daylight is March 12, 2027; Good-rated afternoon runs follow March 13–14, and the first Exceptional-rated windows land the weekend of April 10–11, 2027 — −1.92 ft at 2:02 PM on the Saturday."
   - q: "When was the last good low tide in Seattle in 2026?"
-    a: "September 8–10, 2026 — the last daylight minus tides of the year at NOAA Seattle station 9447130. The deepest was −1.02 ft MLLW on Tuesday, September 8 at 9:12 AM; Wednesday bottomed at −0.86 ft at 10:04 AM and Thursday at −0.35 ft at 10:51 AM. After Thursday, September 10, no daylight minus tide returns to Seattle for the rest of 2026."
+    a: "September 8–10, 2026 — the last daylight minus tides of the year at NOAA Seattle station 9447130. The deepest was −1.02 ft MLLW on Tuesday, September 8 at 9:12 AM; Wednesday bottomed at −0.86 ft at 10:04 AM and Thursday at −0.35 ft at 10:51 AM. After Thursday, September 10, no daylight minus tide returned to Seattle for the rest of 2026."
   - q: "Where are the best tide pools in Seattle?"
     a: "Constellation Park, also called Charles Richey Sr. Viewpoint, on the south side of Alki Point in West Seattle (3521 Beach Drive SW). The Seattle Aquarium describes its 'two large rock lines where you can find sea stars, anemones, barnacles, crabs and algae.' There is no parking lot — free street parking only — and no restrooms; the closest are at Alki Beach, about a 7-minute drive north."
   - q: "How low does the tide need to be to see the tide pools at Constellation Park?"
     a: "The Seattle Aquarium says Constellation Park 'is best for tide pooling when the tide level is below 2 feet,' and 'the eelgrass beds are visible on tides less than 1 foot.' The September 8–10, 2026 lows all cleared both bars with room to spare, ranging from −0.35 ft to −1.02 ft MLLW at NOAA station 9447130."
-  - q: "When do good low tides come back to Seattle after 2026?"
-    a: "Not until 2027, going by NOAA station 9447130 predictions. The first minus-tide window with daylight in it is February 15, 2027 — a −0.47 ft low at 5:52 PM, about 19 minutes after the 5:32 PM sunset, so the window's 78 daylight minutes all come earlier, while the water is still dropping. The first minus tide to bottom out in daylight is March 12, 2027; Good-rated afternoon runs follow March 13–14, and the first Exceptional-rated windows land the weekend of April 10–11, 2027 — −1.92 ft at 2:02 PM on the Saturday."
   - q: "When was the best tidepooling in Seattle in 2026?"
     a: "The run of July 12–16, 2026 — every day rated Exceptional, bottoming at −3.80 ft MLLW on Tuesday, July 14 at 11:20 AM, the deepest daylight low Tidewindow computed for Seattle in 2026 (records begin July 1). A shorter Exceptional run followed on August 10–12, peaking at −2.63 ft on Tuesday, August 11."
 sources:
@@ -25,9 +25,9 @@ sources:
   - "https://westseattleblog.com/2026/05/low-low-tides-ahead-heres-when-to-see-them-with-and-without-beach-naturalists/"
 ---
 
-**Seattle's 2026 tidepool season is over. The year's last daylight minus tides at NOAA station 9447130 ran September 8–10, bottoming at −1.02 ft MLLW on Tuesday the 8th; every minus tide left in 2026 happens after dark. The next minus-tide window, February 15, 2027, bottoms out after sunset — a −0.47 ft low at 5:52 PM, about 19 minutes past the 5:32 PM sunset — and the first minus tide to bottom out in daylight is March 12, 2027. The place to keep on the list for next season is Constellation Park on the south side of Alki Point, where the Seattle Aquarium says pooling is best when the tide is below 2 feet; the first Exceptional windows of 2027 land the weekend of April 10–11.**
+**Seattle has no daylight minus tides in January 2027: NOAA station 9447130 predictions put all 16 of the month's minus lows after dark, between 6:26 PM and 12:23 AM against sunsets of 4:28–5:08 PM, the deepest −3.25 ft on Thursday, January 21 at 9:58 PM. January's show is king-tide water instead — 13.09 ft at 7:16 AM on Monday, January 25, the winter's highest. The first minus-tide window of 2027 is February 15; the first minus tide to bottom out in daylight is March 12.**
 
-Puget Sound is generous with daylight low water in summer and stingy the rest of the year. By mid-September the deep lows slide into the night, and from October through December every minus tide at the Seattle station happens in darkness. The 2026 season is now closed. For everything else December's water is doing — the night lows, the king-tide mornings, the shallow daytime lows in between — the [complete December tide chart](#seattle-tide-chart-december-2026-every-high-and-low) is further down this page.
+Puget Sound is generous with daylight low water in summer and stingy the rest of the year. The 2026 season closed with the September 8–10 run covered below, and from October 2026 through January 2027 every minus tide at the Seattle station happens in darkness. The place to keep on the list for next season is Constellation Park on the south side of Alki Point, where the Seattle Aquarium says pooling is best when the tide is below 2 feet; the first Exceptional windows of 2027 land the weekend of April 10–11. December 2026's water — the night lows, the king-tide mornings, the shallow daytime lows in between — is kept for the record in the [archived December tide chart](#seattle-tide-chart-december-2026-every-high-and-low) further down this page.
 
 ## Constellation Park at a glance
 
@@ -65,25 +65,28 @@ If you have read our [dawn-lows guide](/guides/why-summer-lowest-tides-happen-at
 
 ## When do the low tides come back?
 
-Not this year. October came and went with just two shallow daylight windows (October 5–6, neither a minus tide); in November and December the Seattle station has no daylight low-tide windows at all — the deep lows all run at night. What the dark months bring instead is [king tide season](/guides/king-tides-washington-2027/): the winter's highest morning highs here top out at 13.09 ft MLLW on January 25, 2027, with the Christmas-week peak just behind at 13.01 ft on December 26.
+Not in January. October 2026 came and went with just two shallow daylight windows (October 5–6, neither a minus tide), and from November 2026 through January 2027 the station has no daylight low-tide windows at all — the deep lows all run at night, January's 16 minus tides included. What the dark months bring instead is [king tide season](/guides/king-tides-washington-2027/): the Christmas-week peak hit 13.01 ft MLLW on December 26, 2026, and the winter's highest water — 13.09 ft — arrives at 7:16 AM on January 25, 2027.
 
 The daylight lows return in 2027 on the spring schedule, which in Puget Sound means afternoons:
 
+- **First daylight low-tide windows:** Saturday–Sunday, February 13–14, 2027 — shallow positive lows (+0.65 ft and +0.08 ft), not minus tides, but the first windows with usable daylight since October 2026.
 - **First minus-tide window:** Monday, February 15, 2027 — −0.47 ft at 5:52 PM. The low itself lands about 19 minutes after the 5:32 PM sunset; the window's 78 daylight minutes all come earlier, while the water is still on its way down. A technicality more than an outing.
 - **First minus tide to bottom out in daylight:** Friday, March 12, 2027 — a modest −0.11 ft at 1:31 PM, in full midday light.
 - **First workable runs:** mid-March 2027, with Good-rated afternoon windows March 13–14 (−0.47 ft and −0.55 ft, lows at 2:18 and 4:12 PM).
 - **First Exceptional windows:** the weekend of April 10–11, 2027 — −1.92 ft at 2:02 PM Saturday (score 94) and −1.80 ft at 2:52 PM Sunday (92).
 - **The real deep water:** May 7–9, 2027, bottoming at −3.18 ft on Saturday, May 8.
 
-*Computed 2026-11-07 from NOAA station 9447130 predictions, MLLW.*
+*Computed 2026-11-07 and re-verified 2026-12-30 over the complete committed range (through late January 2028) from NOAA station 9447130 predictions, MLLW.*
 
 ## Seattle tide chart: December 2026, every high and low
+
+*Archived: December 2026 has passed; the chart below is kept as history. For live dates, use the [January 2027 calendar](/beaches/wa/seattle-wa/2027-01/).*
 
 The window tables above only show the days worth a trip. This one shows everything: all 58 predicted lows and 57 predicted highs at NOAA Seattle station 9447130 from December 2 through December 31, 2026 — night lows, positive daytime lows, king-tide mornings, the lot. Heights are feet relative to MLLW, times local Pacific Standard Time. The same data runs day by day on the [December calendar page](/beaches/wa/seattle-wa/2026-12/), and the [January 2027 calendar](/beaches/wa/seattle-wa/2027-01/) is now published for trips past New Year's.
 
 Two things the chart makes plain. All 17 of its minus tides land between 7:53 PM and 1:29 AM — and with sunset running from 4:17 to 4:24 PM across those dates, every one bottoms out more than three hours after dark. The depth, meanwhile, is extraordinary: the Christmas-week run of December 21–25 bottoms below −2.3 ft five nights straight, reaching −3.93 ft at 10:58 PM on Thursday, December 24 — deeper than the −3.80 ft low that led the entire 2026 daylight season in July. The deepest water of the Seattle winter arrives when nobody can see it.
 
-The top of the column tells the king-tide story instead: Saturday, December 26's 13.01 ft high at 7:22 AM is December's highest water at the station, and January 25's 13.09 ft edges past it for the seasonal crown. The dated city schedule is in [King Tides Seattle 2026 & 2027](/guides/king-tides-seattle-2026-2027/), and the [Washington king tides guide](/guides/king-tides-washington-2027/) lines those peaks up across La Push, Port Townsend, and Seattle, with the viewing spots to match.
+The top of the column tells the king-tide story instead: Saturday, December 26's 13.01 ft high at 7:22 AM was December's highest water at the station, and January 25's 13.09 ft edges past it for the seasonal crown. The dated city schedule is in [King Tides Seattle 2026 & 2027](/guides/king-tides-seattle-2026-2027/), and the [Washington king tides guide](/guides/king-tides-washington-2027/) lines those peaks up across La Push, Port Townsend, and Seattle, with the viewing spots to match.
 
 | Date | Lows (MLLW) | Highs (MLLW) |
 |---|---|---|
