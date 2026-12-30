@@ -5,6 +5,79 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-30 — Heartbeat: qualify Seattle daylight claims; keep the December chart date-neutral
+
+**Primary:** `74bc08f944e092cc3cf787d04a4c703f25e5e167` corrects two labels
+in the morning Seattle rollover without replacing that work. The full
+predictions contain a nighttime modeled minus interval on Jan 3, so Feb 15
+is now explicitly the first 2027 minus interval with **at least 30 minutes
+of daylight overlap**, not the first minus interval of any kind. Its low
+remains after sunset. The lead, first FAQ and return-schedule labels now
+agree. The December chart no longer says the month has already passed on
+Dec 30; its neutral caption retains the computation date and January link.
+"Workable"/"days worth a trip" descriptions now name scores/models rather
+than implying access. No new access or coastal-condition assurance.
+
+**Validation / release:** only the one article changed. All 47 table lines,
+computation stamps, section anchors, title/description/date metadata, source
+list, access sections and other four FAQs are unchanged. The revised lead
+is 71 words. Isolated locked install and normal content build pass
+TypeScript, 131 tests and verify-output (12 stations × seven months;
+165 sitemap URLs). Full-range recompute confirms Jan 3 first modeled minus,
+Feb 13 first qualifying interval, Feb 15 first qualifying minus (78 daylight
+minutes, low after sunset), Mar 12 first minus low between sunrise/sunset,
+and Mar 13 first Good-rated interval. January's 16 minus lows, Jan 21
+−3.25 ft low and Jan 25 13.09 ft seasonal high also match. All five rendered
+FAQ/JSON-LD answers and 15 internal links pass. Desktop/390px preview and
+live checks pass without overflow/page errors. Production `8966232046`
+succeeded at the exact source above, 18:20:34Z; live article/FAQ exactly
+match the tested build. Inverse-patch rollback check passes. No dependency,
+pipeline, generated-data, sender or workflow edits; 132 held files preserved.
+
+**Health:** NOAA run `52696436833` began 06:39:47Z and pushed `53cc635`
+at 06:43:38Z; IndexNow submitted 165 URLs with HTTP 200. The 17:42Z run
+`52805166848` correctly skipped. No recovery dispatch, inferred slot delay
+or open issue. Before/after-release 36-probe gates pass: all 12 datasets
+match committed 06:40:49.162Z data and all 12 feeds match the exporter.
+Four former 4xx URLs and Trip Picker are 200/self-canonical without noindex.
+Finder selection/filter/form opening, Trip Picker year-crossing dates and
+reversed-date guard, newsletter hold and national January lead pass on
+Chrome desktop/390px. No form submitted; weekly inspections not repeated.
+Production dependency audit remains zero findings. Five newsletter hold/
+presentation regressions pass; no application rebuild beyond the required
+content build or dependency fix was needed.
+
+**Metrics:** PostHog 495836, exact `thetidewindow.com`, Regular, complete
+UTC Dec 23–29: 1,012 pageviews / 973 distinct pageview IDs; Dec 2–29:
+2,644 / 2,508. Both complete-day windows have zero production signup events.
+Separately, partial Dec 30 has one Regular production-host signup at
+01:26:38Z, source `station_gate`, on San Diego's station page. This is an
+event, not a verified subscriber/person or consent audit; QA cannot be
+excluded. Seven-day actions: 18 station selections, 13 result views, four
+Trip Picker runs, 11 calendar clicks and six ZIP lookups. IDs/events are not
+verified people; production QA may be included. Five complete-seven-day
+exception events span two IDs. A partial-day Safari event at 01:26:07Z on
+the Oregon king guide is generic "Script error." without useful frames;
+no cause established. The known iOS stack overflow has no new captured
+recurrence. Missing capture flags/limited vitals and successful Chrome
+samples do not establish error-free visitors or affected-iOS health.
+
+GSC Web/final Dec 22–28: 386 clicks / 22,361 impressions versus 174 / 6,485
+prior seven days; Dec 1–28: 1,081 / 51,231 versus 1,002 / 50,454 prior
+28 days. Windows straddle outage/recovery; no causal experiment verdict.
+Closed experiments stay closed; exit-intent authority remains unresolved.
+Configured read-only helpers worked around the unchanged PostHog connector
+reauthentication and GSC Wizard payment blockers. No account/paid change.
+
+**Newsletter / next:** Resend still lists 19 historical sent broadcasts,
+latest Dec 10, none queued. Dec 31 remains held before data/credentials/
+network; no send, test, backfill, audience/recipient/suppression/schedule
+change. Next: tomorrow's hold verification, pending Cabrillo/La Jolla
+briefs, Jan 1 national/Acadia framing and gated monthly rollover. Evidence:
+heartbeat workspace `artifacts/tidewindow-health-2026-12-30/`.
+
+---
+
 ## 2026-12-30 — Seattle guide year-boundary roll (the queued Dec 30 date gate)
 
 **Health:** today's refresh landed before session start: run `52696436833`

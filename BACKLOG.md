@@ -5,6 +5,15 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 30 — Seattle daylight and chart labels corrected.** Source
+      `74bc08f`, Production `8966232046`: Feb 15 is explicitly the first
+      minus interval with at least 30 minutes of daylight overlap; Jan 3
+      already has a nighttime minus interval. December caption no longer
+      calls the month passed on Dec 30. Scores are separated from access.
+      Morning rollover, all 47 table lines, anchors and source/access text
+      preserved. Build/131 tests, full-range recompute, 15 links and live
+      desktop/mobile pass. No newsletter activation or email.
+
 - [x] **Dec 28 — held newsletter year-boundary labels corrected.**
       Source `cc029c6`, Production deployment `8910740190`: Dec 31–Jan 6
       HTML/plain headings and subject now distinguish 2026 from 2027.
