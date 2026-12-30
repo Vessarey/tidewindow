@@ -248,11 +248,20 @@ with the date; add discoveries at the appropriate tier.
       crawl); the actual Dec 7 refresh built its route and submitted the
       full 164-URL sitemap to IndexNow, HTTP 200.
 
-- [ ] **Seattle guide date maintenance — Dec 30.** After the Dec 25–29
-      sequence, label December's lead and first FAQ as history and lead
-      with January/February from current complete-range facts. Preserve
-      tables; inspect again after January 27. This supplements the existing
-      Dec 27 national/OR/WA and Jan 1 historical-label gates.
+- [x] **Seattle guide date maintenance — DONE 2026-12-30** (`aa72f8f`):
+      December lead/chart framing labeled history, lead rolled to January
+      2027 from same-day facts (16 after-dark minus lows, deepest −3.25 ft
+      Jan 21; Jan 25 king peak 13.09 ft), 2027 return-schedule claims
+      re-verified over the complete committed range, Feb 13–14 non-minus
+      first-daylight-windows bullet added, FAQ reordered, December chart
+      preserved and labeled archived. Title not rolled (out of brief
+      scope). Inspect again after January 27. Original brief follows.
+
+      After the Dec 25–29 sequence, label December's lead and first FAQ as
+      history and lead with January/February from current complete-range
+      facts. Preserve tables; inspect again after January 27. This
+      supplements the existing Dec 27 national/OR/WA and Jan 1
+      historical-label gates.
 
 - [x] **Regional king-tide signup accuracy follow-up.** DONE 2026-12-08
       (`c2b9260`): verified delivered scope against send-weekly.mjs —

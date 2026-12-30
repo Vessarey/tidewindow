@@ -5,6 +5,65 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-30 — Seattle guide year-boundary roll (the queued Dec 30 date gate)
+
+**Health:** today's refresh landed before session start: run `52696436833`
+(06:39:47Z, 3m54s full) pushed `53cc635`; the 09:56Z and 12:18Z slots
+completed as skips (14s/17s), correct behavior. No recovery dispatch, no
+open GitHub issues. Live gate: homepage, sitemap, Seattle station JSON and
+ICS all 200 with expected bodies and types. Held working-tree files
+preserved via `--autostash` pull; none committed.
+
+**Primary (BACKLOG P0 "Seattle guide date maintenance — Dec 30"):**
+`aa72f8f` rolls `seattle-alki-constellation-park-tide-pools-2026` past the
+year boundary. December's season-close lead and chart framing labeled
+history; the lead now carries January 2027 from the Dec 30 fact sheets and
+the complete committed window range (now through 2028-01-28): 16 January
+minus lows, all after dark (clock span 6:26 PM–12:23 AM vs sunsets
+4:28–5:08 PM), deepest −3.25 ft Thu Jan 21 9:58 PM; king-tide peak
+13.09 ft at 7:16 AM Mon Jan 25 (season's highest; Dec 26's 13.01 ft moved
+to past tense). The existing 2027 return-schedule claims (first minus
+window Feb 15 −0.47 ft 5:52 PM, 19.4 min after the 5:32 PM sunset, 78
+daylight minutes; first daylight-bottoming minus Mar 12 −0.11 ft 1:31 PM;
+Good runs Mar 13–14; Exceptional Apr 10–11 at 94/92; May 8 −3.18 ft) all
+re-verified against the complete range, and one honest bullet added: the
+first daylight windows of 2027 are actually Feb 13–14 (+0.65/+0.08 ft,
+non-minus) — so "first" claims stay scoped to minus tides. FAQ reordered
+to lead with the 2027 question; December chart preserved intact and
+labeled archived with a pointer to the live January calendar page.
+Description rolled (≤155 chars); `updated: 2026-12-30`. Title deliberately
+NOT rolled — the brief scoped lead/FAQ/labels only; a title roll would be
+a separate §5-baselined decision like Port Townsend's. No source-claim
+changes, so no re-fetches were owed; Aquarium/parks quotes untouched.
+
+**Gates:** plain `npm run build` green; verify-output OK (12 stations ×
+7 months, 165 sitemap URLs); facts/math/format/wording/gsc/access/
+newsletter suites all pass (5 newsletter regressions incl. the enforced
+hold). Diff reviewed; only the one article file committed.
+
+**Metrics:** PostHog host-filtered pageviews Dec 23–29:
+117 / 130 / 143 / 206 / 164 / 130 / 145 (29 by ~13Z today). Tool events
+7d: 18 station selections, 13 result views, 4 trip picker runs. Notable:
+**one production-host `newsletter_signup` event**, 2026-12-30 01:26 UTC on
+`/beaches/ca/san-diego-ca/` (form label null) — the first production-host
+signup event observed since the Dec 29 scoping reconciliation (28d
+production total: 1). Event count, not a verified person or subscriber;
+QA cannot be excluded. GSC not re-queried today (no retitle/experiment
+decision pending; weekly inspection already done this week).
+
+**Notes for tomorrow (Dec 31, a Thursday):** (1) the Thursday newsletter
+ritual remains BLOCKED by the enforced delivery hold in `send-weekly.mjs`
+— do not send, queue or test-mail; clearing it needs the separate
+authorized source change after the issue/template and delivery gates;
+(2) Jan 1 gates queued: monthly rollover (add 2027-02 to
+published-months.json per §2c staged rule), Acadia year-boundary framing
+(P0), national guide historical heading; (3) Cabrillo and La Jolla
+year-boundary briefs are the open P1 items; (4) Seattle guide: inspect
+again after January 27 per the brief; (5) iOS Google Search App
+stack-overflow investigation still open in backlog.
+
+---
+
 ## 2026-12-29 — Heartbeat: reconcile local signup events; production checks pass
 
 **Primary:** clarified production metric scope in AGENT_PLAYBOOK: apply the
