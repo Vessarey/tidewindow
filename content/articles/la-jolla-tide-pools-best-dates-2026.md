@@ -8,7 +8,7 @@ station: "la-jolla-ca"
 tags: ["la jolla", "tide pools", "minus tide", "san diego", "NOAA 9410230"]
 faq:
   - q: "When is the best time to visit the La Jolla tide pools in January 2027?"
-    a: "January 18–25, 2027 brings an afternoon minus-tide run at NOAA 9410230, deepest at −1.894 ft, 2:48 PM on Thursday, January 21. An earlier, shallower run spans January 3–11, bottoming at −0.78 ft mid-afternoon on January 6 and 7. January holds 17 predicted negative lows in all. These are station predictions: daylight overlap in a window does not mean its low is in daylight or that the shore is accessible."
+    a: "January 18–25, 2027 brings a minus-tide run at NOAA 9410230, deepest at −1.894 ft, 2:48 PM on Thursday, January 21. An earlier, shallower run spans January 3–11, bottoming at −0.78 ft mid-afternoon on January 6 and 7. January holds 17 predicted negative lows in all. The January 11 and 25 lows occur after sunset. These are station predictions: daylight overlap in a window does not mean its low is in daylight or that the shore is accessible."
   - q: "Which upcoming La Jolla window has the highest score?"
     a: "January 22 and 23, 2027 both score 88/100, the top of the next-60-day selection computed December 31, 2026: −1.872 ft at 3:27 PM Friday and −1.609 ft at 4:05 PM Saturday, with 272 and 223 daylight minutes in their modeled windows. No window in that selection reaches the Exceptional band; December 25, 2026's score of 90 has passed. A score ranks tide and daylight predictions, not access or safety."
   - q: "Where can I find a current La Jolla (Scripps Pier) tide chart?"
@@ -30,7 +30,7 @@ sources:
   - "https://www.inaturalist.org/"
 ---
 
-**La Jolla's deepest predicted low of January 2027 is −1.894 ft at 2:48 PM on Thursday, January 21 — the deepest qualifying low in the October 2026–March 2027 window dataset — mid-run of eight straight afternoon minus tides, January 18–25, at NOAA station 9410230. A [complete January 2027 high/low chart](#la-jolla-tide-chart-january-2027) is below; the 2026 rankings and chart are kept as labeled history. These are predictions, not confirmed beach conditions, and daylight overlap in a window does not mean its low is in daylight.**
+**La Jolla's deepest predicted January 2027 low is −1.894 ft at 2:48 PM on January 21, at NOAA station 9410230. It is the deepest qualifying low in the October 2026–March 2027 dataset. The [complete January high/low chart](#la-jolla-tide-chart-january-2027) includes 17 negative lows; January 11 and 25 bottom after sunset. These are predictions, not confirmed beach conditions. Daylight overlap in a modeled interval does not establish daylight at the low or shore access.**
 
 ## Which January 2027 dates are worth planning around?
 
@@ -49,7 +49,7 @@ Rank the next 60 days of windows with at least 30 minutes of daylight overlap by
 
 *Top 8 windows of the next 60 days, computed 2026-12-31 from NOAA station 9410230 predictions, MLLW. A ranked selection, not the complete season.*
 
-The January run builds and fades on a daily drift. From Monday, January 18 (−0.56 ft at 12:42 PM) the afternoon lows deepen each day to Thursday, January 21's −1.894 ft at 2:48 PM, then ease back through Monday, January 25 (−0.51 ft at 5:17 PM), each low arriving roughly 30–40 minutes later than the day before. The two deepest days hold their lows well inside the afternoon: January 21's modeled window contains 311 daylight minutes and January 22's 272, unlike December's run, whose back half slid past sunset. Before all that, January 3–11 strings together nine straight days of shallower minus lows, −0.29 to −0.78 ft, drifting from 1:23 PM out to 5:18 PM. Counted from the station's daily-extremes fact sheet, January 2027 holds 17 predicted negative lows in all. The scorer weighs depth, daylight overlap and calendar factors; a higher score is not a judgment of shore access or safety.
+The January run builds and fades on a daily drift. From Monday, January 18 (−0.56 ft at 12:42 PM) the afternoon lows deepen each day to Thursday, January 21's −1.894 ft at 2:48 PM, then ease back through Monday, January 25 (−0.51 ft at 5:17 PM), each low arriving roughly 30–40 minutes later than the day before. The two deepest days hold their lows before sunset: January 21's modeled window contains 311 daylight minutes and January 22's 272. The tail of the run reaches dusk: January 25's 5:17 PM low follows its 5:14 PM sunset. Before all that, January 3–11 strings together nine straight days of shallower minus lows, −0.29 to −0.78 ft, drifting from 1:23 PM out to 5:18 PM. January 11's 5:18 PM low follows its 5:01 PM sunset. Counted from the station's daily-extremes fact sheet, January 2027 holds 17 predicted negative lows in all. The scorer weighs depth, daylight overlap and calendar factors; a higher score is not a judgment of shore access or safety.
 
 January 21's −1.894 ft low is the deepest qualifying low in the October 2026–March 2027 window dataset; the [2026–2027 king tide calendar](/guides/king-tides-2026-2027-dates/) tracks that whole stretch, and the [California king tides guide](/guides/king-tides-california-2027/) carries the official California King Tides Project dates alongside the station predictions.
 
@@ -114,7 +114,7 @@ Every predicted high and low for January 1–31, 2027 at NOAA station 9410230, t
 
 ## La Jolla tide chart: November 18 to December 31, 2026
 
-Kept as history: every predicted high and low from November 18 through December 31, 2026, at NOAA station 9410230. All dates in this chart have passed. All times are local Pacific Standard Time (PST); heights are feet relative to mean lower low water (MLLW). The chart includes nighttime lows and lows above +1 ft, regardless of their window score, and it says nothing about shore access.
+This dated snapshot lists every predicted high and low from November 18 through December 31, 2026, at NOAA station 9410230. For January, use the complete chart above or the daily station calendar. All times are local Pacific Standard Time (PST); heights are feet relative to mean lower low water (MLLW). The chart includes nighttime lows and lows above +1 ft, regardless of their window score, and it says nothing about shore access.
 
 | Date | Lows (MLLW) | Highs (MLLW) |
 |---|---|---|
@@ -176,7 +176,7 @@ The short version: a quiet close to September, then a very good winter. August e
 | November | 28 | 17 | 12 | Nov 26 · −1.400 ft · 4:46 PM · 82 |
 | December | 25 | 20 | 16 | Dec 25 · −1.715 ft · 4:33 PM · 90 |
 
-*Computed 2026-09-28 from NOAA station 9410230 predictions and re-verified 2026-11-18 against that day's fact sheets; complete calendar months. Modeled windows are resolved below-+1.0-ft intervals, not every predicted low below that threshold. November has 30 such predicted lows but 28 modeled windows; December has 26 but 25. Brief or unresolved dips can be omitted by the model. September's highest-scoring window, Sep 27, is past; later positive-height windows remain.*
+*Computed 2026-09-28 from NOAA station 9410230 predictions and re-verified 2026-11-18 against that day's fact sheets; complete calendar months. Modeled windows are resolved below-+1.0-ft intervals, not every predicted low below that threshold. November has 30 such predicted lows but 28 modeled windows; December has 26 but 25. Brief or unresolved dips can be omitted by the model. These are the 2026 monthly summaries; use the January chart above for the next month.*
 
 The pattern flipped in October as the good lows migrated to afternoon, and December finished with 16 daylight minus tides, the most of any month in the July–December 2026 dataset. December's 20 daylight-overlap windows were also the dataset's monthly high.
 
@@ -210,6 +210,6 @@ Further down the same list sit *Aplysia hooveri* (27 observations), the two octo
 
 Two of the three spots sit against no-take marine reserves. La Jolla Cove lies within Matlahuayl State Marine Reserve, and the state lists Bird Rock and False Point within the South La Jolla MPA; in both reserves, per the California Department of Fish and Wildlife, "it is unlawful to injure, damage, take, or possess any living, geological, or cultural marine resource." Geological resource means the shells and rocks too, not just the animals. The simple policy that works everywhere on this coast: take photographs, leave the rest.
 
-For footing and waves, see the National Park Service's [Cabrillo tidepool guidance](https://www.nps.gov/cabr/blogs/slick-rocks-steady-feet-how-to-safely-explore-the-tidepools.htm). Its site-specific timing guidance is not a La Jolla access schedule. The [Tide Window Finder](/tools/tide-window-finder/) calculates below-+1.0-ft windows and an arrive-by offset one hour before each low; these can extend outside daylight and do not establish opening hours or safe route durations. The [methodology page](/methodology/) explains the calculation.
+For footing and waves, see the National Park Service's [Cabrillo tidepool guidance](https://www.nps.gov/cabr/blogs/slick-rocks-steady-feet-how-to-safely-explore-the-tidepools.htm). Its site-specific timing guidance is not a La Jolla access schedule. The [Tide Window Finder](/tools/tide-window-finder/) shows modeled below-+1.0-ft intervals and their daylight overlap. An interval can extend outside daylight; it is not an arrival recommendation or confirmation of opening hours, route access or safe walking time. The [methodology page](/methodology/) explains the calculation.
 
 For the station's rolling window forecast, including the January run, see the [La Jolla station page](/beaches/ca/la-jolla-ca/). January 22 and 23 lead the next-60-day scores at 88 apiece; a ranking does not confirm access, in any season.
