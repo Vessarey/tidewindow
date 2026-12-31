@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-30",
+ "generated_on": "2026-12-31",
  "source": "NOAA CO-OPS station 8413320 (Bar Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "bar-harbor-me",
@@ -369,18 +369,6 @@
   }
  ],
  "deepest_2026_daylight_lows_remaining_top8": [
-  {
-   "date": "2026-12-30",
-   "weekday": "Wed",
-   "low_ft": 0.525,
-   "low_time_local": "9:44 AM",
-   "window_local": "8:55 AM–10:25 AM",
-   "arrive_by_local": "8:44 AM",
-   "daylight_min": 90,
-   "score": 16,
-   "band": "Skip",
-   "weekend_or_holiday": false
-  },
   {
    "date": "2026-12-31",
    "weekday": "Thu",

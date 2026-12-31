@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-30",
+ "generated_on": "2026-12-31",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -2050,7 +2050,7 @@
   {
    "commonName": "Verrill's Two-spot Octopus",
    "scientificName": "Octopus bimaculatus",
-   "count": 22
+   "count": 21
   },
   {
    "commonName": "Salt-and-pepper Doris",
