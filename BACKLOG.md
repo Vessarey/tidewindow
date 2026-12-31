@@ -1292,7 +1292,19 @@ Owner-held working-tree files remain excluded as targets.
       and tide predictions do not establish access; preserve the
       station-versus-shore distinction and no-take rules.
 
-- [ ] **La Jolla / Scripps — extend the chart past its Dec 31 cliff.**
+- [x] **La Jolla / Scripps — DONE 2026-12-31** (`4141bd5`): complete
+      January 2027 chart added from same-day facts (60 lows/60 highs,
+      17 minus lows in runs Jan 3–11 and Jan 18–25, deepest −1.894 ft
+      Thu Jan 21 2:48 PM), next-60-day ranked top-8 (Jan 22/23 at 88),
+      lead/description/FAQ rolled to 2027, Nov 18 table and chart kept
+      as labeled history, species list refreshed from Dec 31 facts.
+      Title deliberately not rolled — that is a separate §5-baselined
+      decision (baseline in this refill's brief); consider it only with
+      the recorded 6 / 448 / 7.1 baseline. californiabeaches.com links
+      now 403 to automated fetches (bot gate, claims unchanged) — recheck
+      on the next refresh pass. Original brief follows.
+
+      **La Jolla / Scripps — extend the chart past its Dec 31 cliff.**
       Target existing `la-jolla-tide-pools-best-dates-2026` (title "The
       Best Dates of 2026, Ranked", updated Nov 18; chart covers Nov 18–
       Dec 31; Scripps Pier naming already present). Queries:

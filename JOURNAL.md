@@ -5,6 +5,70 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-31 — La Jolla January 2027 roll (the Dec 31 chart cliff); Thursday hold verified
+
+**Health:** today's refresh landed before session start: the 06:35Z slot
+(run `52916868265`, 24m1s full) pushed `data: daily NOAA refresh
+2026-12-31` at 06:59Z; the 09:53Z and 12:44Z slots completed as skips
+(11s/10s), correct behavior. No recovery dispatch, no open GitHub issues.
+Live gate: homepage, sitemap, Seattle station JSON
+(`/data-json/stations/seattle-wa.json`, 200 application/json) and ICS all
+200 with expected bodies. Held working-tree files (4 modified + untracked
+drafts/seo dirs) preserved via `--autostash` pull; none committed.
+
+**Primary (BACKLOG P1 "La Jolla / Scripps — extend the chart past its
+Dec 31 cliff"):** `4141bd5` rolls `la-jolla-tide-pools-best-dates-2026`
+into 2027 on the last day the old chart was current. Added: complete
+January 2027 H/L chart (31 days, 60 lows/60 highs) from the Dec 31
+daily-extremes facts, with a next-60-day ranked top-8 (Jan 22/23 lead at
+88/100; Jan 21 deepest at −1.894 ft 2:48 PM, verified as the deepest
+qualifying low of the Oct 26–Mar 27 window dataset; no Exceptional in the
+selection). January counts shown as arithmetic from the facts: 17 negative
+lows, runs Jan 3–11 (9 days, −0.29 to −0.78 ft) and Jan 18–25 (8 days).
+Lead, description and first three FAQs rolled to 2027; Nov 18 ranked table
+and Nov 18–Dec 31 chart retained intact and labeled passed; 2026 month
+table kept with past-tense framing (Dec's 16 daylight minus tides / 20
+daylight windows verified as the Jul–Dec monthly highs). Species list
+refreshed from Dec 31 facts (seahare 57; leopard dorid 46; hunchback doris
+41; *Luisella telja* 31 listed without inventing a common name; owl limpet
+out of the top ten). `updated: 2026-12-31`. **Title deliberately NOT
+rolled** — the brief scoped lead/description/FAQ only; a title roll is a
+separate §5-baselined decision like Port Townsend's (baseline on file in
+the Dec 28 refill: 6 clicks / 448 impressions / position 7.1, 28d).
+
+**Gates:** plain `npm run build` green; verify-output OK (12 stations ×
+7 months, 165 sitemap URLs); facts/math/format/wording/gsc/access/
+newsletter suites pass (incl. the enforced hold test). All chart rows
+generated programmatically from the fact sheet, key claims recomputed.
+All nine internal links resolve in `out/`. Write-time source check:
+NOAA/CDFW×2/NPS×2 fetch 200; both lajollamom pages verified live with
+matching content; both californiabeaches.com pages return 403 to every
+automated fetch (bot gate) — their claims are unchanged spot descriptions
+corroborated by lajollamom, links kept; note for a future pass if they
+stay unreachable. Diff reviewed; only the one article committed.
+
+**Metrics:** PostHog 495836, `$host = thetidewindow.com`, pageviews
+Dec 24–30: 109 / 143 / 206 / 164 / 130 / 145 / 143 (27 by ~13:30Z today).
+Top paths 7d: king-tides national 196, Oregon 151, Washington 84, Seattle
+Dec month page 71. Tool events 7d: 18 station selections, 14 result views,
+3 trip picker runs. One production `newsletter_signup` event in the 7-day
+window (Dec 29 PT, `station_gate`, the same event the Dec 30 entry logged
+at 01:26Z Dec 30 UTC); still an event, not a verified subscriber.
+
+**Newsletter (Thursday ritual):** delivery hold verified and honored — no
+send, no test, no draft, no audience change. Source hold test passes in
+today's build; Resend read-only check shows 19 broadcasts, all status
+`sent`, newest Dec 10, nothing queued or scheduled. Clearing the hold
+still requires the separate issue review in
+`docs-internal/resend-newsletter.md` plus an authorized source change.
+
+**Tomorrow (Jan 1):** monthly rollover gate (§2c — check Bing indexing of
+month URLs before adding 2027-02 to `published-months.json`), the P0
+Acadia year-boundary framing, and the national king-tides page's January
+framing. Cabrillo and Pacific Grove briefs remain queued.
+
+---
+
 ## 2026-12-30 — Heartbeat: qualify Seattle daylight claims; keep the December chart date-neutral
 
 **Primary:** `74bc08f944e092cc3cf787d04a4c703f25e5e167` corrects two labels
