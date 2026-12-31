@@ -5,6 +5,14 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Dec 31 — La Jolla sunset and planning labels corrected.** Source
+      `4d9ff41`, Production `8990820634`: Jan 11/25 after-sunset lows are
+      explicit in the lead/FAQ/narrative; old Finder arrival-offset copy
+      removed, Dec 31 chart caption date-neutral. All 112 table lines and
+      morning January coverage preserved. Build/131 tests, full-chart and
+      sunset recompute, nine links, preview/live desktop/mobile and exact
+      live HTML match pass. Newsletter hold unchanged; no email.
+
 - [x] **Dec 30 — Seattle daylight and chart labels corrected.** Source
       `74bc08f`, Production `8966232046`: Feb 15 is explicitly the first
       minus interval with at least 30 minutes of daylight overlap; Jan 3

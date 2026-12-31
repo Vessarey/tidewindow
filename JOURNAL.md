@@ -5,6 +5,80 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2026-12-31 — Heartbeat: La Jolla sunset and planning labels; Thursday hold intact
+
+**Primary:** `4d9ff41b426816b0240e8819807e27d270a43b53` corrects the
+La Jolla guide's remaining arrival-offset description to match the current
+Finder. The lead, first FAQ and January narrative now explicitly identify
+Jan 11 (5:18 PM low / 5:01 PM sunset) and Jan 25 (5:17 PM / 5:14 PM) as
+after-sunset lows. Modeled intervals and daylight overlap establish neither
+arrival advice nor shore access. The Nov–Dec chart no longer says all its
+dates have passed while Dec 31 is still underway; a stale September-era
+"later windows remain" caption is date-neutral. Morning January coverage
+is preserved: all 112 table lines, metadata, computation stamps, headings,
+source links and species counts are unchanged. No retitle or new experiment.
+
+**Validation / release:** clean locked install and ordinary content build
+pass TypeScript, 131 tests and verify-output (12 stations × seven months,
+165 sitemap URLs). Independent checks confirm all 31 January chart rows,
+60 lows / 60 highs, 17 negative lows, Jan 21's −1.894 ft seasonal qualifying
+minimum, the top two scores, both sunset comparisons and daylight-overlap
+arithmetic. Lead is 71 words. Preview/live desktop and 390px checks, all five
+FAQ schema answers and nine internal links pass without overflow/page errors.
+Production deployment `8990820634` succeeded for the exact source at
+18:17:55Z; the live article HTML exactly matches the tested local output.
+Inverse-patch rollback check passes. Only the article is in the release;
+no dependency, app, pipeline, generated-data, sender or workflow change.
+The 132 previously held files are preserved.
+
+**Health:** NOAA run `52916868265` started 06:35:13Z and pushed `773dc33`
+at 06:59:10Z. IndexNow submitted 165 URLs, HTTP 200. Run `53012437170`
+correctly skipped at 17:56:14Z. No recovery dispatch, inferred cron-slot delay
+or open issue. Before/after-release 36-probe gates pass: all 12 datasets
+match committed 06:56:56.458Z data and all 12 ICS feeds match the exporter.
+The four former 4xx URLs and Trip Picker are 200/self-canonical without
+noindex. Finder station/filter/calendar-form opening, Trip Picker's
+Dec 31–Jan 6 range and reversed-date guard, newsletter hold and national
+January lead pass in Chrome desktop/mobile; no form submitted. Weekly
+Google inspections were not repeated. Production source remains on
+Next 16.5.2 and the production dependency audit has zero findings.
+
+**Metrics:** PostHog 495836, exact `thetidewindow.com`, Regular, complete
+UTC Dec 24–30: 1,065 pageviews / 1,025 distinct pageview IDs; Dec 3–30:
+2,599 / 2,476. Each window contains the same single production signup event
+(`station_gate`, Dec 30 01:26Z); this is not a verified person/subscriber or
+consent audit, and QA cannot be excluded. Seven-day actions: 17 station
+selections, 13 result views, three Trip Picker runs, 12 calendar clicks,
+seven ZIP lookups. Six captured exception events span three IDs. The only
+captured exception since Dec 27 is the already-observed Safari generic
+"Script error." on the Oregon guide at Dec 30 01:26:07Z; no new captured
+iOS stack-overflow recurrence. Missing capture flags and limited vitals
+remain insufficient to establish error-free visitor or affected-iOS health.
+
+GSC Web/final Dec 23–29: 453 clicks / 25,252 impressions versus 165 /
+5,851 prior seven days; Dec 2–29: 1,134 / 52,792 versus 1,004 / 51,417
+prior 28 days. Windows straddle outage/recovery; no causal experiment
+verdict. Closed experiments remain closed; exit-intent authority remains
+unresolved. Configured read-only helpers supplied analytics despite the
+unchanged PostHog connector reauthentication/GSC Wizard subscription blocks.
+
+**Newsletter / next:** all five presentation/hold regressions pass; the
+canonical sender still blocks delivery before data/credentials/network,
+including owner-reviewed mode. Resend lists 19 historical sent broadcasts,
+latest Dec 10, none queued/scheduled, and no Resend automations. GitHub's two
+active workflows do not call the sender. A separate daily operator scheduler's
+next-run state was not independently established; the canonical source hold
+is the verified safeguard. No send, test mail, backfill, draft, audience,
+recipient, suppression or schedule mutation. The actual-issue/delivery gates
+and separately authorized hold removal remain required. Official NPS reads
+still show Cabrillo's 4:30 PM tidepool/coastal closure and Mora Road closed
+to vehicles and pedestrians past Mora Campground; no reopening claim added.
+Next: Jan 1 Acadia/national framing and gated monthly rollover, then the
+queued Cabrillo/Pacific Grove work. Evidence: heartbeat workspace
+`artifacts/tidewindow-health-2026-12-31/`.
+
+---
+
 ## 2026-12-31 — La Jolla January 2027 roll (the Dec 31 chart cliff); Thursday hold verified
 
 **Health:** today's refresh landed before session start: the 06:35Z slot
