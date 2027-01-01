@@ -82,7 +82,7 @@ test("actual calendars page counts the eligible feed events, not closed holiday 
   const expected = access.visitWindows(data.station.slug,data.windows).filter((w) => w.score>=60 && w.windowEnd>data.generatedAt && w.windowStart<=data.generatedAt+365*86400000).length;
   const stationCard = html.slice(html.indexOf("San Diego (Cabrillo)"));
   assert.ok(stationCard.includes(`${expected} windows in the feed right now`));
-  assert.ok(stationCard.includes("Cabrillo holiday closures:"));
+  assert.ok(stationCard.includes("Cabrillo access:"));
 });
 
 test("actual year heatmap marks both holiday dates closed instead of coloring them as visit opportunities", () => {
@@ -90,4 +90,18 @@ test("actual year heatmap marks both holiday dates closed instead of coloring th
   assert.ok(html.includes('title="Cabrillo closed — Thanksgiving Day; no public access."'));
   assert.ok(html.includes('title="Cabrillo closed — Christmas Day; no public access."'));
   assert.ok(html.includes("26 ×")); assert.ok(html.includes("25 ×"));
+});
+
+
+test("Cabrillo notice states the daily closure beside predictions without applying it to other stations", () => {
+  const Notice = load("src/components/access-notice.tsx").default;
+  const html = renderToStaticMarkup(React.createElement(Notice, { slug: "san-diego-ca" }));
+  assert.match(html, /tidepool\/coastal-area closure at <strong>4:30 PM Pacific<\/strong>/);
+  assert.ok(html.includes("Thanksgiving Day and Christmas Day have no public access."));
+  assert.ok(html.includes("A modeled tide interval can continue past closing; it does not establish public access."));
+  assert.ok(html.includes(`href="${access.CABRILLO_ACCESS_SOURCE}"`));
+  const index = JSON.parse(fs.readFileSync(path.join(root, "public/data-json/index.json"), "utf8"));
+  for (const { slug } of index.stations.filter(s => s.slug !== "san-diego-ca")) {
+    assert.equal(renderToStaticMarkup(React.createElement(Notice, { slug })), "", slug);
+  }
 });
