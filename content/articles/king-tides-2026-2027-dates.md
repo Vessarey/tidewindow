@@ -2,7 +2,7 @@
 title: "King Tides 2026 & 2027 Dates: High-Tide Schedule and Low-Tide Windows"
 description: "King tide dates for 12 NOAA stations: October 2026–January 2027 monthly high-tide peaks, plus low-tide windows through March 2027. Local times and heights."
 date: "2026-07-03"
-updated: "2026-12-27"
+updated: "2027-01-01"
 category: "king-tides"
 gateStations: ["la-jolla-ca", "newport-or", "bar-harbor-me", "seattle-wa"]
 endSignup:
@@ -18,8 +18,8 @@ faq:
     a: "Spring tides have higher highs and lower lows than average, but the monthly high-tide maximum and the best low-tide window are different selections. At La Jolla (NOAA 9410230), December's high peaks at +7.10 ft MLLW on December 24, 2026 at 8:23 AM. Its lowest low with daylight overlap in the October–March comparison is -1.89 ft on January 21, 2027 at 2:48 PM."
   - q: "Does a daylight window mean low tide happens in daylight?"
     a: "No. Tidewindow's season table requires at least 30 minutes of daylight somewhere in the below-+1.0-ft window. The low itself can be after sunset. Newport (NOAA 9435380) on December 23, 2026 has a -1.91 ft low at 5:53 PM, after sunset, even though the window includes 60 daylight minutes."
-  - q: "When are the lowest tides of the rest of 2026?"
-    a: "The fixed December 3–31, 2026 comparison selects December 24 at 11 of Tidewindow's 12 NOAA stations and December 25 at Bar Harbor. Seattle (9447130) reaches -3.93 ft MLLW on December 24 at 10:58 PM. This selection was computed December 3 and does not roll forward: the December 24–25 minima have passed. Depth and daylight are different selections — several of these lows fall late in the evening. Use the current station charts for upcoming lows; the November 25 column is retained only as historical context."
+  - q: "When were the lowest tides of late 2026?"
+    a: "The fixed December 3–31, 2026 comparison selected December 24 at 11 of Tidewindow's 12 NOAA stations and December 25 at Bar Harbor. Seattle (9447130) reached -3.93 ft MLLW on December 24 at 10:58 PM. This selection was computed December 3 and does not roll forward: all of its dates, 2026 with them, have passed. Depth and daylight are different selections — several of these lows fall late in the evening. Use the current station charts for upcoming lows; the November 25 column is retained only as historical context."
   - q: "Are these tide predictions an access or flooding forecast?"
     a: "No. Heights are relative to each station's MLLW datum, not flood depth. Tidewindow scores use tide depth, daylight and calendar factors, not park opening hours or local access restrictions. The NOAA monthly high-tide flooding outlook and the relevant park's current notices answer different questions from this tide schedule."
 sources:
@@ -163,11 +163,11 @@ The high-water question and the tidepooling question therefore need separate tab
 
 The distinction matters at [Newport](/beaches/or/newport-or/): December 23's -1.91 ft low is at 5:53 PM, **after sunset**. Its 60 daylight minutes are earlier in the 3:40 PM–8:20 PM computed window. Calling that a “daylight low” would give the wrong impression. [Bar Harbor's](/beaches/me/bar-harbor-me/) January 23 low likewise occurs after sunset despite 60 minutes of overlap.
 
-## When are the lowest tides of the rest of 2026?
+## When were the lowest tides of late 2026?
 
-The table's final two columns select the **deepest predicted low at each station from December 3 through December 31, 2026**, comparing every low in that period with **no daylight requirement**. The November 25 columns are retained as historical comparisons. This fixed selection was computed December 3; it does not roll forward to the next upcoming low. It is not a full-year ranking or the October–March daylight comparison above.
+The table's final two columns select the **deepest predicted low at each station from December 3 through December 31, 2026**, comparing every low in that period with **no daylight requirement**. The November 25 columns are retained as historical comparisons. This fixed selection was computed December 3 and is now entirely history: every date in it, and 2026 itself, has passed. It is not a full-year ranking or the October–March daylight comparison above.
 
-Across the complete December 3–31 range, the deepest low falls on **Thursday, December 24** at 11 of the 12 stations; [Bar Harbor's](/beaches/me/bar-harbor-me/) is December 25. The December 24–25 minima and the November comparison dates have passed. For upcoming lows, use the current station charts linked in the table.
+Across the complete December 3–31 range, the deepest low fell on **Thursday, December 24** at 11 of the 12 stations; [Bar Harbor's](/beaches/me/bar-harbor-me/) was December 25. For upcoming lows, use the current station charts linked in the table.
 
 | Station (NOAA id) | Past Nov 25 low (ft MLLW) | Time of Nov 25 low | Deepest low, Dec 3–31 | Time of that low |
 |---|---|---|---|---|
@@ -186,11 +186,11 @@ Across the complete December 3–31 range, the deepest low falls on **Thursday, 
 
 *The November comparison was computed November 12, 2026. The December 3–31 minima were rechecked December 3 against every predicted low in that range at each station; all 12 minima are unchanged. Times are local. Heights are relative to each station's MLLW datum; they are NOAA predictions, not observations, access information or a flooding forecast.*
 
-Read the clocks before reading the depths. Both Puget Sound entries bottom out late at night — Seattle's -3.93 ft arrives at 10:58 PM — which is why this table and the daylight-overlap table above disagree. Depth alone also selects different events: Newport's deepest low in the December 3–31 selection (-2.12 ft, December 24, 6:40 PM) is not the same low as its lowest-with-daylight row above (-1.91 ft, December 23). At Charleston, Port Orford, Monterey and Pillar Point Harbor, by contrast, the December 24 low is the same event in both tables — and at La Jolla, San Diego and Bar Harbor the daylight table reaches past this table's December 31 cutoff to a deeper January low. To compare upcoming intervals and their daylight overlap, use the current station charts or the [Trip Picker](/tools/trip-picker/); this dated table answers only the depth question.
+Read the clocks before reading the depths. Both Puget Sound entries bottomed out late at night — Seattle's -3.93 ft arrived at 10:58 PM — which is why this table and the daylight-overlap table above disagree. Depth alone also selects different events: Newport's deepest low in the December 3–31 selection (-2.12 ft, December 24, 6:40 PM) is not the same low as its lowest-with-daylight row above (-1.91 ft, December 23). At Charleston, Port Orford, Monterey and Pillar Point Harbor, by contrast, the December 24 low is the same event in both tables — and at La Jolla, San Diego and Bar Harbor the daylight table reaches past this table's December 31 cutoff to a deeper January low. To compare upcoming intervals and their daylight overlap, use the current station charts or the [Trip Picker](/tools/trip-picker/); this dated table answers only the depth question.
 
 ## Puget Sound: high-water dates are not daylight low-water dates
 
-[Seattle](/beaches/wa/seattle-wa/) had a December high of +13.01 ft on December 26 at 7:22 AM. Yet both Seattle and [Port Townsend](/beaches/wa/port-townsend-wa/) have **zero qualifying daylight low-tide windows in November and December 2026**. A striking high-water date does not supply a corresponding daytime low-water outing.
+[Seattle](/beaches/wa/seattle-wa/) had a December high of +13.01 ft on December 26 at 7:22 AM. Yet both Seattle and [Port Townsend](/beaches/wa/port-townsend-wa/) had **zero qualifying daylight low-tide windows in November and December 2026**. A striking high-water date does not supply a corresponding daytime low-water outing.
 
 Seattle's lowest qualifying low in the October–March comparison is -0.65 ft on March 25, 2027 at 1:45 PM. Port Townsend's is -1.64 ft on February 17 at 7:06 PM, with just 57 minutes of daylight elsewhere in its window. The [Washington king-tides guide](/guides/king-tides-washington-2027/) separates Puget Sound from the Olympic coast; those stations should not be treated as interchangeable.
 

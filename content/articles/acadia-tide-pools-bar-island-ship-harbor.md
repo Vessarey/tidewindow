@@ -2,15 +2,15 @@
 title: "Acadia Tide Pools & 2026 Low Tide Chart: Best Times for Bar Island, Ship Harbor, and Wonderland"
 description: "Acadia tide charts, January 2027 afternoon lows and ranked winter windows, with daylight limits and NPS guidance for Bar Island."
 date: "2026-07-03"
-updated: "2026-12-27"
+updated: "2027-01-01"
 category: "station-guides"
 station: "bar-harbor-me"
 tags: ["Acadia", "Bar Island", "Ship Harbor", "minus tide", "Maine"]
 faq:
-  - q: "Are any good Acadia low-tide windows left in 2026?"
-    a: "No. After December 27's morning low, the four modeled intervals with at least 30 minutes of daylight overlap on December 28–31 all score in the Skip band. The highest score is December 28: +0.01 ft at 7:42 AM, 97 daylight minutes and score 27. December 27's −0.19 ft low at 6:43 AM was before modeled 7:08 AM sunrise; its 47 daylight minutes came later in that interval. The next Good-band windows come January 21–23, 2027. These NOAA station 8413320 predictions do not establish local access."
+  - q: "Were any good Acadia low-tide windows left at the end of 2026?"
+    a: "No. After December 27's morning low, the four modeled intervals with at least 30 minutes of daylight overlap on December 28–31 all scored in the Skip band; the highest was December 28 at 27 (+0.01 ft, 7:42 AM, 97 daylight minutes). Those dates have passed. The first Good-band windows of 2027 come January 21–23. These NOAA station 8413320 predictions do not establish local access."
   - q: "Where is the full Acadia tide chart for December 2026?"
-    a: "This guide includes every predicted high and low from November 23 through December 31 at NOAA station 8413320 (Bar Harbor); as of the December 27 update the rows through December 26 have passed and the chart is kept as a dated record, alongside the older October 17–November 22 rows. The linked December and January calendars refresh daily, and the Bar Harbor station page shows the next seven days. The reference-station chart does not establish identical local timing or access at each Acadia shoreline."
+    a: "This guide includes every predicted high and low from November 23 through December 31 at NOAA station 8413320 (Bar Harbor); as of the January 1, 2027 update every row has passed and the chart is kept as a dated record, alongside the older October 17–November 22 rows. The linked December and January calendars refresh daily, and the Bar Harbor station page shows the next seven days. The reference-station chart does not establish identical local timing or access at each Acadia shoreline."
   - q: "Does Tidewindow's window tell me when the Bar Island crossing is safe?"
     a: "No. Tidewindow calculates an interval below +1.0 ft MLLW and its overlap with daylight. It does not observe the gravel bar or certify a crossing. The National Park Service's Bar Island Trail page gives the exposure guidance and warning about losing access to the mainland."
   - q: "Do Ship Harbor and Wonderland use exactly the same tide time as Bar Island?"
@@ -25,11 +25,11 @@ sources:
   - "https://www.nps.gov/thingstodo/hike-wonderland-trail.htm"
 ---
 
-**For December 28–31, 2026, NOAA station 8413320 (Bar Harbor) has four modeled low-tide intervals with at least 30 minutes of daylight overlap, all in the Skip band. Qualifying afternoon lows begin January 2, 2027; afternoon minus lows begin January 19, and the next Good-band run starts January 21. December 27's morning low has passed. Daylight overlap does not mean daylight at the low, and these predictions do not certify the Bar Island crossing.**
+**At NOAA station 8413320 (Bar Harbor), 2027's first qualifying afternoon low is January 2: +0.60 ft at 12:50 PM, 90 daylight minutes, score 26, Skip. The first afternoon minus low is January 19 (−0.19 ft at 1:38 PM, score 41, Fair); the next Good-band run is January 21–23, its deepest −1.89 ft low at 5:20 PM on January 23, after sunset. December 2026's windows have passed. Daylight overlap does not mean daylight at the low, and these predictions do not certify the Bar Island crossing.**
 
-## Acadia tide chart: November 23–December 31, 2026
+## Acadia tide chart: November 23–December 31, 2026 (passed)
 
-Every predicted high and low for these 39 dates at **NOAA station 8413320, Bar Harbor**, appears below. As of the December 27 update, the rows through December 26 have passed; the chart is kept unchanged as a dated record. Times are local Eastern time; heights are feet relative to MLLW. A negative height is below that tidal datum, not a statement that a route is accessible. These are not site-specific measurements at Bar Island, Ship Harbor, or Wonderland.
+Every predicted high and low for these 39 dates at **NOAA station 8413320, Bar Harbor**, appears below. As of the January 1, 2027 update, all 39 dates have passed; the chart is kept unchanged as a dated record. Times are local Eastern time; heights are feet relative to MLLW. A negative height is below that tidal datum, not a statement that a route is accessible. These are not site-specific measurements at Bar Island, Ship Harbor, or Wonderland.
 
 | Date (2026) | High tides · ft MLLW | Low tides · ft MLLW |
 |---|---|---|
@@ -195,9 +195,9 @@ Earlier afternoons occur outside this selection. The complete January data show 
 | Sat Feb 20 | −1.54 ft · 4:12 PM | 2:25 PM–5:55 PM | 163 min | 79 · Great |
 | Sun Feb 21 | −1.67 ft · 5:01 PM | 3:15 PM–6:45 PM | 115 min | 74 · Good |
 
-*Computed December 25, 2026 from NOAA station 8413320 predictions in the daily fact sheet. Times are local Eastern time. The interval is a height calculation, not a park access window; only the stated minutes overlap daylight.*
+*Computed December 25, 2026 from NOAA station 8413320 predictions in the daily fact sheet; re-verified January 1, 2027 — all eight rows are unchanged in the current fact sheet's next-60-day selection. Times are local Eastern time. The interval is a height calculation, not a park access window; only the stated minutes overlap daylight.*
 
-Depth and daylight overlap do not move together throughout these selections. The January 23 row is both the deepest and highest-scoring of the four January rows: −1.89 ft, score 69, with 60 daylight minutes. Its 5:20 PM low is after sunset; January 22's 4:29 PM low is also just after modeled 4:28 PM sunset. February's overlap rises from 185 minutes on the 18th to 200 on the 19th, then falls to 163 and 115 on the 20th and 21st. February 20's −1.54 ft low at 4:12 PM scores 79, Great — the highest score in this top-eight selection — while February 21 is deeper at −1.67 ft but scores 74. January 23 also carries January's highest predicted tide, +13.19 ft at 10:54 AM. The [January 2027 calendar](/beaches/me/bar-harbor-me/2027-01/) refreshes these figures daily; February's calendar page publishes when that month enters the rollout.
+Depth and daylight overlap do not move together throughout these selections. The January 23 row is both the deepest and highest-scoring of the four January rows: −1.89 ft, score 69, with 60 daylight minutes. Its 5:20 PM low is after sunset; January 22's 4:29 PM low is also just after modeled 4:28 PM sunset. February's overlap rises from 185 minutes on the 18th to 200 on the 19th, then falls to 163 and 115 on the 20th and 21st. February 20's −1.54 ft low at 4:12 PM scores 79, Great — the highest score in this top-eight selection — while February 21 is deeper at −1.67 ft but scores 74. January 23 also carries January's highest predicted tide, +13.19 ft at 10:54 AM. The [January 2027](/beaches/me/bar-harbor-me/2027-01/) and [February 2027](/beaches/me/bar-harbor-me/2027-02/) calendars refresh these figures daily.
 
 ## What has been recorded nearby?
 
