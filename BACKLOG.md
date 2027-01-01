@@ -5,6 +5,14 @@ with the date; add discoveries at the appropriate tier.
 
 ## P0 — unblockers
 
+- [x] **Jan 1 — Cabrillo daily closing time at point of use.** Source
+      `d81d9c8`, Production `9009863887`: shared notice now shows NPS's
+      4:30 PM tidepool/coastal closure separately from modeled intervals
+      and holiday exclusions. NPS source checked Jan 1. Fresh/committed
+      builds, 132 tests and 16 preview/live desktop/mobile route checks
+      pass; all other stations excluded. No prediction, recipient or
+      newsletter activation change. The Cabrillo article brief stays open.
+
 - [x] **Dec 31 — La Jolla sunset and planning labels corrected.** Source
       `4d9ff41`, Production `8990820634`: Jan 11/25 after-sunset lows are
       explicit in the lead/FAQ/narrative; old Finder arrival-offset copy

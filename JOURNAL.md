@@ -5,6 +5,83 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2027-01-01 — Heartbeat: show Cabrillo's daily closing time beside modeled intervals
+
+**Primary:** `d81d9c8ce28ebdc2776fc9e501e75bc80c1a13c1` adds the official
+4:30 PM Pacific tidepool/coastal-area closure to the shared Cabrillo access
+notice. The NPS hours page was checked today. The notice explains that a
+modeled interval can continue beyond closing and does not establish public
+access; holiday exclusions and the source link remain. This appears on the
+station/month pages, calendars, Finder, Trip Picker, Year Heatmap and Golden
+Hour. It does not apply Cabrillo's hours to other stations or clip prediction
+bounds. Morning Acadia/national framing and February rollout are preserved.
+
+**Validation / release:** the new render regression first failed on the old
+notice, then passed with the correction; it checks the official link, daily
+closure, model/access distinction and absence at all 11 other stations.
+Fresh locked install, required `PIPELINE_REFRESH=1 npm run build`, then a
+build against restored committed predictions all pass: TypeScript, 132 tests,
+12 stations × eight months and 177 sitemap URLs. The isolated refresh output
+was not committed. Only the component and focused test changed. No dependency,
+selection algorithm, data/feed, sender or workflow change. Inverse-patch
+rollback check passes. Preview/live checks cover eight routes at 1440px and
+390px (16 checks), with identical notice text, no overflow/page errors and
+correct removal when switching to La Jolla. Jan 6's modeled 12:40–5:40 PM
+interval is preserved beside the independent 4:30 PM closure. Production
+`9009863887` succeeded at exact source above, 18:26:49Z. All 132 held files
+remain preserved.
+
+The old heartbeat browser assertion searched for any "4:30 PM" in page text,
+which could match a tide time. Its failure with the Jan 1–7 range prompted
+readback of the existing holiday-only notice; no removal/regression was
+established. The browser assertion now targets the actual access notice.
+
+**Health:** today's full NOAA run `53104364201` began 07:03:42Z and pushed
+`387cba8` at 07:07:13Z. IndexNow submitted 165 URLs, HTTP 200, before the
+morning rollout to 177. Run `53179165144` correctly skipped at 18:16:37Z.
+No recovery dispatch, inferred cron-slot delay or open issues. Before/after
+36-probe gates pass; all 12 JSON datasets match committed 07:04:55.606Z data
+and all 12 ICS feeds match the exporter. Former 4xx URLs and Trip Picker are
+200/self-canonical without noindex. Finder station/filter/calendar-form,
+Trip Picker Jan 1–7/reversed-date checks, newsletter hold and national lead
+pass in Chrome desktop/mobile; no form submitted. All 24 January/February
+pages serve 200 with correct counts and complete 31/28-day tide coverage.
+Acadia's Jan 2 first qualifying afternoon, Jan 19 first afternoon minus,
+Jan 21 first Good and Jan 23 after-sunset claims independently recompute.
+Production dependency audit remains zero; source pins Next 16.5.2.
+
+**Metrics:** PostHog 495836, exact `thetidewindow.com`, Regular, complete
+UTC Dec 25–31: 1,051 pageviews / 1,012 distinct pageview IDs; Dec 4–31:
+2,547 / 2,428. Both windows contain the same single production station_gate
+signup event from Dec 30 01:26Z, not a verified subscriber/person or consent
+audit; QA cannot be excluded. Seven-day actions: 14 station selections,
+11 result views, two Trip Picker runs, 11 calendar clicks, seven ZIP lookups.
+Four captured exception events span two IDs. No new captured exception since
+yesterday; known generic Safari error remains without useful frames. Missing
+capture flags/limited vitals do not establish error-free visitor or iOS health.
+
+GSC Web/final Dec 24–30: 471 clicks / 25,536 impressions versus 177 / 7,369
+prior seven days; Dec 3–30: 1,177 / 54,286 versus 1,011 / 52,095 prior 28.
+Outage/recovery spans the comparison; no causal experiment verdict. Closed
+experiments stay closed; exit-intent authority unresolved. Configured read-only
+helpers worked despite unchanged PostHog connector reauth/GSC Wizard payment
+blocks. No paid/account change. Top click-earning guides include national
+(114 clicks), San Diego king tides (107) and Oregon (89), useful sources for
+the queued contextual links to five uncrawled January pages. Today's morning
+12-page Google inspection was not repeated and indexing improvement is not
+claimed. The five-page follow-up remains open for the weekly review.
+
+**Hold / next:** all five newsletter regressions pass. Resend lists 19
+historical sent broadcasts, newest Dec 10, none queued/scheduled, and no
+Resend automations. The sender hold remains before credentials/network;
+no send, test, backfill, real draft, audience, recipient, suppression or
+schedule change. Next: queued Cabrillo chart/2027 article, followed by Pacific
+Grove/Pillar Point; first weekly review covers the five uncrawled January
+pages and new February pages before conversion work. Evidence: heartbeat
+workspace `artifacts/tidewindow-health-2027-01-01/`.
+
+---
+
 ## 2027-01-01 — Year-boundary framing (Acadia + national guide); February 2027 rollover (§2c)
 
 **Health (§2a, green):** today's refresh landed unaided before session
