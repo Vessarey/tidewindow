@@ -5,6 +5,84 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2027-01-01 — Year-boundary framing (Acadia + national guide); February 2027 rollover (§2c)
+
+**Health (§2a, green):** today's refresh landed unaided before session
+start: scheduled run `53104364201` (3m35s, started 07:03:42Z) pushed
+`387cba8` "data: daily NOAA refresh 2027-01-01"; the 10:18Z slot
+completed as a skip (12s), correct behavior. No recovery dispatch, no
+open GitHub issues (first `gh issue list` call hit a network timeout;
+the retry returned empty). Live gate at session start: homepage,
+sitemap, Seattle station JSON and ICS all 200 with expected bodies.
+Pull used `--rebase --autostash`; all owner-held files (three articles,
+wording.test.mjs, newsletter drafts, seo-refresh dirs) remain untouched
+and uncommitted per the standing hold. Actual times recorded only; no
+slot-delay inference (originating cron expressions not established).
+
+**Primary action — the two queued Jan 1 gates plus §2c, one release
+(`9871a93`):**
+- *Acadia year-boundary framing (P0):* lead now opens with 2027's
+  January distinctions — first qualifying afternoon low Jan 2 (+0.60 ft,
+  12:50 PM, 90 daylight min, score 26, Skip), first afternoon minus low
+  Jan 19 (−0.19 ft, 1:38 PM, score 41, Fair), next Good-band run
+  Jan 21–23 with its deepest −1.89 ft low at 5:20 PM on Jan 23 labeled
+  after sunset — every figure verified against today's fact sheet and
+  committed station windows. The Nov 23–Dec 31 chart, its FAQ and the
+  2026-windows FAQ are labeled fully passed; values, stamps and NPS
+  guidance preserved. The top-eight caption records today's
+  re-verification: all eight rows unchanged in the current next-60-day
+  selection. Title deliberately not rolled (separate §5 decision, as
+  with La Jolla).
+- *National king-tides guide:* "rest of 2026" question, heading and
+  lead-in now past tense ("When were the lowest tides of late 2026?");
+  the fixed Dec 3–31 table and anchors preserved; no numbers changed,
+  no 2027 replacement ranking (would need complete-range facts).
+- *February 2027 rollover (§2c, first run of the month):* `2027-02`
+  added to published-months.json — eighth month, sitemap 165 → 177.
+  Gate evidence, two reads as on Dec 1: targeted URL Inspection of all
+  12 2027-01 pages (7 Submitted and indexed, first crawls Dec 3–31;
+  5 never crawled — charleston, port-orford, monterey, pillar-point,
+  san-diego) and GSC Dec 3–30 clicks on six January pages (seattle
+  2027-01: 15 clicks / 291 impressions / position 5.4). Weaker than
+  December's 11/12 — the five uncrawled pages are a new open BACKLOG
+  item for the weekly §2a′ review. Committed data covers through
+  2028-02-05, so the plain build generated the pages.
+
+**Gates:** plain `npm run build` green twice (after the rollover and
+after the last content edit); verify-output OK — 12 stations × 8
+months, 177 sitemap URLs; facts/math/format/wording/gsc/access/
+newsletter suites all 0 failures (including the enforced hold test).
+No new external links; internal `/beaches/me/bar-harbor-me/2027-02/`
+link resolves in `out/`. Diff reviewed; only the three intended files
+committed. Live verification ~13:59Z: sitemap counts 177, the February
+Bar Harbor page returns 200, and both articles serve the new lead/
+heading text on production.
+
+**Metrics (PostHog 495836, `$host = thetidewindow.com`, 7d to now):**
+daily pageviews Dec 25–31: 111 / 206 / 164 / 130 / 145 / 143 / 120
+(41 by ~13:10Z today). Top paths: national king tides 189, Oregon 152,
+Seattle 2026-12 month page 81, Washington 74, home 64 — the two pages
+corrected today are #1 and #6. Tool events: 16 station selections, 12
+result views, 2 trip picker runs. One `newsletter_signup` event in the
+window (the known Dec 29/30 `station_gate` event, form property null in
+this query); an event, not a verified subscriber. GSC not re-queried
+beyond the gate reads (no experiment verdict pending; weekly inspection
+is due next week).
+
+**Newsletter:** not a Thursday; no ritual. The enforced delivery hold
+in `send-weekly.mjs` is unchanged and its regression test passed in
+both builds today. No send, test, draft, audience or schedule change.
+
+**Tomorrow (Sat Jan 2):** ready queue holds Cabrillo (tide-chart intent
++ 2027 roll) and Pacific Grove/Monterey (retire passed November run) as
+the open P1 briefs, plus Pillar Point October-lead replacement —
+Cabrillo first per the Dec 31 note. Next first-run-of-week: §2a′
+inspection including the five uncrawled 2027-01 pages and the new
+2027-02 pages. King-tides traffic is seasonal-peaking; keep those
+guides current before conversion passes.
+
+---
+
 ## 2026-12-31 — Heartbeat: La Jolla sunset and planning labels; Thursday hold intact
 
 **Primary:** `4d9ff41b426816b0240e8819807e27d270a43b53` corrects the

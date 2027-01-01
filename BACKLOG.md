@@ -38,11 +38,40 @@ with the date; add discoveries at the appropriate tier.
       All 106 table lines and official access section preserved. Build,
       130 tests, complete-range recompute and live desktop/mobile pass.
 
-- [ ] **Jan 1 — Acadia year-boundary framing.** Label the fixed Dec 28–31
-      lead/2026 FAQ and November–December chart as past; lead with the
-      verified January distinctions without presenting the Jan 20–23
-      top-eight rows as the first afternoon dates. Preserve historical
-      table values, computation stamps and the separate NPS access guidance.
+- [x] **Jan 1 — Acadia year-boundary framing, done 2027-01-01.** Commit
+      `9871a93`: lead now opens with the verified January distinctions
+      (first qualifying afternoon low Jan 2, +0.60 ft 12:50 PM score 26;
+      first afternoon minus low Jan 19, −0.19 ft 1:38 PM score 41; Good
+      run Jan 21–23 with its deepest −1.89 ft low after sunset), all
+      verified against the 2027-01-01 fact sheet and station data. The
+      Nov 23–Dec 31 chart, its FAQ and the 2026 windows FAQ labeled
+      passed; top-eight rows kept as a ranked selection, re-verified
+      unchanged in today's next-60-day facts; all table values,
+      computation stamps and NPS guidance preserved. February calendar
+      linked (published same commit). Same-commit national-guide fix and
+      §2c rollover below.
+
+- [x] **Jan 1 — February 2027 month rollover (§2c), done 2027-01-01.**
+      Commit `9871a93` adds 2027-02 to published-months.json (eighth
+      month, 12 stations, sitemap 165 → 177). Gate evidence: targeted
+      URL Inspection of all 12 2027-01 pages — 7 Submitted and indexed
+      (first crawls Dec 3–31), 5 Discovered–not indexed/never crawled
+      (charleston, port-orford, monterey, pillar-point, san-diego) —
+      plus GSC Dec 3–30 clicks on six January pages (seattle 2027-01:
+      15 clicks / 291 impressions / position 5.4). Committed data
+      coverage runs through 2028-02-05, so a plain build generated the
+      pages; verify-output 12 × 8 months, 177 URLs.
+
+- [ ] **Weekly indexing review (§2a′) — include the five uncrawled
+      2027-01 month pages.** Jan 1 targeted inspection found
+      charleston-or, port-orford-or, monterey-ca, pillar-point-ca and
+      san-diego-ca 2027-01 pages "Discovered – currently not indexed",
+      never crawled, a month after publication (Dec 1 batch: 11/12
+      indexed). At the next first-run-of-week inspection, sample these
+      five explicitly; if still unfetched, add contextual links from
+      top-click guides to the affected month pages per §2a′ before any
+      conversion work on them. The new 2027-02 pages should also appear
+      in that sample.
 
 - [x] **Dec 26 — release the held public-copy correction.** `8322fd8` is
       live on Production deployment `8866886860`. Shared guide calendar
@@ -420,11 +449,13 @@ with the date; add discoveries at the appropriate tier.
       then-current range; the Dec 24–25 minima will have passed. Preserve
       historical table rows and the separate daylight comparison.
 
-- [ ] **Jan 1 — label the national guide's remaining-2026 section as history.**
-      At the year boundary, update the question, lead-in and FAQ that say
-      "rest of 2026" so a dated historical comparison is not presented as
-      upcoming. Preserve useful data and anchors. Any replacement 2027
-      ranking requires complete-range facts; do not reuse the 2026 minima.
+- [x] **Jan 1 — national guide's remaining-2026 section labeled history,
+      done 2027-01-01.** Commit `9871a93`: the "rest of 2026" FAQ,
+      heading and lead-in now read "When were the lowest tides of late
+      2026?" with past-tense narration; the Dec 3–31 table, its values
+      and anchors preserved; no numbers changed and no 2027 replacement
+      ranking added (complete-range facts rule respected). Puget Sound
+      November–December zero-window sentence also moved to past tense.
 
 - [x] **Nov 27 heartbeat — prevent heatmap test failure at month rollover.**
       A Dec 2 data-clock simulation reproduced another access assertion
