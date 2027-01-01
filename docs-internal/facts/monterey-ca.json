@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "source": "NOAA CO-OPS station 9413450 (Monterey) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "monterey-ca",
@@ -303,9 +303,9 @@
    "window_local": "3:00 PM–9:00 PM",
    "arrive_by_local": "4:53 PM",
    "daylight_min": 118,
-   "score": 79,
-   "band": "Great",
-   "weekend_or_holiday": true
+   "score": 74,
+   "band": "Good",
+   "weekend_or_holiday": false
   },
   {
    "date": "2026-07-14",
@@ -363,9 +363,9 @@
    "window_local": "3:20 PM–9:15 PM",
    "arrive_by_local": "5:09 PM",
    "daylight_min": 93,
-   "score": 72,
+   "score": 62,
    "band": "Good",
-   "weekend_or_holiday": true
+   "weekend_or_holiday": false
   }
  ],
  "deepest_2026_daylight_lows_remaining_top8": [],
@@ -414,9 +414,9 @@
    "window_local": "3:00 PM–9:00 PM",
    "arrive_by_local": "4:53 PM",
    "daylight_min": 118,
-   "score": 79,
-   "band": "Great",
-   "weekend_or_holiday": true
+   "score": 74,
+   "band": "Good",
+   "weekend_or_holiday": false
   },
   {
    "date": "2027-01-22",
@@ -2025,7 +2025,7 @@
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 38
+   "count": 39
   },
   {
    "commonName": "Leafy Hornmouth",
@@ -2038,18 +2038,18 @@
    "count": 30
   },
   {
-   "commonName": "Noble Dorid",
-   "scientificName": "Peltodoris nobilis",
-   "count": 27
-  },
-  {
    "commonName": "White-speckled Dorid",
    "scientificName": "Doriopsilla fulva",
-   "count": 27
+   "count": 28
   },
   {
    "commonName": "East Pacific Red Octopus",
    "scientificName": "Octopus rubescens",
+   "count": 26
+  },
+  {
+   "commonName": "Noble Dorid",
+   "scientificName": "Peltodoris nobilis",
    "count": 26
   },
   {

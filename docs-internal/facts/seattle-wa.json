@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "source": "NOAA CO-OPS station 9447130 (Seattle) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "seattle-wa",
@@ -141,16 +141,16 @@
    "daylight_windows": 7,
    "daylight_minus_tides": 6,
    "best_window": {
-    "date": "2026-09-07",
-    "weekday": "Mon",
-    "low_ft": -0.93,
-    "low_time_local": "8:12 AM",
-    "window_local": "6:25 AM–10:05 AM",
-    "arrive_by_local": "7:12 AM",
-    "daylight_min": 209,
-    "score": 77,
-    "band": "Great",
-    "weekend_or_holiday": true
+    "date": "2026-09-08",
+    "weekday": "Tue",
+    "low_ft": -1.016,
+    "low_time_local": "9:12 AM",
+    "window_local": "7:25 AM–11:05 AM",
+    "arrive_by_local": "8:12 AM",
+    "daylight_min": 220,
+    "score": 68,
+    "band": "Good",
+    "weekend_or_holiday": false
    },
    "highest_tide": {
     "date": "2026-09-11",
@@ -1959,6 +1959,11 @@
    "count": 4
   },
   {
+   "commonName": "Northern Leopard Dorid",
+   "scientificName": "Diaulula odonoghuei",
+   "count": 3
+  },
+  {
    "commonName": "East Pacific Red Octopus",
    "scientificName": "Octopus rubescens",
    "count": 2
@@ -1979,23 +1984,18 @@
    "count": 2
   },
   {
-   "commonName": "Northern Leopard Dorid",
-   "scientificName": "Diaulula odonoghuei",
-   "count": 2
-  },
-  {
    "commonName": null,
    "scientificName": "Aeolidia",
    "count": 1
   },
   {
-   "commonName": "Hind's Chiton",
-   "scientificName": "Mopalia hindsii",
+   "commonName": "White-lined Dirona",
+   "scientificName": "Dirona albolineata",
    "count": 1
   },
   {
-   "commonName": "Fingered Limpet",
-   "scientificName": "Lottia digitalis",
+   "commonName": "Fuzzy Onchidoris",
+   "scientificName": "Onchidoris muricata",
    "count": 1
   }
  ]

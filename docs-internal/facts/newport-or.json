@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "source": "NOAA CO-OPS station 9435380 (South Beach) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "newport-or",
@@ -2011,12 +2011,12 @@
   {
    "commonName": "Northern Leopard Dorid",
    "scientificName": "Diaulula odonoghuei",
-   "count": 103
+   "count": 76
   },
   {
    "commonName": "Horned Nudibranch",
    "scientificName": "Hermissenda crassicornis",
-   "count": 90
+   "count": 75
   },
   {
    "commonName": "Fuzzy Onchidoris",
@@ -2026,37 +2026,37 @@
   {
    "commonName": "Steinberg's Corambe",
    "scientificName": "Corambe steinbergae",
-   "count": 58
+   "count": 56
   },
   {
    "commonName": "White-and-orange-tipped Nudibranch",
    "scientificName": "Antiopella fusca",
-   "count": 58
+   "count": 55
   },
   {
    "commonName": "White-lined Dirona",
    "scientificName": "Dirona albolineata",
-   "count": 53
+   "count": 45
   },
   {
    "commonName": "Opalescent Nudibranch",
    "scientificName": "Hermissenda opalescens",
-   "count": 49
+   "count": 43
   },
   {
    "commonName": null,
    "scientificName": "Coryphella longicaudata",
-   "count": 42
-  },
-  {
-   "commonName": "Branched Dendronotid",
-   "scientificName": "Dendronotus venustus",
-   "count": 35
+   "count": 39
   },
   {
    "commonName": "Fisher's Aeolid",
    "scientificName": "Orienthella piunca",
-   "count": 35
+   "count": 33
+  },
+  {
+   "commonName": "Branched Dendronotid",
+   "scientificName": "Dendronotus venustus",
+   "count": 29
   }
  ]
 }

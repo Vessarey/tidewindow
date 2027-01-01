@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "source": "NOAA CO-OPS station 9414131 (Pillar Point Harbor) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "pillar-point-ca",
@@ -339,9 +339,9 @@
    "window_local": "3:10 PM–9:05 PM",
    "arrive_by_local": "4:58 PM",
    "daylight_min": 108,
-   "score": 77,
-   "band": "Great",
-   "weekend_or_holiday": true
+   "score": 72,
+   "band": "Good",
+   "weekend_or_holiday": false
   },
   {
    "date": "2026-11-26",
@@ -351,9 +351,9 @@
    "window_local": "3:20 PM–9:25 PM",
    "arrive_by_local": "5:12 PM",
    "daylight_min": 93,
-   "score": 75,
-   "band": "Great",
-   "weekend_or_holiday": true
+   "score": 65,
+   "band": "Good",
+   "weekend_or_holiday": false
   },
   {
    "date": "2026-11-24",
@@ -414,9 +414,9 @@
    "window_local": "3:10 PM–9:05 PM",
    "arrive_by_local": "4:58 PM",
    "daylight_min": 108,
-   "score": 77,
-   "band": "Great",
-   "weekend_or_holiday": true
+   "score": 72,
+   "band": "Good",
+   "weekend_or_holiday": false
   },
   {
    "date": "2026-11-26",
@@ -426,9 +426,9 @@
    "window_local": "3:20 PM–9:25 PM",
    "arrive_by_local": "5:12 PM",
    "daylight_min": 93,
-   "score": 75,
-   "band": "Great",
-   "weekend_or_holiday": true
+   "score": 65,
+   "band": "Good",
+   "weekend_or_holiday": false
   }
  ],
  "king_season_oct26_mar27_highest5": [
@@ -2015,12 +2015,12 @@
   {
    "commonName": "Hopkins' Rose Nudibranch",
    "scientificName": "Ceratodoris rosacea",
-   "count": 293
+   "count": 294
   },
   {
    "commonName": "Gumboot Chiton",
    "scientificName": "Cryptochiton stelleri",
-   "count": 221
+   "count": 219
   },
   {
    "commonName": "Spotted Dorid",
@@ -2035,7 +2035,7 @@
   {
    "commonName": "Noble Dorid",
    "scientificName": "Peltodoris nobilis",
-   "count": 71
+   "count": 72
   },
   {
    "commonName": "San Diego Dorid",

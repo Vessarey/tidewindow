@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "source": "NOAA CO-OPS station 9410230 (La Jolla) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "la-jolla-ca",
@@ -211,16 +211,16 @@
    "daylight_windows": 17,
    "daylight_minus_tides": 12,
    "best_window": {
-    "date": "2026-11-26",
-    "weekday": "Thu",
-    "low_ft": -1.4,
-    "low_time_local": "4:46 PM",
-    "window_local": "2:00 PM–7:55 PM",
-    "arrive_by_local": "3:46 PM",
-    "daylight_min": 163,
-    "score": 82,
+    "date": "2026-11-25",
+    "weekday": "Wed",
+    "low_ft": -1.507,
+    "low_time_local": "3:55 PM",
+    "window_local": "1:10 PM–7:00 PM",
+    "arrive_by_local": "2:55 PM",
+    "daylight_min": 213,
+    "score": 77,
     "band": "Great",
-    "weekend_or_holiday": true
+    "weekend_or_holiday": false
    },
    "highest_tide": {
     "date": "2026-11-25",
@@ -241,9 +241,9 @@
     "window_local": "1:45 PM–7:40 PM",
     "arrive_by_local": "3:33 PM",
     "daylight_min": 184,
-    "score": 90,
-    "band": "Exceptional",
-    "weekend_or_holiday": true
+    "score": 85,
+    "band": "Great",
+    "weekend_or_holiday": false
    },
    "highest_tide": {
     "date": "2026-12-24",
@@ -303,9 +303,9 @@
    "window_local": "1:45 PM–7:40 PM",
    "arrive_by_local": "3:33 PM",
    "daylight_min": 184,
-   "score": 90,
-   "band": "Exceptional",
-   "weekend_or_holiday": true
+   "score": 85,
+   "band": "Great",
+   "weekend_or_holiday": false
   },
   {
    "date": "2026-07-14",
@@ -426,9 +426,9 @@
    "window_local": "1:45 PM–7:40 PM",
    "arrive_by_local": "3:33 PM",
    "daylight_min": 184,
-   "score": 90,
-   "band": "Exceptional",
-   "weekend_or_holiday": true
+   "score": 85,
+   "band": "Great",
+   "weekend_or_holiday": false
   }
  ],
  "king_season_oct26_mar27_highest5": [
@@ -2053,13 +2053,13 @@
    "count": 21
   },
   {
-   "commonName": "Salt-and-pepper Doris",
-   "scientificName": "Aegires albopunctatus",
-   "count": 20
+   "commonName": "Speckled Tegula",
+   "scientificName": "Tegula gallina",
+   "count": 21
   },
   {
-   "commonName": "Yellow Umbrella Slug",
-   "scientificName": "Tylodina fungina",
+   "commonName": "Salt-and-pepper Doris",
+   "scientificName": "Aegires albopunctatus",
    "count": 20
   }
  ]

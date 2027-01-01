@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "source": "NOAA CO-OPS station 9410170 (San Diego) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "san-diego-ca",
@@ -211,16 +211,16 @@
    "daylight_windows": 15,
    "daylight_minus_tides": 11,
    "best_window": {
-    "date": "2026-11-26",
-    "weekday": "Thu",
-    "low_ft": -1.313,
-    "low_time_local": "4:49 PM",
-    "window_local": "2:15 PM–7:40 PM",
-    "arrive_by_local": "3:49 PM",
-    "daylight_min": 148,
-    "score": 78,
+    "date": "2026-11-25",
+    "weekday": "Wed",
+    "low_ft": -1.448,
+    "low_time_local": "3:57 PM",
+    "window_local": "1:20 PM–6:50 PM",
+    "arrive_by_local": "2:57 PM",
+    "daylight_min": 203,
+    "score": 76,
     "band": "Great",
-    "weekend_or_holiday": true
+    "weekend_or_holiday": false
    },
    "highest_tide": {
     "date": "2026-11-25",
@@ -234,16 +234,16 @@
    "daylight_windows": 18,
    "daylight_minus_tides": 16,
    "best_window": {
-    "date": "2026-12-25",
-    "weekday": "Fri",
-    "low_ft": -1.707,
-    "low_time_local": "4:36 PM",
-    "window_local": "1:55 PM–7:35 PM",
-    "arrive_by_local": "3:36 PM",
-    "daylight_min": 174,
-    "score": 89,
+    "date": "2026-12-24",
+    "weekday": "Thu",
+    "low_ft": -1.878,
+    "low_time_local": "3:50 PM",
+    "window_local": "1:05 PM–6:50 PM",
+    "arrive_by_local": "2:50 PM",
+    "daylight_min": 223,
+    "score": 84,
     "band": "Great",
-    "weekend_or_holiday": true
+    "weekend_or_holiday": false
    },
    "highest_tide": {
     "date": "2026-12-24",
@@ -303,9 +303,9 @@
    "window_local": "1:55 PM–7:35 PM",
    "arrive_by_local": "3:36 PM",
    "daylight_min": 174,
-   "score": 89,
+   "score": 84,
    "band": "Great",
-   "weekend_or_holiday": true
+   "weekend_or_holiday": false
   },
   {
    "date": "2026-07-14",
@@ -2018,13 +2018,13 @@
    "count": 3
   },
   {
-   "commonName": "Giant Keyhole Limpet",
-   "scientificName": "Megathura crenulata",
-   "count": 1
-  },
-  {
    "commonName": "California Seahare",
    "scientificName": "Aplysia californica",
+   "count": 2
+  },
+  {
+   "commonName": "Giant Keyhole Limpet",
+   "scientificName": "Megathura crenulata",
    "count": 1
   },
   {

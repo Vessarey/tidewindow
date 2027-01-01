@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "source": "NOAA CO-OPS station 9432780 (Charleston) predictions, MLLW, computed by Tidewindow pipeline",
  "station": {
   "slug": "charleston-or",
@@ -2009,18 +2009,8 @@
  ],
  "species_last60d_5km": [
   {
-   "commonName": "Gumboot Chiton",
-   "scientificName": "Cryptochiton stelleri",
-   "count": 2
-  },
-  {
    "commonName": "Pacific Razor Clam",
    "scientificName": "Siliqua patula",
-   "count": 2
-  },
-  {
-   "commonName": "Mossy Chiton",
-   "scientificName": "Mopalia muscosa",
    "count": 2
   },
   {
@@ -2029,8 +2019,18 @@
    "count": 1
   },
   {
+   "commonName": "Gumboot Chiton",
+   "scientificName": "Cryptochiton stelleri",
+   "count": 1
+  },
+  {
    "commonName": "Rough Keyhole Limpet",
    "scientificName": "Diodora aspera",
+   "count": 1
+  },
+  {
+   "commonName": "Mossy Chiton",
+   "scientificName": "Mopalia muscosa",
    "count": 1
   },
   {
