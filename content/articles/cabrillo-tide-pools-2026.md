@@ -1,5 +1,5 @@
 ---
-title: "Cabrillo Tide Pools in 2026: The Low-Tide Schedule the Gate Hours Actually Allow"
+title: "Cabrillo Tide Pools in 2027: Low-Tide Chart and Park Hours"
 description: "Complete January 2027 high/low chart for NOAA 9410170, plus the 29 winter minus lows that fall within Cabrillo's 9 AM–4:30 PM tidepool hours."
 date: "2026-07-03"
 updated: "2027-01-02"
