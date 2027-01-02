@@ -1324,7 +1324,17 @@ Owner-held working-tree files remain excluded as targets.
       county / Discover Pass sources at write time, and update the Glass
       Beach companion description where it names the chart's end date.
 
-- [ ] **Cabrillo — answer the tide-chart intent and roll to 2027.**
+- [x] **Cabrillo — DONE 2027-01-02** (`3a180d7`): complete January 2027
+      high/low chart (31 days) and Jan 1–Feb 28 in-hours minus-low
+      selection (13 + 16 lows, deepest Jan 21 −1.97 ft 2:51 PM) from the
+      same-day fact sheet, intersected with NPS hours re-fetched at write
+      time (9 AM–5 PM, tidepools 4:30 PM, no Jan/Feb closure days). Lead,
+      description and FAQs rolled to 2027; 2026 tables kept as labeled
+      history; rules/fees/species re-verified Jan 2. Title year NOT
+      rolled — separate §5 decision with the baseline below. Original
+      brief follows.
+
+      **Cabrillo — answer the tide-chart intent and roll to 2027.**
       Target existing `cabrillo-tide-pools-2026` (title "…in 2026…",
       updated Nov 21). Queries: `cabrillo tide pools tide chart`
       **0 / 45 / 8.1** (flywheel); `cabrillo tide pools san diego`

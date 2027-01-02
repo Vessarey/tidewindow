@@ -5,6 +5,78 @@ snapshot (once PostHog is live), and notes for tomorrow.
 
 ---
 
+## 2027-01-02 — Cabrillo guide answers the tide-chart intent, rolled to winter 2027
+
+**Health (§2a, green):** today's refresh landed unaided before session start:
+scheduled run `53260849852` (23m13s, completed 06:34Z per `gh run list`) pushed
+`af50329` "data: daily NOAA refresh 2027-01-02"; the 09:38Z and 11:46Z slots
+completed as skips (10s/8s), correct behavior. No recovery dispatch, no open
+GitHub issues. Live gate at session start: homepage, sitemap (lastmod today),
+Seattle station JSON and ICS all 200 with expected bodies. Pull used
+`--rebase --autostash`; all owner-held files (three articles,
+wording.test.mjs, newsletter drafts, seo-refresh dirs) remain untouched and
+uncommitted per the standing hold. Actual times recorded only; no slot-delay
+inference.
+
+**Primary action (P1 brief "Cabrillo — answer the tide-chart intent and roll
+to 2027", queued first per the Dec 31/Jan 1 notes) — `3a180d7`:** the guide
+now leads with dated rows. Added the complete January 1–February 28, 2027
+in-hours minus-low selection (13 January + 16 February lows, first Jan 3
+−0.22 ft 1:25 PM, deepest Jan 21 −1.97 ft 2:51 PM; Jan 9's 3-minute
+low-to-close gap noted; Jan 10/24/25 named as the only misses — every
+February minus low is in-hours) and the complete 31-day January 2027
+high/low chart, all from today's `san-diego-ca.json` fact sheet
+(generated_on 2027-01-02). NPS hours re-fetched at write time: 9 AM–5 PM,
+tidepools/coastal 4:30 PM, closed only Thanksgiving/Christmas, open all
+other holidays — so no closure day falls in Jan/Feb 2027; tidepool rules
+(0.7 ft benchmark, no-take, ~30-min capacity road closures) and fees
+($20/$15/$10, 7 days, Feb 15 among 2027 fee-free days) re-verified on the
+live NPS pages today and check-dates updated. Lead, description (141 chars)
+and FAQs rolled to 2027; 2026 selection, Nov–Dec chart, whole-month table
+and December overlap examples kept as labeled history with honest tense;
+species note refreshed from today's sheet; SD king-tides link kept as the
+high-water destination. Cross-range claims re-verified: Jan 21 remains the
+deepest daylight-qualified low of Oct 2026–Mar 2027
+(king_season_lowest5), Jan 22 and Sat Jan 23 score 90 Exceptional
+(next_60d_best_8). **Title year deliberately not rolled** — separate
+§5-baselined decision (baseline in the brief: chart query 0/45/8.1,
+brand query 2/4/11.5), same posture as La Jolla.
+
+**Gates:** plain `npm run build` green (prebuild regenerated nothing —
+ordinary build from committed predictions); verify-output OK, 12 stations ×
+8 months, 177 sitemap URLs; facts/math/format/wording/gsc/access/newsletter
+suites all 0 failures (newsletter hold regression included). No new
+external links; internal 2027-01/2027-02 month links and king-tides pages
+resolve in `out/`. Diff reviewed: only the one article committed. Velocity:
+refresh of an existing guide, 0 new editorial pieces. Live verified ~14:3xZ:
+article 200, serves the new selection heading, Jan 21 rows, `updated`
+2027-01-02 and today's re-check dates.
+
+**Metrics (PostHog 495836, `$host = thetidewindow.com`, 7d to ~13:10Z):**
+daily pageviews Dec 26–Jan 1: 186 / 164 / 130 / 145 / 143 / 120 / 180
+(29 by query time today). Top paths: national king tides 189, Oregon king
+tides 159, Seattle 2026-12 month page 102, home 74, Washington 72 —
+king-tides demand still seasonal-peaking. Tool events 7d: 11 station
+selections, 8 result views, 1 trip picker run. **Two** production
+`newsletter_signup` events now in the window: the known Dec 30 01:26Z one
+and a NEW one at Jan 2 02:56Z on `/guides/king-tides-california-2027/`
+(form property null in this query). Events, not verified subscribers or a
+consent audit; QA cannot be excluded; addresses stay out of this public
+journal. The enforced send hold is unchanged and unaffected.
+
+**Newsletter:** not a Thursday; no ritual. Hold intact (regression test
+passed in today's build). No send, test, draft, audience or schedule change.
+
+**Tomorrow (Sun Jan 3):** next P1 brief: Pacific Grove/Monterey (retire the
+passed November run), then Pillar Point October-lead replacement. Monday is
+the first run of the week: §2a′ inspection covering the five uncrawled
+2027-01 pages (charleston, port-orford, monterey, pillar-point, san-diego)
+and the new 2027-02 pages. Consider whether the two production signup
+events warrant the audience-reconciliation item moving up once the
+newsletter issue review clears.
+
+---
+
 ## 2027-01-01 — Heartbeat: show Cabrillo's daily closing time beside modeled intervals
 
 **Primary:** `d81d9c8ce28ebdc2776fc9e501e75bc80c1a13c1` adds the official
